@@ -1,5 +1,74 @@
 [
   {
+    "id": "9d49a7110f8cc0f5",
+    "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
+    "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-29T04:08:04Z",
+    "fetched_at": "2026-11-29T14:50:39Z",
+    "excerpt": "When someone says “prosaic alignment” I find that they loosely mean: Systems to monitor AI misbehavior and stop a system if it is doing something it’s not supposed to. Techniques which train models to be less likely to take unintended / misanthropic actions in existing evals.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Zephaniah Roe"
+    ],
+    "summary": null
+  },
+  {
+    "id": "1be12559380afe62",
+    "url": "https://www.lesswrong.com/posts/WLSj6cwykC8RBMfiv/cold-takes",
+    "title": "Cold Takes",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-29T03:47:34Z",
+    "fetched_at": "2026-11-29T14:50:39Z",
+    "excerpt": "The modal way to engage on forums like LessWrong is to share a unique perspective on AI. In the post-AGI-ruin era, that is pretty much what it means to \"participate\" in rationalist discourse.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Dean Valentine"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4a45f32910b23da4",
+    "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
+    "title": "How should we split focus between aligning AI vs. slowing it down?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-28T17:20:47Z",
+    "fetched_at": "2026-11-29T14:50:39Z",
+    "excerpt": "People who want to reduce AI risk can spend their money and effort on AI alignment, or on slowing AI down. (There are other options, but we'll just focus on these two.) The choice is not obvious, and right now there is substantial money and effort allocated to both options.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Seth Herd"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0af1ce1c3a1df25e",
+    "url": "https://thezvi.wordpress.com/2026/11/28/openai-somewhat-embeds-good-evaluators",
+    "title": "OpenAI Somewhat Embeds Good Evaluators",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-11-28T15:42:54Z",
+    "fetched_at": "2026-11-29T14:50:39Z",
+    "excerpt": "In response to Anthropic’s pledge to have independent embedded evaluators with employee-level access, Sam Altman pledged that OpenAI would do the same. On November 16, OpenAI signed agreements with four independent assessors for the first phase of embedded evaluations.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
     "id": "47d861f022337526",
     "url": "https://www.lesswrong.com/posts/2kZgma6h2epedGBtD/it-s-a-belief-cascade",
     "title": "It's a Belief Cascade",
