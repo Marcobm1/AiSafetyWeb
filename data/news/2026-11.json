@@ -1,5 +1,105 @@
 [
   {
+    "id": "21163c1f02adba15",
+    "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai",
+    "title": "Mortgage our House to Slow Down AI?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-30T13:52:52Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "AI companies are racing to develop superintelligence, and over the next year may lock in a path that gets us all killed. I'm very worried about this (ex: I woke up at 4am to write this because I couldn't sleep), and I think most people would be pretty freaked out if they looked into it.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "jefftk"
+    ],
+    "summary": null
+  },
+  {
+    "id": "5a6fdaf9e19b49ad",
+    "url": "https://www.lesswrong.com/posts/3nEfb6Smfk2Hzb2F9/why-haven-t-more-anthropic-employees-quit",
+    "title": "Why haven't more Anthropic employees quit?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-30T13:33:42Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "There seems to be a growing consensus on LessWrong that working at a frontier lab (including Anthropic) is bad for the world. My impression is that LessWrong was much more pro-Anthropic and pro-inside-game not so long ago, and that this is a substantial update.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Caleb Biddulph"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3f98bd0702667cf9",
+    "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method",
+    "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+    "source": "Import AI",
+    "source_id": "import-ai",
+    "published": "2026-11-30T13:31:36Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers.",
+    "topics": [],
+    "authors": [
+      "Jack Clark"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6af9ad5264756147",
+    "url": "https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever",
+    "title": "Despite the risks, this is the best chance to jump we'll ever have",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-30T12:38:43Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "The most depressing literary trope I know is a revolution that failed to happen - Mark Fisher calls it the hauntology of lost futures. I believe this is exactly what will happen to AI if we attempt to pause it now.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "wolajacy"
+    ],
+    "summary": null
+  },
+  {
+    "id": "7585b8da3573dba5",
+    "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
+    "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-29T21:58:50Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Disclaimer: This is a hastily written post because the window for this outreach idea is time-sensitive, and I have no way to get this information to the relevant people. As of today , RuneScape is now part of the long list of companies and online platforms that have recently been hit by AI-enabled cyber attacks.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Bendini"
+    ],
+    "summary": null
+  },
+  {
+    "id": "47a672fb8bbb8d8c",
+    "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+    "title": "Comments on Anthropic's Strategy",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-11-29T19:22:47Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "I think Anthropic’s revealed strategy is to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, and then finish the intelligence explosion to gamble on a pivotal act. I think this strategy is deeply flawed.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "CA23"
+    ],
+    "summary": null
+  },
+  {
     "id": "9d49a7110f8cc0f5",
     "url": "https://www.lesswrong.com/posts/Gbsffo5YF4ABY2DZk/preventing-warning-shots-isn-t-what-s-wrong-with-prosaic",
     "title": "Preventing warning shots isn’t what’s wrong with prosaic alignment",
@@ -137,6 +237,28 @@
     "summary": null
   },
   {
+    "id": "6d3743af8e80c945",
+    "url": "https://arxiv.org/abs/2611.37917",
+    "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T18:52:43Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Samuel Simko",
+      "Punya Syon Pandey",
+      "Zhijing Jin",
+      "Bernhard Schölkopf"
+    ],
+    "arxiv_id": "2611.37917",
+    "summary": null
+  },
+  {
     "id": "6e406ac233fa9fc9",
     "url": "https://www.lesswrong.com/posts/RFTWNPhm8jmnmaF5t/astra-6-2-s-brain-gets-smart-but-its-head-gets-dumb",
     "title": "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb",
@@ -151,6 +273,28 @@
     "authors": [
       "Zvi"
     ],
+    "summary": null
+  },
+  {
+    "id": "8b48207841c8a366",
+    "url": "https://arxiv.org/abs/2611.37857",
+    "title": "Monitoring Activations for Real-Time Detection of Cyber Misuse",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T18:12:13Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "A large language model (LLM) that helps a defender secure a system can also assist a user attempting to compromise it. To prevent harmful misuse of LLMs, monitors can be used to recognize when a user starts misusing it and when the LLM starts to provide harmful assistance.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Carlo Alfano",
+      "Adam Stein",
+      "Neil Gollapudi",
+      "David Renardy",
+      "Nick Fram"
+    ],
+    "arxiv_id": "2611.37857",
     "summary": null
   },
   {
@@ -172,6 +316,24 @@
     "summary": null
   },
   {
+    "id": "920f08d1fc70f0e7",
+    "url": "https://arxiv.org/abs/2611.37511",
+    "title": "Fixed or just hidden? How AI safety penalties can select for concealed misbehavior",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T14:20:02Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Autonomous artificial intelligence systems sometimes pursue goals their developers did not intend. Developers can correct such misbehavior with a patch that penalizes, in training, each instance a monitor detects.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Michael E. Hochberg"
+    ],
+    "arxiv_id": "2611.37511",
+    "summary": null
+  },
+  {
     "id": "5e8eef87500fe490",
     "url": "https://www.lesswrong.com/posts/uAXt43Wg2PWzsagvr/ghostbusters-understanding-hereditary-trait-distillation-in",
     "title": "GhostBusters: Understanding Hereditary Trait Distillation in Phantom Transfer",
@@ -186,6 +348,111 @@
     "authors": [
       "J Rosser"
     ],
+    "summary": null
+  },
+  {
+    "id": "387af31acd173193",
+    "url": "https://arxiv.org/abs/2611.37159",
+    "title": "Proactive Monitoring and Mitigation of Reward Hacking in Recursively Improving AI via Representational Effective Theory",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T09:54:02Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Future AI systems capable of recursive self-improvement could develop undesirable behaviors that were absent at deployment. In this paper, we use Representational Effective Theory (RET), a recently developed interpretability framework that can learn low-dimensional macrostates and their dynamics from an LLM's…",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ],
+    "authors": [
+      "Muhammed Ustaomeroglu",
+      "Guannan Qu"
+    ],
+    "arxiv_id": "2611.37159",
+    "summary": null
+  },
+  {
+    "id": "4b09bd6b097a920a",
+    "url": "https://arxiv.org/abs/2611.36904",
+    "title": "Paper2Skill: Compiling Jailbreak Research into Reusable and Evidence-Grounded Evaluation Skills",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T05:06:13Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "We introduce Paper2Skill, a framework for converting jailbreak research into reusable evaluation Skills through evidence-grounded compilation. Integrating published methods into automated evaluation requires substantial manual effort to recover attack mechanisms, applicability conditions, and interaction strategies…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Haoran Wu",
+      "Guan Wang",
+      "Xikang Yang",
+      "Wenjie Xiao",
+      "Fan Yang",
+      "Yong Peng"
+    ],
+    "arxiv_id": "2611.36904",
+    "summary": null
+  },
+  {
+    "id": "9ab6dc354515d13c",
+    "url": "https://arxiv.org/abs/2611.36866",
+    "title": "Reducing Hallucinations in Multimodal LLMs with Modality-Aware Sparse Autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T04:07:52Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Multimodal large language models (MLLMs) often hallucinate visual content absent from input images. Preference optimization is a common post-training approach to mitigate hallucinations, but existing preference signals often rely on LLM judges that can favor linguistic style over visual grounding.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Zhongyuan Liang",
+      "Thomas Hartvigsen",
+      "Irene Y. Chen",
+      "Ahmed Alaa"
+    ],
+    "arxiv_id": "2611.36866",
+    "summary": null
+  },
+  {
+    "id": "9bd8d57a8318d519",
+    "url": "https://arxiv.org/abs/2611.36612",
+    "title": "Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-26T20:06:10Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Visual understanding is inherently hierarchical, as high-level semantic concepts are composed of fine-grained, spatially localized components. Yet existing interpretability methods typically focus on a single feature scale, either local or global, leaving a critical gap in understanding the compositional structure…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Itay Benou",
+      "Tammy Riklin Raviv"
+    ],
+    "arxiv_id": "2611.36612",
+    "summary": null
+  },
+  {
+    "id": "a5f4d9f7024b3262",
+    "url": "https://arxiv.org/abs/2611.36483",
+    "title": "iLens: Decoding and Editing Large Language and Vision-Language Model Representations through Isolated Computation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-26T17:59:13Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Readout tools play an important role in mechanistic interpretability by mapping intermediate transformer representations to interpretable concepts. Existing linear readouts may miss concepts recoverable through nonlinear computation, while unrestricted nonlinear decoding can retrieve additional information from other…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Mohammadali Banayeeanzade",
+      "Hosein Hasani",
+      "Reihaneh Zohrabi",
+      "Mahdieh Soleymani Baghshah"
+    ],
+    "arxiv_id": "2611.36483",
     "summary": null
   },
   {
@@ -206,6 +473,23 @@
     "summary": null
   },
   {
+    "id": "a8aec44f59e22ce7",
+    "url": "https://arxiv.org/abs/2611.36390",
+    "title": "Representational Inertia: Activation Stitching Reverses Fine-Tuned Behavior in Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-26T17:01:34Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Fine-tuning enables general-purpose language models to adapt to specific tasks and align with human preferences such as safety and truthfulness. Existing work has examined the representational changes induced by this process, yet it remains unclear how earlier representations remain functionally usable after training.",
+    "topics": [],
+    "authors": [
+      "Kartik Sharma",
+      "Rakshit S. Trivedi"
+    ],
+    "arxiv_id": "2611.36390",
+    "summary": null
+  },
+  {
     "id": "57d6422eb9ad1d21",
     "url": "https://www.lesswrong.com/posts/qvy8Tvhzg2PgfvHcs/recursive-self-alignment-the-model-is-the-estimator",
     "title": "Recursive Self Alignment: The Model is the Estimator",
@@ -221,6 +505,26 @@
     "authors": [
       "Anish Tondwalkar"
     ],
+    "summary": null
+  },
+  {
+    "id": "1d518f20cb549b31",
+    "url": "https://arxiv.org/abs/2611.35673",
+    "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-26T07:23:21Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decision of a frontier teacher directly and score an agent trajectory in a single forward pass…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Jeremias Ferrao",
+      "Abhinav Rajeev Kumar"
+    ],
+    "arxiv_id": "2611.35673",
     "summary": null
   },
   {
@@ -258,6 +562,88 @@
     "summary": null
   },
   {
+    "id": "4f209c88792f482e",
+    "url": "https://arxiv.org/abs/2611.35313",
+    "title": "ReSAT: Training LLMs Resistant against Refusal Ablation Attacks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T23:22:45Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Open-weight language models allow downstream users to modify internal computations as well as prompts, creating a distinct challenge for preserving learned safeguards. We investigate whether safety training protects refusal and safety against the removal of multiple activation directions, rather than just one.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Yikun Zong",
+      "Yarin Gal",
+      "Lin Li"
+    ],
+    "arxiv_id": "2611.35313",
+    "summary": null
+  },
+  {
+    "id": "729d6e9b2ef18017",
+    "url": "https://arxiv.org/abs/2611.35282",
+    "title": "Prompt Optimization Makes Reward Hacking Legible",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T22:38:00Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization -- methods which increase an LLM's reward by updating its instructions…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Caleb Biddulph",
+      "Micah Carroll"
+    ],
+    "arxiv_id": "2611.35282",
+    "summary": null
+  },
+  {
+    "id": "0f3debd786fa8562",
+    "url": "https://arxiv.org/abs/2611.35273",
+    "title": "Creativity and Hallucinations Share Mechanisms in LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T22:26:52Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "A potential connection between creativity and hallucinations in large language models has been previously discussed, but their relationship is still not well understood and current evidence is primarily correlational. In this work, we study this question using mechanistic interpretability and targeted internal…",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Neta Glazer",
+      "Hadas Orgad",
+      "Lenny Aharon",
+      "Ethan Fetaya"
+    ],
+    "arxiv_id": "2611.35273",
+    "summary": null
+  },
+  {
+    "id": "96d9defda9064101",
+    "url": "https://arxiv.org/abs/2611.35253",
+    "title": "Understanding Sparse Autoencoder Dictionary Size for Unlearning and Mechanistic Interpretability in LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T21:47:10Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Machine unlearning aims to remove targeted knowledge from language models while preserving retained capabilities. This paper studies how sparse autoencoder (SAE) design choices of dictionary size and layer placement affect SAE-guided unlearning and mechanistic interpretability.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Amartya Hatua",
+      "Filip Cano",
+      "Badri Narayan Subudhi"
+    ],
+    "arxiv_id": "2611.35253",
+    "summary": null
+  },
+  {
     "id": "2c7d23e3a5c825d8",
     "url": "https://www.alignmentforum.org/posts/e758PJCpwAwyodvEj/comparing-ai-r-and-d-compute-caps-and-deployment-lags",
     "title": "Comparing AI R&D compute caps and deployment lags",
@@ -287,6 +673,50 @@
     "authors": [
       "Vael Gates"
     ],
+    "summary": null
+  },
+  {
+    "id": "169bb5cbf1dee33e",
+    "url": "https://arxiv.org/abs/2611.35163",
+    "title": "Clustering-Based Stateful Defences Won't Prevent Iterative Jailbreaking",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T19:48:55Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "AI model providers use classifiers to block jailbreak attempts. Such classifiers are typically stateless, judging a single query at a time, and have been shown to be vulnerable to attacks that develop a jailbreak by iterating against the classifier.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Ivan Sabolić",
+      "Advik Raj Basani",
+      "Jasmijn Remmers",
+      "Rich Barton-Cooper",
+      "Yarin Gal",
+      "Eric Winsor",
+      "Xander Davies"
+    ],
+    "arxiv_id": "2611.35163",
+    "summary": null
+  },
+  {
+    "id": "d3dfe87b3e12775f",
+    "url": "https://arxiv.org/abs/2611.35088",
+    "title": "Conf-Guard: Dynamic Multi-Turn Jailbreak Detection with Conformal Guarantees",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-25T19:00:01Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "As the applications of large language models (LLMs) expand to critical domains, their capacity for abstention becomes increasingly vital. Current methods treat abstention mostly as a single-turn problem, rather than a conversational one.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Kevin Zhang",
+      "Dae Yon Hwang",
+      "Gabriel Loaiza-Ganem"
+    ],
+    "arxiv_id": "2611.35088",
     "summary": null
   },
   {
@@ -485,6 +915,27 @@
       "Jeremy Canale"
     ],
     "arxiv_id": "2611.33470",
+    "summary": null
+  },
+  {
+    "id": "509cd6bc3b063e1d",
+    "url": "https://arxiv.org/abs/2611.35031",
+    "title": "A Layered Input-Output Defense for Open-Weight Language Models under Adaptive Jailbreak Attack",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-24T21:42:46Z",
+    "fetched_at": "2026-11-30T17:57:25Z",
+    "excerpt": "Defenses that rewrite a language model's prompt or check its response are cheap and usually evaluated against a fixed set of attack prompts. That leaves out the attacker who tries again.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Yousef Bayoumi",
+      "Roozbeh Razavi-Far",
+      "Ehsan Hallaji"
+    ],
+    "arxiv_id": "2611.35031",
     "summary": null
   },
   {
