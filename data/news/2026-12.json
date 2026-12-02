@@ -1,0 +1,99 @@
+[
+  {
+    "id": "d565743a708f37b8",
+    "url": "https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard",
+    "title": "Preventing AI research sabotage will be very hard",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-01T22:19:22Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "As AI models become more capable, they will automate more and more of our safety research. Some kinds of misaligned models would want to sabotage that research, since it could catch their misalignment or help us align their successors.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "keshavs"
+    ],
+    "summary": null
+  },
+  {
+    "id": "042facea997706f4",
+    "url": "https://www.lesswrong.com/posts/8PowKanhziqxrXoC7/the-hitching-of-stars",
+    "title": "The Hitching of Stars",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-01T17:43:10Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "TLDR: In this quick post, I lay out how I’m trying to bet on myself to become a great researcher, with clear sight and sufficient ambitiousness to take a bite out of the alignment problem. I also exhort readers who have made this leap to share any lessons or tips they have.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "David Africa"
+    ],
+    "summary": null
+  },
+  {
+    "id": "359c569ae619fd14",
+    "url": "https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1",
+    "title": "Models can exploit quantization awareness to sabotage distillation and evade probes",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-01T16:41:08Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "TL;DR Evaluations are only reliable if a model can't tell which stage of the pipeline it's in. But stages often run the same weights at different precisions, subtly perturbing the model's computation.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "juliana li"
+    ],
+    "summary": null
+  },
+  {
+    "id": "574d73863e278ecf",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-01T16:30:00Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6121fa4c391a2436",
+    "url": "https://www.lesswrong.com/posts/fkr2n2qGvmRwiqWfk/forecasting-alpha-is-running-out",
+    "title": "Forecasting alpha is running out.",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-01T12:41:52Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "Some people have a great track record at forecasting how AI will go. That reputation was built in a regime where the “how AI will go” was mostly about the technical landscape, i.e. capability progress and alignment challenges.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Cleo Nardo"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0e821db025f547a2",
+    "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
+    "title": "Takeaways from practicing incident investigation",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-01T08:00:00Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "1. Summary METR has recently started investigating incidents at frontier AI companies.",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "summary": null
+  }
+]

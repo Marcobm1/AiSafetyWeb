@@ -66,6 +66,48 @@
     "summary": null
   },
   {
+    "id": "2c63b665455504e3",
+    "url": "https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task",
+    "title": "Measuring AI Uplift on a Fixed Research Task",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-11-30T08:00:00Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "Summary We piloted a method for measuring researcher uplift by randomly assigning participants to different AI models while they all work on the same fixed task. In this pilot, participants used either Fable 5 or Opus 4.6 and had eight hours of active human time to optimize the runtime of a fine-tuning script.",
+    "topics": [
+      "evals"
+    ],
+    "summary": null
+  },
+  {
+    "id": "e1c113cf7eac76ad",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-11-30T00:00:00Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "42e75c4eeacc3a39",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "title": "People must remain in control of the future",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-11-30T00:00:00Z",
+    "fetched_at": "2026-12-02T00:50:07Z",
+    "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "topics": [
+      "alignment"
+    ],
+    "summary": null
+  },
+  {
     "id": "7585b8da3573dba5",
     "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
     "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
