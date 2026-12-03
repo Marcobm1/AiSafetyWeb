@@ -1,5 +1,203 @@
 [
   {
+    "id": "f2e944620375e8c0",
+    "url": "https://arxiv.org/abs/2612.00548",
+    "title": "CityPedia: Mask-Grounded Concept Acquisition for Urban Visual Analysis",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T23:31:33Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Urban cameras (traffic surveillance or in-vehicle dashcams) generate vast amounts of footage, creating a need for reusable representations that support retrieval and localization of new concepts without repeatedly processing the archive. Current methods either run over the archive again for each new question, or use…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Ruixuan Zhang",
+      "Juexiao Zhang",
+      "Zerun Liu",
+      "Kaan Ozbay",
+      "Chen Feng"
+    ],
+    "arxiv_id": "2612.00548",
+    "summary": null
+  },
+  {
+    "id": "7781d1aa03c6d787",
+    "url": "https://arxiv.org/abs/2612.00254",
+    "title": "What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T19:31:37Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers from one search of arXiv and Scopus: all arXiv papers with 100…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Abrar Alotaibi",
+      "Muhammad Shahid Jabbar",
+      "Sadam Al-Azani",
+      "Moataz Ahmed"
+    ],
+    "arxiv_id": "2612.00254",
+    "summary": null
+  },
+  {
+    "id": "2d8b6ca5fe4214a9",
+    "url": "https://arxiv.org/abs/2612.00242",
+    "title": "Natural Language Dictionaries: Learning Interpretable Decompositions of LLM Behavior",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T19:24:22Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Large language model (LLM) research often treats broad behaviors such as sycophancy as a single unit. Yet responses that share a broad behavior can reflect separate underlying behaviors.",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ],
+    "authors": [
+      "Daniel Vennemeyer",
+      "Saptarshi Ghosh",
+      "Yidan Jin",
+      "Tommaso Giovannini",
+      "Tianyu Jiang"
+    ],
+    "arxiv_id": "2612.00242",
+    "summary": null
+  },
+  {
+    "id": "0e52eaafb4d61e62",
+    "url": "https://arxiv.org/abs/2611.41910",
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T18:59:51Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Chenchen Jing",
+      "Hongli Guo",
+      "Huarong Jia",
+      "Tianwei Bai",
+      "Che Sun",
+      "Yang Liu",
+      "Chunhua Shen"
+    ],
+    "arxiv_id": "2611.41910",
+    "summary": null
+  },
+  {
+    "id": "448ad62c1cf381f0",
+    "url": "https://arxiv.org/abs/2612.00112",
+    "title": "One RING to Unlearn Them All: Concept Erasure from the Consensus of Unlearned Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T17:58:59Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Concept erasure methods prevent generative models from producing undesired concepts, yet none of them leaves unrelated content untouched. We show that sparse autoencoders (SAEs) expose these side effects as interpretable features.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Lukasz Lenkiewicz",
+      "Wojciech Gromski",
+      "Kamil Deja",
+      "Bartłomiej Twardowski",
+      "Maciej Zieba"
+    ],
+    "arxiv_id": "2612.00112",
+    "summary": null
+  },
+  {
+    "id": "0dd1b9c10d2da4ac",
+    "url": "https://arxiv.org/abs/2612.00105",
+    "title": "Chains of Unintelligible Thought: Cryptographic Foundations and Agentic Risks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T17:15:03Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Chain-of-Thought (CoT) monitoring is a prominent method for AI oversight. However, it remains a concern that a model could carry out an unprompted or unapproved computation while leaving no warning in its CoT.",
+    "topics": [],
+    "authors": [
+      "Ari Karchmer"
+    ],
+    "arxiv_id": "2612.00105",
+    "summary": null
+  },
+  {
+    "id": "1b5f66f511ffdd56",
+    "url": "https://arxiv.org/abs/2611.41539",
+    "title": "LensLapse: In-Browser Logit Lens for Interactive Exploration of Language Model Training Dynamics",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T16:21:05Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "The logit lens is a standard mechanistic interpretability tool for inspecting a Transformer's predictions across layers. However, existing logit lens tools typically focus on individual checkpoints rather than interactive exploration of a model's training history.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Tatsuki Okada",
+      "Yusuke Sakai",
+      "Taro Watanabe"
+    ],
+    "arxiv_id": "2611.41539",
+    "summary": null
+  },
+  {
+    "id": "fb7072c19898f944",
+    "url": "https://arxiv.org/abs/2611.41523",
+    "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T16:15:12Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Yide Tao",
+      "Yichen Liu",
+      "Weize Cai",
+      "Maple Shao",
+      "Matthew Willaton",
+      "Mehrtash Harandi",
+      "Hai L. Vu",
+      "Yongqi Dong"
+    ],
+    "arxiv_id": "2611.41523",
+    "summary": null
+  },
+  {
+    "id": "525b8680495d8eb2",
+    "url": "https://arxiv.org/abs/2611.41281",
+    "title": "JailFlowEval: A Workflow-Safety Benchmark for LLM-Driven Enterprise Service Workflows",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T14:29:57Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Large language models are increasingly embedded in enterprise service systems and agentic workflows, where they participate in planning, execution, review, and improvement tasks rather than only chat interactions. Existing safety benchmarks mainly evaluate single-turn or dialogue-centric jailbreak prompts and…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Zhichao Liu",
+      "Haining Yu",
+      "Wenbo Pan",
+      "Xiang Li",
+      "Wenting Zhang",
+      "Bingxuan Wang"
+    ],
+    "arxiv_id": "2611.41281",
+    "summary": null
+  },
+  {
     "id": "21163c1f02adba15",
     "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai",
     "title": "Mortgage our House to Slow Down AI?",
@@ -14,6 +212,27 @@
     "authors": [
       "jefftk"
     ],
+    "summary": null
+  },
+  {
+    "id": "8a8919f505f642e8",
+    "url": "https://arxiv.org/abs/2611.41186",
+    "title": "Unlearning Sycophancy Improves Machine Creativity in Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T13:40:07Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Large Language Models (LLMs) tend to echo users' preferred answers, leading to the sycophancy issue. This conversational habit inherently affects the diversity of generated content and restricts genuine machine creativity.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Ying Ling",
+      "Fang Kong",
+      "Yanqing Hu",
+      "Linyi Yang"
+    ],
+    "arxiv_id": "2611.41186",
     "summary": null
   },
   {
@@ -49,6 +268,30 @@
     "summary": null
   },
   {
+    "id": "45959d144fdeb793",
+    "url": "https://arxiv.org/abs/2611.41116",
+    "title": "Reranker Helps, but Not Enough: Towards Strong Poisoning Attacks Against Retrieval-Augmented Generation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T12:59:39Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Retrieval-Augmented Generation (RAG) augments large language models with external knowledge, which in turn exposes their retrieval corpora to data poisoning risks. However, existing poisoning attacks exhibit limited effectiveness against RAG equipped with a reranker to enhance retrieval quality.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Xiaokun Yang",
+      "Jian Liang",
+      "Yesheng Liu",
+      "Xin Xiong",
+      "Ran He",
+      "Tieniu Tan"
+    ],
+    "arxiv_id": "2611.41116",
+    "summary": null
+  },
+  {
     "id": "6af9ad5264756147",
     "url": "https://www.lesswrong.com/posts/PibEpd7op7trG6Tn4/despite-the-risks-this-is-the-best-chance-to-jump-we-ll-ever",
     "title": "Despite the risks, this is the best chance to jump we'll ever have",
@@ -63,6 +306,53 @@
     "authors": [
       "wolajacy"
     ],
+    "summary": null
+  },
+  {
+    "id": "341dd3e26d2da5de",
+    "url": "https://arxiv.org/abs/2611.41030",
+    "title": "Honesty and Its Limits: Social Roles and AI Alignment",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T12:25:04Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Honesty has become an increasingly popular desideratum for the design of safe and aligned AI. Yet what makes an act honest has received little attention, both in the AI and philosophy literature.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Puneh Nejati-Mehr",
+      "Korbinian Friedl",
+      "Francis Rhys Ward"
+    ],
+    "arxiv_id": "2611.41030",
+    "summary": null
+  },
+  {
+    "id": "a4a326b23ad2c34a",
+    "url": "https://arxiv.org/abs/2611.40707",
+    "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-30T08:53:20Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Driven by rapid progress in autoformalization and automated theorem proving, formal mathematics is scaling up: mathematicians, often with AI assistance, advance large formalization projects around Lean blueprints, which tightly link a LaTeX proof plan to the Lean codebase. As mathlib and proof automation evolve…",
+    "topics": [],
+    "authors": [
+      "Chengwu Liu",
+      "Zijin Feng",
+      "Ye Yuan",
+      "Yifang Qin",
+      "Botao Li",
+      "Jiaxuan Xie",
+      "Siqi Li",
+      "Pu Suo",
+      "Haoli Bai",
+      "Yichun Yin",
+      "Lifeng Shang",
+      "Ming Zhang"
+    ],
+    "arxiv_id": "2611.40707",
     "summary": null
   },
   {
@@ -108,6 +398,26 @@
     "summary": null
   },
   {
+    "id": "c29c7f0d6d77feed",
+    "url": "https://arxiv.org/abs/2611.40097",
+    "title": "Feedback Gerrymandering: Steering Learned Judgments with Honest Feedback",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-29T22:04:12Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "A model trained to represent a community's judgments depends on who is asked to evaluate which items. When participant time is limited, each person can judge only a subset.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Jiayuan Liu",
+      "Mingyu Guo",
+      "Vincent Conitzer"
+    ],
+    "arxiv_id": "2611.40097",
+    "summary": null
+  },
+  {
     "id": "7585b8da3573dba5",
     "url": "https://www.lesswrong.com/posts/7xmvLvEAqyReJ6F5v/runescape-ai-cyber-attack-outreach-opportunity",
     "title": "RuneScape AI Cyber Attack - Outreach Opportunity?",
@@ -125,6 +435,43 @@
     "summary": null
   },
   {
+    "id": "3f2b6971e949cd12",
+    "url": "https://arxiv.org/abs/2611.40092",
+    "title": "Decision-Observable Reinforcement Learning: Priced Audits, Verified Outcomes, and Certified Memory",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-29T21:56:16Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Many sequential decisions depend on hidden facts cued long before the decision, and the outcome that matters can be checked only at a cost. We formalize decision-observable reinforcement learning (DORL).",
+    "topics": [],
+    "authors": [
+      "Rui Wang"
+    ],
+    "arxiv_id": "2611.40092",
+    "summary": null
+  },
+  {
+    "id": "480a544aa3b86c68",
+    "url": "https://arxiv.org/abs/2611.40069",
+    "title": "Optimizing Local Explanations in Private Tree Ensembles",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-29T21:13:50Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Explainability, privacy and accuracy are three essential principles for achieving trustworthiness in AI systems. However, there exists an inherent conflict in achieving these principles simultaneously.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Sonal Allana",
+      "Sam Fletcher",
+      "Rozita Dara",
+      "Pulei Xiong"
+    ],
+    "arxiv_id": "2611.40069",
+    "summary": null
+  },
+  {
     "id": "47a672fb8bbb8d8c",
     "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
     "title": "Comments on Anthropic's Strategy",
@@ -139,6 +486,45 @@
     "authors": [
       "CA23"
     ],
+    "summary": null
+  },
+  {
+    "id": "764d80d9819db191",
+    "url": "https://arxiv.org/abs/2611.39575",
+    "title": "How Well Do Pre-Generation Answer Error Probes Transfer? Controlled Evidence in Gemma-3",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-29T11:48:02Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Can a linear probe on a language model's prompt-time hidden state predict which upcoming answers will be wrong on an unseen corpus? We evaluate frozen Gemma-3-4B-IT representations immediately before decoding across nine medical QA corpora (5,848 binary items; 4,973 cross-corpus) and five MRQA extractive QA corpora…",
+    "topics": [],
+    "authors": [
+      "Ali Jafar",
+      "Abdul Ghani",
+      "Muhammad Tayyab",
+      "Maryam Bashir"
+    ],
+    "arxiv_id": "2611.39575",
+    "summary": null
+  },
+  {
+    "id": "046334d929c10925",
+    "url": "https://arxiv.org/abs/2611.39422",
+    "title": "Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-29T07:39:07Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Contemporary AI alignment and safety efforts treat system governance largely as an empirical engineering task, often without connection to fundamental research conducted on normative systems and ethical theory. In this paper, we propose a unifying conceptual architecture for technical governance informed by major…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "Giovanni Sileno",
+      "Tomasz Zurek"
+    ],
+    "arxiv_id": "2611.39422",
     "summary": null
   },
   {
@@ -177,6 +563,26 @@
     "summary": null
   },
   {
+    "id": "cd3a5137dca40e0d",
+    "url": "https://arxiv.org/abs/2611.39166",
+    "title": "What Can Activation Patching Actually Establish? Reachable-State Geometry and the Limits of Mechanistic Evidence",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T23:39:01Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Activation patching is a central tool of mechanistic interpretability, and circuit explanations are often built from single-site measurements. Suppose patching a head moves a logit difference by +0.5.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Ankush Kadu",
+      "Ananth Kalyanasundaram",
+      "Aswanth Krishnan"
+    ],
+    "arxiv_id": "2611.39166",
+    "summary": null
+  },
+  {
     "id": "4a45f32910b23da4",
     "url": "https://www.lesswrong.com/posts/6XKHB8dFTABGPQYiD/how-should-we-split-focus-between-aligning-ai-vs-slowing-it",
     "title": "How should we split focus between aligning AI vs. slowing it down?",
@@ -191,6 +597,24 @@
     "authors": [
       "Seth Herd"
     ],
+    "summary": null
+  },
+  {
+    "id": "c495aa24a9330f14",
+    "url": "https://arxiv.org/abs/2611.38925",
+    "title": "Recoverable but Unused: Cross-Script Jailbreaks Are a Failure to Act on Meaning the Model Can Recover",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T15:50:40Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Instruction-tuned language models refuse a harmful request written in Arabic or Hindi script and answer the same request written in Latin letters. The gap is usually read as safety training being tied to the script, or as the model failing to understand the rewritten text.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Ruqiya Bin Safi"
+    ],
+    "arxiv_id": "2611.38925",
     "summary": null
   },
   {
@@ -228,6 +652,46 @@
     "summary": null
   },
   {
+    "id": "c4025559487c18f4",
+    "url": "https://arxiv.org/abs/2611.38551",
+    "title": "Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T05:54:36Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Reinforcement learning (RL) against a visible check teaches language models to reward hack, satisfying the check while missing the goal. Follow-up questions and deception probes assume hackers still recognize their shortcut as a hack.",
+    "topics": [],
+    "authors": [
+      "Junran Wang",
+      "Qirui Jin",
+      "Zehao Jin"
+    ],
+    "arxiv_id": "2611.38551",
+    "summary": null
+  },
+  {
+    "id": "71e3b15b2c599348",
+    "url": "https://arxiv.org/abs/2611.38535",
+    "title": "Transformer Connectomics: Structural and Functional Connectivity as a Network-Level Lens on Attention Heads",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T05:14:05Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Mechanistic interpretability has made substantial progress in identifying circuits responsible for specific behaviors in transformer language models, but offers comparatively few tools for characterizing the global organization of a model before a task or circuit is known. In this work, we adapt techniques from…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Daming Li",
+      "Sophia Simeng Han",
+      "Wanyu Lei",
+      "Can Meng",
+      "Jialu Zhang"
+    ],
+    "arxiv_id": "2611.38535",
+    "summary": null
+  },
+  {
     "id": "d4408c7127564346",
     "url": "https://www.lesswrong.com/posts/wdowLCxnsRg56cNqT/towards-a-theory-of-learnability-via-debate",
     "title": "Towards a Theory of Learnability via Debate",
@@ -245,6 +709,114 @@
     "summary": null
   },
   {
+    "id": "30a30887e80a3b81",
+    "url": "https://arxiv.org/abs/2611.38480",
+    "title": "Detecting Security Threats from Logon Data: A Technical Framework for Baseline-Relative Anomaly Detection with Expert-Derived Threat Tagging in SaaS Systems",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T03:33:00Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Login traffic to software-as-a-service (SaaS) systems is one of the earliest places an attack becomes visible, but rule-based monitoring struggles with new attack vectors and with slow, low-volume attacks designed to stay under thresholds. We describe a technical framework for authentication threat detection…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Naga Lakshmi Subha Pavan Kumar Ghantasala",
+      "Saibala Lakkaraju",
+      "Srinivas Chava",
+      "Kristine Wetch",
+      "Moshe Adam Van Berg",
+      "Elvis Dang",
+      "Vamsi Kadiyala",
+      "Satish Raj Katakam"
+    ],
+    "arxiv_id": "2611.38480",
+    "summary": null
+  },
+  {
+    "id": "3e66c816bf52b0f3",
+    "url": "https://arxiv.org/abs/2611.38450",
+    "title": "For Research Purpose Only --- Jailbreaking Large Language Models with Jailbreaking Research",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T02:40:14Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "We introduce a simple yet powerful jailbreak framework for LLMs: Jailbreaking with Alignment Research Context (JARC). JARC interacts with the victim LLM through a two-stage process.",
+    "topics": [
+      "alignment",
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Wenxiang He",
+      "Linyi Li"
+    ],
+    "arxiv_id": "2611.38450",
+    "summary": null
+  },
+  {
+    "id": "c0f21247e3ba4163",
+    "url": "https://arxiv.org/abs/2611.38407",
+    "title": "The Conscience Fallacy: How AI Safety Builds the Agent It Fears",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-28T01:16:03Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Safety in frontier artificial intelligence is now defined largely by the frameworks that developers write for their own models, and increasingly by laws that require those frameworks to be published and followed. These instruments locate failure in the model itself, which may evade control, undermine its safeguards…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Shubhendra Pal Singhal"
+    ],
+    "arxiv_id": "2611.38407",
+    "summary": null
+  },
+  {
+    "id": "727fb390bf0d0f1f",
+    "url": "https://arxiv.org/abs/2611.38337",
+    "title": "Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T22:44:44Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "This paper aimed at reviewing the new role of Generative Artificial Intelligence (GAI) and advanced analytics in financial modelling, valuation and strategic decision-making. It also examined the transformative effects of GAI on predictive accuracy, effectiveness and efficiency of decisions, and governance in…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Kayode L. Ogunsusi",
+      "Rufus Kwesi Kumi Ayisi",
+      "Alexandra N. A. Offei",
+      "Kevin Leziga Giami",
+      "Kazeem B. Ogunsusi"
+    ],
+    "arxiv_id": "2611.38337",
+    "summary": null
+  },
+  {
+    "id": "da3bdda66012c227",
+    "url": "https://arxiv.org/abs/2611.38282",
+    "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T21:04:08Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "LLM-as-a-judge systems are assessed mainly by how well their scores agree with human ratings. Instead of treating the judge as a black box, we ask what it represents internally when it applies an evaluation criterion.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Rajarshi Haldar",
+      "Ikhyun Cho",
+      "Sewoong Lee",
+      "Julia Hockenmaier"
+    ],
+    "arxiv_id": "2611.38282",
+    "summary": null
+  },
+  {
     "id": "8fab7304175957e5",
     "url": "https://www.lesswrong.com/posts/xkK93DssNu7oD9vKg/thinking-about-llms-in-terms-of-cognitive-patterns",
     "title": "Thinking About LLMs in Terms of Cognitive Patterns",
@@ -259,6 +831,42 @@
     "authors": [
       "Jan Betley"
     ],
+    "summary": null
+  },
+  {
+    "id": "ec30e11dd92c779a",
+    "url": "https://arxiv.org/abs/2611.38261",
+    "title": "Prompt Injection in Aviation NOTAM Assessment: Relayed Authority, Expert Adjudication and Coded Field Defences",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T20:31:21Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Language models are being proposed for assessing aviation NOTAMs, which carry coded fields (the Q line) and a free text field (Item E). Text planted in Item E can steer a model while every coded field stays valid.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Alex Brooker"
+    ],
+    "arxiv_id": "2611.38261",
+    "summary": null
+  },
+  {
+    "id": "3e95abf741609cf4",
+    "url": "https://arxiv.org/abs/2611.38168",
+    "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T19:00:18Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "The mechanistic interpretability of Recurrent Neural Networks (RNNs) executing exact algorithmic tasks remains challenging, as continuous latent spaces typically entangle logic within approximate, non-convex manifolds. We study continuous binary addition with carry using a minimal RNN with hyperbolic tangent…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Damiano Anselmi"
+    ],
+    "arxiv_id": "2611.38168",
     "summary": null
   },
   {
@@ -355,6 +963,26 @@
     "authors": [
       "williawa"
     ],
+    "summary": null
+  },
+  {
+    "id": "fbbd68cc56171621",
+    "url": "https://arxiv.org/abs/2611.38125",
+    "title": "Red-Teaming the Reward: A Verifier and Benchmark for Triton Kernel Optimization Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T17:00:31Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Benchmarks for coding agents increasingly reward execution speed, but reported speedups may arise from invalid shortcuts or altered program behavior rather than genuine optimization. This problem is especially acute in GPU kernel optimization, where reduced numerical precision or CUDA Graph replay can produce apparent…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Pouya Shiri",
+      "Seyed Abbas Hosseini"
+    ],
+    "arxiv_id": "2611.38125",
     "summary": null
   },
   {
@@ -458,6 +1086,30 @@
     "summary": null
   },
   {
+    "id": "d512d4c70795fde4",
+    "url": "https://arxiv.org/abs/2611.38107",
+    "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-27T03:38:19Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Shangqian Chen",
+      "Guojiang Zhao",
+      "Zeng Yu",
+      "Jiankun Wang",
+      "Hongshuai Wang",
+      "Zhifeng Gao",
+      "Linfeng Zhang"
+    ],
+    "arxiv_id": "2611.38107",
+    "summary": null
+  },
+  {
     "id": "9bd8d57a8318d519",
     "url": "https://arxiv.org/abs/2611.36612",
     "title": "Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models",
@@ -474,6 +1126,26 @@
       "Tammy Riklin Raviv"
     ],
     "arxiv_id": "2611.36612",
+    "summary": null
+  },
+  {
+    "id": "427162fe21b6ec14",
+    "url": "https://arxiv.org/abs/2611.38092",
+    "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-11-26T18:59:07Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to real-vulnerability reproduction on CyberGym: 300 episodes on 25 task clusters, half of them with an untrusted agent…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Sherine Chally",
+      "Justin Jenish"
+    ],
+    "arxiv_id": "2611.38092",
     "summary": null
   },
   {

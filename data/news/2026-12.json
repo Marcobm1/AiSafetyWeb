@@ -1,5 +1,223 @@
 [
   {
+    "id": "8fa9c26d31b98ee8",
+    "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
+    "title": "Ablating Emergent Misalignment via Empirical Neural Tangent Kernels",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T05:01:27Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "This work has been done as part of PIRAMID , in collaboration with Andrew Mack and Jennifer Lin . All code, experimental results, and scripts to recreate the figures are published in this repository We present the ability of eigenvectors of the empirical neural tangent kernel (eNTK) to modulate emergent misalignment…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Wuschel Schulz"
+    ],
+    "summary": null
+  },
+  {
+    "id": "5860632eb31903e8",
+    "url": "https://www.lesswrong.com/posts/yyW9rifbXMe6BgkPi/ai-safety-research-landscape-through-the-lens-of-fellowships",
+    "title": "AI safety research landscape through the lens of fellowships",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T04:23:14Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Over the last few years, I have been applying to short-term research assistant jobs (sometimes successfully), and for the last few months, specifically in AI safety (mostly unsuccessfully, so far). Applying mainly means reading faculty pages, then mentor pages, project after project.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Pranjal Garg"
+    ],
+    "summary": null
+  },
+  {
+    "id": "b622baafea81b4c6",
+    "url": "https://www.lesswrong.com/posts/fwA459eKCBJYYjygD/checking-an-ai-s-homework",
+    "title": "Checking an AI's homework",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T03:05:17Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "TL;DR. Researchers let Claude Opus 5.5 run a Hugging Face account for seven weeks with the goal of earning real OSS adoption.",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "joanv"
+    ],
+    "summary": null
+  },
+  {
+    "id": "f98d943fefa57e7f",
+    "url": "https://www.lesswrong.com/posts/r5o4GpEXfdahWuTFm/a-60-day-waiting-period-would-delay-asi-by-only-126-days",
+    "title": "A 60-day waiting period would delay ASI by only 126 days",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-02T17:10:06Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Dario Amodei has proposed that AI companies should, after training a new frontier model, wait 60 to 90 days before deploying that model for internal AI R&D. Anthropic has committed to a shorter, 14-day version of this.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Dewi Gould"
+    ],
+    "summary": null
+  },
+  {
+    "id": "d55407ab56e54c49",
+    "url": "https://arxiv.org/abs/2612.03862",
+    "title": "Evidence and Trends in AI Monitorability",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-02T13:57:31Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Developers cannot yet guarantee that AI systems will always behave as intended, and recent incidents show that they sometimes do not. The ability to track what agents are doing while in use, and to understand what happened after an incident, is ever more critical for AI safety.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Jordan Taylor",
+      "Nix Goldowsky-Dill",
+      "Thomas Read",
+      "Satvik Golechha",
+      "Rogan Inglis",
+      "Ed Fage",
+      "Marie Buhl",
+      "Joseph Bloom"
+    ],
+    "arxiv_id": "2612.03862",
+    "summary": null
+  },
+  {
+    "id": "55acf93c480522af",
+    "url": "https://arxiv.org/abs/2612.03329",
+    "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-02T07:38:38Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Bohan Lyu",
+      "Hengyu Fu",
+      "Zhifei Li",
+      "Siqiao Huang",
+      "Jiaru Zhang",
+      "Fang Wu",
+      "Wenduo Cheng",
+      "Wenkun He",
+      "Zichen Wang",
+      "Ji Xie",
+      "Shuaike Shen",
+      "Bingda Tang",
+      "Qixin Xu",
+      "Haozhe Jiang",
+      "Zixuan Wang",
+      "Xingyu Dang",
+      "Jingxu Xie",
+      "Zhining Zhang",
+      "Yucheng Yang",
+      "Haixu Wu",
+      "Kazusato Oko",
+      "Gan Luo",
+      "Ruogu Chen",
+      "Ming Liu",
+      "Jayden Teoh",
+      "Kunjun Li",
+      "Zirui Wang",
+      "Zeyun Deng",
+      "Benhao Huang",
+      "Sumanth Varambally",
+      "Salva Rühling Cachay",
+      "Kun Wang",
+      "Hantao Lou",
+      "Yihan Geng",
+      "Hermann Kumbong",
+      "Yichuan Wang",
+      "Wenhao Chai",
+      "Xingyang Li",
+      "Runhan Huang",
+      "Xiangcheng Zhang",
+      "Yanay Rosen",
+      "Xinyue Ai",
+      "Zeyuan Hu",
+      "Evan Trop",
+      "Fan Nie",
+      "Haotian Ye",
+      "Yiran Zhang",
+      "Rushi Qiang",
+      "Yunjia He",
+      "Xinghan Li",
+      "Yuetai Li",
+      "Xinyang Han",
+      "Chengshuai Shi",
+      "Yadi Cao",
+      "Ruqi Zhang",
+      "Ziran Wang",
+      "Chao Beyond Zhou",
+      "Rose Yu",
+      "Serina Chang",
+      "Max Simchowitz",
+      "Louis-Philippe Morency",
+      "Jian Ma",
+      "Yilun Du",
+      "Kannan Ramchandran",
+      "Trevor Darrell",
+      "Pieter Abbeel",
+      "Jason D. Lee",
+      "Jose Blanchet",
+      "Jure Leskovec",
+      "Ravi Netravali",
+      "Tri Dao",
+      "Danqi Chen",
+      "Jiantao Jiao",
+      "Ion Stoica",
+      "Dawn Song"
+    ],
+    "arxiv_id": "2612.03329",
+    "summary": null
+  },
+  {
+    "id": "1ec59ff9b1cfaf7c",
+    "url": "https://www.lesswrong.com/posts/qKYx5NRsMcyadY8Bk/concrete-directions-for-preventing-ais-from-sabotaging",
+    "title": "Concrete directions for preventing AIs from sabotaging safety research",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-02T03:56:47Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Stopping AI researchers from sabotaging AI safety research is one of the most important problems we need to solve before we hand alignment research off to AI systems. In \" Preventing AI research sabotage will be very hard \", I argued that current techniques aren’t good enough.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "keshavs"
+    ],
+    "summary": null
+  },
+  {
+    "id": "257bab04e1f6a924",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-02T00:00:00Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "summary": null
+  },
+  {
     "id": "d565743a708f37b8",
     "url": "https://www.lesswrong.com/posts/aFknizqECEDykgxdw/preventing-ai-research-sabotage-will-be-very-hard",
     "title": "Preventing AI research sabotage will be very hard",
@@ -34,6 +252,30 @@
     "summary": null
   },
   {
+    "id": "87a6f7ae717c276f",
+    "url": "https://arxiv.org/abs/2612.02289",
+    "title": "MASTER: Medical Annotation Skills Transferred from Expert Recordings",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T17:37:32Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Existing medical segmentation agents primarily orchestrate pretrained interactive segmentation models, but fail to capture experts' procedural annotation knowledge and transfer it to unseen subjects and segmentation tasks. To address these limitations, we present MASTER, an agentic framework that learns executable…",
+    "topics": [],
+    "authors": [
+      "Xinliu Zhong",
+      "Jialu Liu",
+      "Ruiying Liu",
+      "Yue Yu",
+      "Yifei Wang",
+      "Nikolay Y. Yordanov",
+      "Adam E. Goldman-Yassen",
+      "Chuan Huang",
+      "Yun Wang"
+    ],
+    "arxiv_id": "2612.02289",
+    "summary": null
+  },
+  {
     "id": "359c569ae619fd14",
     "url": "https://www.lesswrong.com/posts/c4utcmnHJ8trf7wxi/models-can-exploit-quantization-awareness-to-sabotage-1",
     "title": "Models can exploit quantization awareness to sabotage distillation and evade probes",
@@ -65,6 +307,28 @@
     "summary": null
   },
   {
+    "id": "1ae7dcc4b96f99d7",
+    "url": "https://arxiv.org/abs/2612.01883",
+    "title": "Who Is in the Image? Benchmarking Any Identity Anonymization in Multimodal Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T14:20:23Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "We study the novel problem of preventing identity leakage of any individual in Multimodal Large Language Models (MLLMs). To enable standardized evaluation in this new setting, we introduce TUTUS, a multimodal benchmark that assesses anonymization along three complementary desiderata: identity suppression, utility…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Simone Caldarella",
+      "Matteo Farina",
+      "Rahaf Aljundi",
+      "Elisa Ricci",
+      "Massimiliano Mancini"
+    ],
+    "arxiv_id": "2612.01883",
+    "summary": null
+  },
+  {
     "id": "6121fa4c391a2436",
     "url": "https://www.lesswrong.com/posts/fkr2n2qGvmRwiqWfk/forecasting-alpha-is-running-out",
     "title": "Forecasting alpha is running out.",
@@ -82,6 +346,42 @@
     "summary": null
   },
   {
+    "id": "217810943b8c578e",
+    "url": "https://arxiv.org/abs/2612.01593",
+    "title": "A Time Series is Worth 24 Features: Reading Time Series Shapes with Sparse Autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T11:39:03Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Plots let vision-language models answer questions about time series by reading patterns such as trends, cycles, and spikes. The model sees those patterns alongside the colors used to draw them, so a simple change of palette can alter its visual representation even when the underlying signal is identical.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Ilya Kuleshov",
+      "Artyom Sabitov",
+      "Alexey Zaytsev"
+    ],
+    "arxiv_id": "2612.01593",
+    "summary": null
+  },
+  {
+    "id": "4b66ef1fb3b9447b",
+    "url": "https://arxiv.org/abs/2612.01434",
+    "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T09:54:56Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Coding agents can write code faster than developers can review it. Simply attempting to accelerate code review does not address two problems that Bainbridge identified more than 40 years ago: human operators struggle to detect infrequent failures and gradually lose the skills required to intervene when automation…",
+    "topics": [],
+    "authors": [
+      "Christoph Treude"
+    ],
+    "arxiv_id": "2612.01434",
+    "summary": null
+  },
+  {
     "id": "0e821db025f547a2",
     "url": "https://metr.org/notes/2026-12-01-takeaways-from-practicing-incident-investigation",
     "title": "Takeaways from practicing incident investigation",
@@ -94,6 +394,133 @@
       "evals",
       "governance"
     ],
+    "summary": null
+  },
+  {
+    "id": "2e9c84af28c1d9fe",
+    "url": "https://arxiv.org/abs/2612.01196",
+    "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T07:42:07Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model and assessed in a single interaction setup. We argue instead that AI safety must also be evaluated…",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "Jeongmin Lee",
+      "Seung Yun",
+      "Jinxia Huang"
+    ],
+    "arxiv_id": "2612.01196",
+    "summary": null
+  },
+  {
+    "id": "e14a61ef8a790a95",
+    "url": "https://arxiv.org/abs/2612.01145",
+    "title": "Refusal Steering Creates Capable and Dangerous Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T07:09:22Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Refusal direction steering is an established weight level jailbreak for single turn LLMs. We test whether the intervention transfers to the agentic setting on four open weight families spanning dense, mixture of experts, and hybrid attention architectures.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Vincent Siu",
+      "Vlad Pavlovich",
+      "Glenn Grant-Richards",
+      "Navodit Maheshwari",
+      "Yujin Potter",
+      "Dawn Song",
+      "Chenguang Wang"
+    ],
+    "arxiv_id": "2612.01145",
+    "summary": null
+  },
+  {
+    "id": "30ad5c8d734073a4",
+    "url": "https://arxiv.org/abs/2612.01133",
+    "title": "AUTOEMBED: Can Coding Agents Train Text Embedding Models?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T06:59:02Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Can coding agents autonomously train useful text embedding models? We introduce \\textsc{AutoEmbed}, a configurable framework and benchmark for developing and evaluating embedding models under fixed budgets.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Adnan El Assadi",
+      "Isaac Chung",
+      "Deep Shah"
+    ],
+    "arxiv_id": "2612.01133",
+    "summary": null
+  },
+  {
+    "id": "dcda8a160706d4b3",
+    "url": "https://arxiv.org/abs/2612.01116",
+    "title": "CulturaVerse: Culturally-Aware Multilingual Jailbreak Attacks on Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T06:50:37Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Large language models (LLMs) are aligned through instruction tuning, preference optimization, and other post-training techniques intended to align their behavior with human values and safety policies. These techniques aim to make models refuse requests for harmful content.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Saikat Mondal",
+      "Deeksha Varshney",
+      "Mamta",
+      "Lokesh Sahuji",
+      "Asif Ekbal"
+    ],
+    "arxiv_id": "2612.01116",
+    "summary": null
+  },
+  {
+    "id": "be00e09412f64ca0",
+    "url": "https://arxiv.org/abs/2612.00967",
+    "title": "The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T04:55:10Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "How does the dose of corruption fine-tuning affect how often a language model misreports a fact supplied in its prompt? How does that dose affect what an activation probe can measure afterward?",
+    "topics": [],
+    "authors": [
+      "Wei Alexander Xin",
+      "Vikas Chelur",
+      "Rithika Devarakonda"
+    ],
+    "arxiv_id": "2612.00967",
+    "summary": null
+  },
+  {
+    "id": "058662477b992de2",
+    "url": "https://arxiv.org/abs/2612.00787",
+    "title": "Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T02:44:17Z",
+    "fetched_at": "2026-12-03T05:59:17Z",
+    "excerpt": "Activation steering controls the behavior of large language models (LLMs) by intervening in their internal activations. We focus on Directional Ablation, which is a representative approach to suppress refusal behavior by removing the activation component along a Difference-in-Means (DIM) direction between harmful and…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Keiji Inoue",
+      "Chansu Han",
+      "Yoshinari Takeishi",
+      "Takeshi Takahashi",
+      "Jun'ichi Takeuchi"
+    ],
+    "arxiv_id": "2612.00787",
     "summary": null
   }
 ]
