@@ -1,4 +1,209 @@
 {
+  "arxiv:2612.06139": {
+    "id": "arxiv:2612.06139",
+    "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+    "authors": [
+      "Frederic Lemieux",
+      "Shadi Abouzeid"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.06139",
+    "abstract": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance.",
+    "detected": "2026-12-04",
+    "topics": []
+  },
+  "arxiv:2612.06014": {
+    "id": "arxiv:2612.06014",
+    "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+    "authors": [
+      "John Francis",
+      "Jonathan Bright",
+      "John D Gallacher"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.06014",
+    "abstract": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres?",
+    "detected": "2026-12-04",
+    "topics": [
+      "governance"
+    ]
+  },
+  "arxiv:2612.05682": {
+    "id": "arxiv:2612.05682",
+    "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+    "authors": [
+      "Sarthak Senapati",
+      "Parijat Chatterjee",
+      "Sutanshu Saksena Raj",
+      "Daksh Maan",
+      "Avinash Benki"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.05682",
+    "abstract": "Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet.",
+    "detected": "2026-12-04",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.05675": {
+    "id": "arxiv:2612.05675",
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "authors": [
+      "Tong Zheng",
+      "Yanshuo Chen",
+      "Xidong Wu",
+      "Zheng Zhang",
+      "Ruoqiao Wei",
+      "Meiqi Guo",
+      "Huiwen Bao",
+      "Rui Liu",
+      "Yisi Liu",
+      "Hance Su",
+      "Kelin Yu",
+      "Mingtian Tan",
+      "Tianxin Wei",
+      "Guannan Qu",
+      "Xinwu Cheng",
+      "Heng Huang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.05675",
+    "abstract": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can…",
+    "detected": "2026-12-04",
+    "topics": [
+      "evals",
+      "governance"
+    ]
+  },
+  "arxiv:2612.05667": {
+    "id": "arxiv:2612.05667",
+    "title": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+    "authors": [
+      "David Hartmann",
+      "Hadi Asghari",
+      "Bettina Berendt",
+      "Arman Noroozian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.05667",
+    "abstract": "Generative AI chatbot services increasingly answer user prompts by retrieving and synthesising web content, intensifying tensions over the bots that scour the open web. In the absence of other low-barrier technical solutions, the Robots Exclusion Protocol (robots.txt) remains the primary way for web publishers to…",
+    "detected": "2026-12-04",
+    "topics": []
+  },
+  "arxiv:2612.05583": {
+    "id": "arxiv:2612.05583",
+    "title": "SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness",
+    "authors": [
+      "Yuanwei Wu",
+      "Kanye Ye Wang",
+      "Yicheng Li",
+      "Nanjun Zhou",
+      "Yunlong Mao",
+      "Sheng Zhong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.05583",
+    "abstract": "Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies. Reliable evaluation is essential for comparing attack effectiveness and assessing defenses, yet existing methods differ in their criteria, judgment procedures, and…",
+    "detected": "2026-12-04",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.05127": {
+    "id": "arxiv:2612.05127",
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "authors": [
+      "Josip Vrdoljak",
+      "Manuj Garg",
+      "Akash Singh",
+      "Jalaj Garg",
+      "Alex Yarotsky",
+      "Sam Pigott",
+      "Bas Steunebrink"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.05127",
+    "abstract": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure.",
+    "detected": "2026-12-04",
+    "topics": [
+      "evals",
+      "governance",
+      "security"
+    ]
+  },
+  "arxiv:2612.04874": {
+    "id": "arxiv:2612.04874",
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+    "authors": [
+      "Zaid Khan",
+      "Joykirat Singh",
+      "Runchu Tian",
+      "Justin Chih-Yao Chen",
+      "Akshay Nambi",
+      "Hyunji Lee",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04874",
+    "abstract": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments.",
+    "detected": "2026-12-04",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.04671": {
+    "id": "arxiv:2612.04671",
+    "title": "Taxonomy-Guided Sparse Autoencoders for Biologically Meaningful Concepts",
+    "authors": [
+      "Fangxun Liu",
+      "Jianyang Gu",
+      "Tsui-Wei Weng",
+      "Wei-Lun Chao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04671",
+    "abstract": "Biological traits provide a common basis for comparing organisms and understanding evolutionary and ecological relationships among Earth's millions of species. Yet extracting and characterizing these traits requires extensive expert effort.",
+    "detected": "2026-12-04",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.04545": {
+    "id": "arxiv:2612.04545",
+    "title": "Intelligence as a Resource",
+    "authors": [
+      "Sebastien Krier"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04545",
+    "abstract": "Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational…",
+    "detected": "2026-12-04",
+    "topics": [
+      "alignment",
+      "governance"
+    ]
+  },
+  "arxiv:2612.04420": {
+    "id": "arxiv:2612.04420",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "authors": [
+      "Amit Sarker",
+      "Shlomo Zilberstein",
+      "Moumita Choudhury",
+      "Mason Nakamura",
+      "Saaduddin Mahmud"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.04420",
+    "abstract": "AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn.",
+    "detected": "2026-12-04",
+    "topics": [
+      "alignment"
+    ]
+  },
   "arxiv:2612.03862": {
     "id": "arxiv:2612.03862",
     "title": "Evidence and Trends in AI Monitorability",

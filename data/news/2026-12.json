@@ -1,5 +1,299 @@
 [
   {
+    "id": "be5ad20eb61a5987",
+    "url": "https://www.lesswrong.com/posts/efWFXY6KghWeiKEY7/dwarkesh-on-public-model-release",
+    "title": "Dwarkesh on public model release",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-04T04:30:57Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Dwarkesh Patel put out a video essay ( text version ) that riffs on Dario Amodei's proposal for limiting the speed of RSI by imposing a waiting period (say, of 60 days) before a new model can be used to train its successor. Dwarkesh agrees with Dario that this would be a good idea, but thinks that as an additional…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "AdamYedidia"
+    ],
+    "summary": null
+  },
+  {
+    "id": "eb76141d2f1beb20",
+    "url": "https://www.alignmentforum.org/posts/E9autEXtf8kfaGhg8/toward-a-science-of-rl-dynamics-introducing-trait-selection",
+    "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-04T00:52:02Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "arXiv | Apollo Blog | Data | Code This is the second of two posts. The first describes Apollo Research’s vision for RL dynamics.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Teun van der Weij"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ecda5066483c93c2",
+    "url": "https://www.lesswrong.com/posts/h8jvRHDAEYBFwgrgN/monitorability-is-trainable-post-training-for-cot",
+    "title": "Monitorability Is Trainable: Post-Training for CoT Monitorability",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T20:39:09Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Usman Anwar*, Tim Bakker*, Christos Louizos, David Krueger. Paper: arXiv:2610.29734 TL;DR We propose adding a post-training stage that targets CoT monitorability directly by rewarding CoTs that are informative -- in the mutual information (MI) sense -- about the model's own output.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Tim B Bakker"
+    ],
+    "summary": null
+  },
+  {
+    "id": "cae2b026c830e614",
+    "url": "https://www.alignmentforum.org/posts/TEZthBYD3Qimmb6SK/toward-a-science-of-rl-dynamics",
+    "title": "Toward a science of RL dynamics",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-03T19:22:24Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "TL;DR . In this blog post, we argue for a science of RL dynamics as a crucial pillar in AI safety [1] to enable principled mitigations that remain robust for future RL training.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Teun van der Weij"
+    ],
+    "summary": null
+  },
+  {
+    "id": "fbe06a2a601ca233",
+    "url": "https://www.lesswrong.com/posts/aFnYtStpovKy7fnYf/ai-197-beware-the-handover",
+    "title": "AI #197: Beware the Handover",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T18:08:15Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "I had to go back to the full seven-day schedule this week now that I am back from vacation, and I am still behind. Too many big things are happening.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Zvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "d80307666f5029a4",
+    "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a",
+    "title": "How Does Reinforcement Learning Select for Model Cognition? A Case Study of Verbalised Evaluation Awareness in Olmo 3",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-03T17:55:22Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "TL;DR: We perform Post-Training Diffing experiments to isolate a particular dataset within the Dolci training stack—precise instruction following—as likely partially causally responsible for Olmo-3.1-32B's high rates of verbalised evaluation awareness (VEA). Concretely, we demonstrate that upsampling this environment…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Edward James Young"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0a0101ffd41c8ae3",
+    "url": "https://arxiv.org/abs/2612.06139",
+    "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T17:38:49Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance.",
+    "topics": [],
+    "authors": [
+      "Frederic Lemieux",
+      "Shadi Abouzeid"
+    ],
+    "arxiv_id": "2612.06139",
+    "summary": null
+  },
+  {
+    "id": "cfc8f97902d031af",
+    "url": "https://arxiv.org/abs/2612.06014",
+    "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T16:26:04Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres?",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "John Francis",
+      "Jonathan Bright",
+      "John D Gallacher"
+    ],
+    "arxiv_id": "2612.06014",
+    "summary": null
+  },
+  {
+    "id": "cf4c73d79350a6db",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-03T14:00:00Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "b43b5e1c6f8c835c",
+    "url": "https://arxiv.org/abs/2612.05682",
+    "title": "Same Request, Another Script, Opposite Verdicts: LLM Safety Judges on Script-Swapped Jailbreaks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T13:35:07Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Multilingual jailbreak results are scored by LLM judges and safety guards that are validated, if at all, on original-script text. We test whether those judges survive a simple re-encoding: writing an Indian-language request in another Indian alphabet.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Sarthak Senapati",
+      "Parijat Chatterjee",
+      "Sutanshu Saksena Raj",
+      "Daksh Maan",
+      "Avinash Benki"
+    ],
+    "arxiv_id": "2612.05682",
+    "summary": null
+  },
+  {
+    "id": "14970be6f2f9c7df",
+    "url": "https://arxiv.org/abs/2612.05675",
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T13:26:12Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basic question open: how reliably can…",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Tong Zheng",
+      "Yanshuo Chen",
+      "Xidong Wu",
+      "Zheng Zhang",
+      "Ruoqiao Wei",
+      "Meiqi Guo",
+      "Huiwen Bao",
+      "Rui Liu",
+      "Yisi Liu",
+      "Hance Su",
+      "Kelin Yu",
+      "Mingtian Tan",
+      "Tianxin Wei",
+      "Guannan Qu",
+      "Xinwu Cheng",
+      "Heng Huang"
+    ],
+    "arxiv_id": "2612.05675",
+    "summary": null
+  },
+  {
+    "id": "b73f1c2dc598382e",
+    "url": "https://arxiv.org/abs/2612.05667",
+    "title": "A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T13:19:29Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Generative AI chatbot services increasingly answer user prompts by retrieving and synthesising web content, intensifying tensions over the bots that scour the open web. In the absence of other low-barrier technical solutions, the Robots Exclusion Protocol (robots.txt) remains the primary way for web publishers to…",
+    "topics": [],
+    "authors": [
+      "David Hartmann",
+      "Hadi Asghari",
+      "Bettina Berendt",
+      "Arman Noroozian"
+    ],
+    "arxiv_id": "2612.05667",
+    "summary": null
+  },
+  {
+    "id": "167bec30d502a82b",
+    "url": "https://arxiv.org/abs/2612.05583",
+    "title": "SoK: Understanding the Gap Between Jailbreak Evaluation Scores and Attack Effectiveness",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T12:33:39Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Jailbreak attacks use crafted prompts or interactions to make large language models (LLMs) generate responses that violate their safety policies. Reliable evaluation is essential for comparing attack effectiveness and assessing defenses, yet existing methods differ in their criteria, judgment procedures, and…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Yuanwei Wu",
+      "Kanye Ye Wang",
+      "Yicheng Li",
+      "Nanjun Zhou",
+      "Yunlong Mao",
+      "Sheng Zhong"
+    ],
+    "arxiv_id": "2612.05583",
+    "summary": null
+  },
+  {
+    "id": "ec02305e0a9f653f",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "title": "How we measure alignment",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-03T12:00:00Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "topics": [
+      "alignment",
+      "evals",
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "258f07b5281efefb",
+    "url": "https://arxiv.org/abs/2612.05127",
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T07:11:43Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure.",
+    "topics": [
+      "evals",
+      "governance",
+      "security"
+    ],
+    "authors": [
+      "Josip Vrdoljak",
+      "Manuj Garg",
+      "Akash Singh",
+      "Jalaj Garg",
+      "Alex Yarotsky",
+      "Sam Pigott",
+      "Bas Steunebrink"
+    ],
+    "arxiv_id": "2612.05127",
+    "summary": null
+  },
+  {
     "id": "8fa9c26d31b98ee8",
     "url": "https://www.lesswrong.com/posts/bf9HcdTYsXCBbhY7w/ablating-emergent-misalignment-via-empirical-neural-tangent",
     "title": "Ablating Emergent Misalignment via Empirical Neural Tangent Kernels",
@@ -49,6 +343,86 @@
     "authors": [
       "joanv"
     ],
+    "summary": null
+  },
+  {
+    "id": "9f0fe9b9d673761d",
+    "url": "https://arxiv.org/abs/2612.04874",
+    "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T02:58:18Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Zaid Khan",
+      "Joykirat Singh",
+      "Runchu Tian",
+      "Justin Chih-Yao Chen",
+      "Akshay Nambi",
+      "Hyunji Lee",
+      "Elias Stengel-Eskin",
+      "Mohit Bansal"
+    ],
+    "arxiv_id": "2612.04874",
+    "summary": null
+  },
+  {
+    "id": "9a65e85abcb3bbf2",
+    "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+    "title": "Interpretability team priorities update",
+    "source": "Transformer Circuits Thread (Anthropic)",
+    "source_id": "transformer-circuits",
+    "published": "2026-12-03T00:00:00Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "We describe our team's current research directions, which are now geared toward present-day safety applications. We're focusing on monitoring unverbalized misalignment and root-causing unwanted behaviors, alongside basic science of model cognition and generalization.",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ],
+    "summary": null
+  },
+  {
+    "id": "8478c208a9ce8b48",
+    "url": "https://arxiv.org/abs/2612.04671",
+    "title": "Taxonomy-Guided Sparse Autoencoders for Biologically Meaningful Concepts",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-02T21:53:13Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Biological traits provide a common basis for comparing organisms and understanding evolutionary and ecological relationships among Earth's millions of species. Yet extracting and characterizing these traits requires extensive expert effort.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Fangxun Liu",
+      "Jianyang Gu",
+      "Tsui-Wei Weng",
+      "Wei-Lun Chao"
+    ],
+    "arxiv_id": "2612.04671",
+    "summary": null
+  },
+  {
+    "id": "34044dbc1bf98cce",
+    "url": "https://arxiv.org/abs/2612.04545",
+    "title": "Intelligence as a Resource",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-02T19:29:40Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "Sebastien Krier"
+    ],
+    "arxiv_id": "2612.04545",
     "summary": null
   },
   {
@@ -232,6 +606,28 @@
     "authors": [
       "keshavs"
     ],
+    "summary": null
+  },
+  {
+    "id": "6cf8383edeab5e74",
+    "url": "https://arxiv.org/abs/2612.04420",
+    "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-01T19:17:16Z",
+    "fetched_at": "2026-12-04T06:40:26Z",
+    "excerpt": "AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Amit Sarker",
+      "Shlomo Zilberstein",
+      "Moumita Choudhury",
+      "Mason Nakamura",
+      "Saaduddin Mahmud"
+    ],
+    "arxiv_id": "2612.04420",
     "summary": null
   },
   {
