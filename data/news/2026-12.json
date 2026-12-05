@@ -1,5 +1,109 @@
 [
   {
+    "id": "254f2c4fd7486b91",
+    "url": "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
+    "title": "The Seven Virtues of Informing",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T13:25:54Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "As an individual, your strength as a rationalist is your ability to be more confused by fiction than reality . In a group, a strong rationalist is someone for whom the truth flows through them freely, but falsehood encounters friction.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Ben Pace"
+    ],
+    "summary": null
+  },
+  {
+    "id": "41710db1118b367f",
+    "url": "https://www.lesswrong.com/posts/CjSAinoXjz6YtLefr/alignment-might-be-hard-for-us-and-easy-for-them",
+    "title": "Alignment might be hard for us and easy for them",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T10:11:01Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "Here's an argument I love but disagree with: if alignment is hard for us, it's hard for AIs too. There might be a feedback loop that prevents an intelligence explosion, or at least slows it down.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "frmsaul"
+    ],
+    "summary": null
+  },
+  {
+    "id": "5c077e307f846729",
+    "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
+    "title": "Current AIs beat you on benchmarks",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T06:41:28Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "Current AIs beat you on benchmarks. But trillions of copies of you running at 1000x speed may be capable of taking over.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Fabien Roger"
+    ],
+    "summary": null
+  },
+  {
+    "id": "19c697ab5a985229",
+    "url": "https://www.lesswrong.com/posts/7Q8r9LJ8AKBuacaJR/dario-amodei-disavowed-ai-handoverism-i-don-t-believe-him",
+    "title": "Dario Amodei disavowed AI handoverism. I don't believe him.",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T04:01:45Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "Last week, Amodei rejected the idea that he, or Anthropic, supports handover. But this is a reasonable inference from his writing - and the much more explicit statements of other Anthropic leaders.",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "Connor Williams"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2d3cc6c5844cc643",
+    "url": "https://www.lesswrong.com/posts/XF2BmgQDzjsrpWZrH/moral-grandstanding-as-pillar-of-ethical-society",
+    "title": "Moral Grandstanding As Pillar of Ethical Society",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-04T19:33:29Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "I have been following the debate around Scott Alexander's position that, in the absence of a global treaty slowing down AI development, he backs whichever AI company is marginally more alignment-pilled than the rest. Furthermore, he is annoyed about people pressuring them to stop building products that are liable to…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "Ben Pace"
+    ],
+    "summary": null
+  },
+  {
+    "id": "578277b2d3b9cf21",
+    "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
+    "title": "My AGI safety research: 2026 review, ’27 plans",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-04T16:00:39Z",
+    "fetched_at": "2026-12-05T14:58:49Z",
+    "excerpt": "Previous: 2025 , 2024 , 2022 “Our greatest fear should not be of failure, but of succeeding at something that doesn't really matter.” – attributed to DL Moody JASON: “We can get mythical animals? Maybe I’ll get a [robustly positive AI x-risk intervention].” ELEANOR: “[Robustly positive AI x-risk interventions] are…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Steven Byrnes"
+    ],
+    "summary": null
+  },
+  {
     "id": "be5ad20eb61a5987",
     "url": "https://www.lesswrong.com/posts/efWFXY6KghWeiKEY7/dwarkesh-on-public-model-release",
     "title": "Dwarkesh on public model release",
