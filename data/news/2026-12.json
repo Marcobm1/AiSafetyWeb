@@ -1,5 +1,39 @@
 [
   {
+    "id": "e016ff73c7154968",
+    "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
+    "title": "Frontier models fold proteins with recall, not reasoning",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-06T07:25:35Z",
+    "fetched_at": "2026-12-06T14:58:11Z",
+    "excerpt": "Recently, many people on twitter have been talking about generalized models – i.e., our favorite frontier reasoning models – overtaking specialized models like AlphaFold. [1] This, to my knowledge, started with Rowan’s inverse-folding with LLMs [2] and went appropriately viral after releases from both Anthropic and…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Jonathan Ouyang"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ee04281af7556c26",
+    "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+    "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T14:51:06Z",
+    "fetched_at": "2026-12-06T14:58:11Z",
+    "excerpt": "TL;DR: This post collects evidence to show that base-model perplexities are strongly correlated with the subsequent finetuned models' no-chain-of-thought capabilities. All frontier labs should publish the relationship between their base model perplexities and their no-CoT time horizons , as OpenAI has already done .",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "draganover"
+    ],
+    "summary": null
+  },
+  {
     "id": "254f2c4fd7486b91",
     "url": "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
     "title": "The Seven Virtues of Informing",
@@ -34,6 +68,20 @@
     "summary": null
   },
   {
+    "id": "a51c4b1889a053ca",
+    "url": "https://metr.org/notes/2026-12-05-possible-explanation-for-trend-break-discrepancies",
+    "title": "OpenAI perplexity shows a trend break, but we don’t see this in agentic capability measures like ECI and MCI. We present a possible reconciliation: models differ in their ability to utilize multiple output tokens.",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-05T08:00:00Z",
+    "fetched_at": "2026-12-06T14:58:11Z",
+    "excerpt": "In this post we present a possible explanation for why OpenAI’s perplexity data shows a pronounced trend break, whilst some capability metrics like ECI (Epoch Capability Index) and MCI ( METR Capability Index ) do not. In short, we think that models also differ in their ability to effectively use multiple output…",
+    "topics": [
+      "evals"
+    ],
+    "summary": null
+  },
+  {
     "id": "5c077e307f846729",
     "url": "https://www.lesswrong.com/posts/bzQccAwaqDvaTW8f9/current-ais-beat-you-on-benchmarks",
     "title": "Current AIs beat you on benchmarks",
@@ -47,6 +95,23 @@
     ],
     "authors": [
       "Fabien Roger"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0347561a61d30d8c",
+    "url": "https://www.lesswrong.com/posts/hCs3LvHjSYuKWpcKa/7-possible-labels-to-replace-doomer",
+    "title": "7 possible labels to replace \"Doomer\"",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-05T05:55:18Z",
+    "fetched_at": "2026-12-06T14:58:11Z",
+    "excerpt": "Feel free to skip to the name suggestions It's long been noted that \"doomer\" is not a great name for those of us who think advanced AI poses an extreme risk to humanity and by default does not go well, therefore warranting actions such as investing heavily in AI alignment/safety and delaying building overly powerful…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Ruby"
     ],
     "summary": null
   },
