@@ -1,5 +1,39 @@
 [
   {
+    "id": "7db9117a0237e834",
+    "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai",
+    "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+    "source": "Import AI",
+    "source_id": "import-ai",
+    "published": "2026-12-07T14:02:45Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Jack Clark"
+    ],
+    "summary": null
+  },
+  {
+    "id": "22b901f2b8d4cebf",
+    "url": "https://www.lesswrong.com/posts/TRGfxCskda3toymhD/in-search-of-ai-druidry-1",
+    "title": "In Search of AI Druidry",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-07T06:19:25Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Sequel to Green = Life - Rectangle . Epistemic status: exploratory—trying to develop a language for a cluster of promising, unorthodox alignment work.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Sam Worthington"
+    ],
+    "summary": null
+  },
+  {
     "id": "e016ff73c7154968",
     "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
     "title": "Frontier models fold proteins with recall, not reasoning",
@@ -152,6 +186,49 @@
     "summary": null
   },
   {
+    "id": "dd45a827b99dd199",
+    "url": "https://arxiv.org/abs/2612.07896",
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T18:02:32Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study enzyme-function representations in ESM-2 using layer-wise probing, sparse autoencoders (SAEs), and causal intervention.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Amartya Hatua",
+      "Ashley Nicole Babjac",
+      "Adrienne Hoarfrost"
+    ],
+    "arxiv_id": "2612.07896",
+    "summary": null
+  },
+  {
+    "id": "957bc537f6a8c6b7",
+    "url": "https://arxiv.org/abs/2612.07792",
+    "title": "HaarSAE: A Concept Is a Neighbourhood, Not an Atom",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T16:47:45Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Sparse autoencoders (SAEs) report which dictionary atoms are active as a flat list of indices. Visual concepts, however, are often carried by neighbourhoods of correlated atoms, so two images of the same concept can activate disjoint index sets.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Andrzej Bedychaj",
+      "Adam Wróbel",
+      "Łukasz Struski",
+      "Marek Śmieja",
+      "Marcin Kurdziel",
+      "Jacek Tabor"
+    ],
+    "arxiv_id": "2612.07792",
+    "summary": null
+  },
+  {
     "id": "578277b2d3b9cf21",
     "url": "https://www.alignmentforum.org/posts/HSHzrZgTK7DC3YHeG/my-agi-safety-research-2026-review-27-plans",
     "title": "My AGI safety research: 2026 review, ’27 plans",
@@ -166,6 +243,96 @@
     "authors": [
       "Steven Byrnes"
     ],
+    "summary": null
+  },
+  {
+    "id": "3e35d7ad559c967a",
+    "url": "https://arxiv.org/abs/2612.07587",
+    "title": "Say What You See: Interpretable Sparse Autoencoder Gating for Vision-Language Hallucination Reduction",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T14:51:25Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Vision-language models hallucinate, emitting tokens whose semantics the image does not support. Existing decoding-time corrections rely on brittle contrastive signals and provide no explicit account of what the image contains.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Yiting Liu",
+      "Zhi-Hong Deng"
+    ],
+    "arxiv_id": "2612.07587",
+    "summary": null
+  },
+  {
+    "id": "14307d2e2d8b3dd3",
+    "url": "https://arxiv.org/abs/2612.07401",
+    "title": "CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T12:47:09Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs independently generate candidate fabricated multi-turn…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Francisco J. Cortés-Delgado",
+      "Mario Rodríguez Béjar",
+      "Giulio Zizzo",
+      "William F. Shen",
+      "Antonio Skarmeta",
+      "Stefano Braghin",
+      "Jose L. Hernandez-Ramos"
+    ],
+    "arxiv_id": "2612.07401",
+    "summary": null
+  },
+  {
+    "id": "0f42a069184f6eef",
+    "url": "https://arxiv.org/abs/2612.07331",
+    "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T11:36:34Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models.",
+    "topics": [
+      "interpretability",
+      "security"
+    ],
+    "authors": [
+      "Keuntae Kim",
+      "Yong Suk Choi"
+    ],
+    "arxiv_id": "2612.07331",
+    "summary": null
+  },
+  {
+    "id": "12300cdf5da9cb74",
+    "url": "https://arxiv.org/abs/2612.07106",
+    "title": "ShiftShield: Detecting Jailbreak Attacks against Large Vision-Language Models via Monitoring Perception-to-Decision Safety Dynamics",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T09:00:23Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Large Vision-Language Models (LVLMs) are vulnerable to evolving jailbreak attacks, which bypass their safety alignment and pose significant security threats. Existing defenses primarily modify the target model or perform inference-time detection, but their limited understanding of how jailbreak attacks disrupt LVLMs'…",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "Hongyi Li",
+      "Chu Wang",
+      "Yang Yang",
+      "Chengxuan Zhou",
+      "Yufei Wang",
+      "Xinrui Yang",
+      "Jiawei Ye",
+      "Jie Wu"
+    ],
+    "arxiv_id": "2612.07106",
     "summary": null
   },
   {
@@ -200,6 +367,53 @@
     "authors": [
       "Teun van der Weij"
     ],
+    "summary": null
+  },
+  {
+    "id": "b13cf4d6106f5b5c",
+    "url": "https://arxiv.org/abs/2612.06559",
+    "title": "Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T21:39:02Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating infrastructure faults…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Yuan Gao",
+      "Junnan Li",
+      "Yongzhe Kindred Yi",
+      "TianMing Sha",
+      "Yanchuan Tang",
+      "Anhao Li",
+      "Ziqi Liu",
+      "Zhaoting Sun",
+      "Zeren Yang"
+    ],
+    "arxiv_id": "2612.06559",
+    "summary": null
+  },
+  {
+    "id": "05184264035bb7c8",
+    "url": "https://arxiv.org/abs/2612.06516",
+    "title": "PriVisE-Bench: Benchmarking Human-Grounded Contextual Privacy Reasoning of Vision Language Models over Whole-Scene Images",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-03T20:41:32Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "Vision Language Models (VLMs) are increasingly used to assess scene privacy to inform downstream privacy-sensitive decisions. The privacy of a scene is a human judgment dependent on the context, and different rationales for sensitivity may call for different interventions.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Syed Ibrahim Mustafa Shah Bukhari",
+      "Amulya Chinnala",
+      "Bo Ji",
+      "Brendan David-John"
+    ],
+    "arxiv_id": "2612.06516",
     "summary": null
   },
   {
@@ -552,6 +766,35 @@
       "alignment",
       "interpretability"
     ],
+    "summary": null
+  },
+  {
+    "id": "918bbf6781391855",
+    "url": "https://arxiv.org/abs/2612.06370",
+    "title": "WiREBench: Evaluating AI Agents' Capabilities in Reverse-Engineering Black-Box Applications in the Real World",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-02T21:55:34Z",
+    "fetched_at": "2026-12-07T18:01:31Z",
+    "excerpt": "As frontier AI technologies dramatically improve their abilities to perform cyber-security and reverse-engineering tasks, it is critical to rigorously and realistically track their capabilities in these domains. Increased agent capabilities in reverse-engineering software binaries will scale black-box vulnerability…",
+    "topics": [
+      "evals",
+      "governance",
+      "security"
+    ],
+    "authors": [
+      "Alexandra Maxwell",
+      "Robin Rheem",
+      "Mona Wang",
+      "Benjamin Mixon-Baca",
+      "Tianneng Shi",
+      "Jeffrey Knockel",
+      "Ali Aldakheel",
+      "Basel Alomair",
+      "Prateek Mittal",
+      "Dawn Song"
+    ],
+    "arxiv_id": "2612.06370",
     "summary": null
   },
   {
