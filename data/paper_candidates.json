@@ -1,4 +1,376 @@
 {
+  "arxiv:2612.11547": {
+    "id": "arxiv:2612.11547",
+    "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+    "authors": [
+      "Zachary Robertson"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.11547",
+    "abstract": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions.",
+    "detected": "2026-12-08",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.11370": {
+    "id": "arxiv:2612.11370",
+    "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+    "authors": [
+      "Yusuf Hussein",
+      "Kobe Sauwens",
+      "Tim Van hamme",
+      "Lieven Desmet"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.11370",
+    "abstract": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive.",
+    "detected": "2026-12-08",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.11264": {
+    "id": "arxiv:2612.11264",
+    "title": "Unguided Automatic Jailbreaking",
+    "authors": [
+      "Amos Groß",
+      "Daniele Lunghi",
+      "Jordan Samhi",
+      "Jacques Klein",
+      "Tegawendé F. Bissyandé"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.11264",
+    "abstract": "Malicious users can manipulate LLMs into producing harmful outputs through crafted prompts, known as jailbreaks. To search the vast prompt space, automated red-teaming prescribes strategies that tell the attacker how to build jailbreaks and fixes an interaction structure that governs how its messages are spread across…",
+    "detected": "2026-12-08",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.11046": {
+    "id": "arxiv:2612.11046",
+    "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+    "authors": [
+      "Sheng Guo",
+      "Sheng He",
+      "Shuo Li",
+      "Liming Yan",
+      "Liangchi Yang",
+      "Qiuyang Zhan",
+      "Lepeng Zhao",
+      "Zhuotao Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.11046",
+    "abstract": "In this paper, we provide the principled designs for scaling the red-teaming capabilities (e.g., long-horizon system penetration and exploitation) for frontier LLMs. Genuine cyber red-teaming requires an autonomous agent to operate strictly black-box against live production systems, chain vulnerabilities across…",
+    "detected": "2026-12-08",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.10624": {
+    "id": "arxiv:2612.10624",
+    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+    "authors": [
+      "Xiaohai Xu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.10624",
+    "abstract": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum…",
+    "detected": "2026-12-08",
+    "topics": [
+      "evals",
+      "governance",
+      "security"
+    ]
+  },
+  "arxiv:2612.10623": {
+    "id": "arxiv:2612.10623",
+    "title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+    "authors": [
+      "Ty Brassington",
+      "Himani Paudayal",
+      "Mitchell Brown",
+      "Ryan Phan",
+      "Tu Vu",
+      "Marzena Karpinska"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.10623",
+    "abstract": "Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests.",
+    "detected": "2026-12-08",
+    "topics": []
+  },
+  "arxiv:2612.10511": {
+    "id": "arxiv:2612.10511",
+    "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+    "authors": [
+      "Han Wu",
+      "Lu Zhang",
+      "Jihao Gu",
+      "Xiaoxu He",
+      "Yichen Wang",
+      "Hanbo Song",
+      "Zheyou Ai",
+      "Wayne Cao",
+      "Lingxiao Han",
+      "Yihua Huo",
+      "Li Jiang",
+      "Jiawei Li",
+      "Keman Li",
+      "Elliot Liu",
+      "Gloria Liu",
+      "Shucen Liu",
+      "Zixun Liu",
+      "Mingwei Lyu",
+      "Zheng Tan",
+      "Siyu Wang",
+      "Beacon Wu",
+      "Billy Yang",
+      "Ivan Yang",
+      "Jingyi Yu",
+      "Jing Zhang",
+      "Yinuo Zhang",
+      "Guanghui Zheng",
+      "Zoey Zhou",
+      "Pengyu Zhao",
+      "Yeyi Yun"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.10511",
+    "abstract": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields…",
+    "detected": "2026-12-08",
+    "topics": [
+      "evals",
+      "governance"
+    ]
+  },
+  "arxiv:2612.10316": {
+    "id": "arxiv:2612.10316",
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "authors": [
+      "Jia-Kai Dong",
+      "Zhao Xu",
+      "Tong Xie",
+      "Neiv Gupta",
+      "Cho-Jui Hsieh",
+      "Hung-yi Lee"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.10316",
+    "abstract": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating…",
+    "detected": "2026-12-08",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.10167": {
+    "id": "arxiv:2612.10167",
+    "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+    "authors": [
+      "Yufa Zhou",
+      "Xunjian Yin",
+      "Yichen Wang",
+      "Yu Li",
+      "Anru R. Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.10167",
+    "abstract": "Verifiers supply rewards, select answers, and filter the data used to train new models. Scaling reliable verification is a bottleneck for LLMs, yet practical verifiers make systematic errors.",
+    "detected": "2026-12-08",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.09835": {
+    "id": "arxiv:2612.09835",
+    "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+    "authors": [
+      "Kaixiang Shu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09835",
+    "abstract": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical…",
+    "detected": "2026-12-08",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.09775": {
+    "id": "arxiv:2612.09775",
+    "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+    "authors": [
+      "Yunzhi Yao",
+      "Ningyu Zhang",
+      "Buqiang Xu",
+      "Hao Deng",
+      "Xu Wang",
+      "Shumin Deng",
+      "Mengru Wang",
+      "Xiang Wang",
+      "Huajun Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09775",
+    "abstract": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing.",
+    "detected": "2026-12-08",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.09387": {
+    "id": "arxiv:2612.09387",
+    "title": "Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics",
+    "authors": [
+      "Hyunsoo Kim",
+      "Woojoo Lee",
+      "Rafsan Habibullayev",
+      "Jinah Park"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09387",
+    "abstract": "Neural Cellular Automata (NCA), Neural Particle Automata (NPA), and other learnable cellular automata architectures offer a new paradigm for designing self-organizing systems by optimizing local update rules directly from task objectives. Although these models can learn local interactions that produce complex global…",
+    "detected": "2026-12-08",
+    "topics": []
+  },
+  "arxiv:2612.09209": {
+    "id": "arxiv:2612.09209",
+    "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
+    "authors": [
+      "Galen J. Wilkerson"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09209",
+    "abstract": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency…",
+    "detected": "2026-12-08",
+    "topics": []
+  },
+  "arxiv:2612.09098": {
+    "id": "arxiv:2612.09098",
+    "title": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
+    "authors": [
+      "Alexander D. Greenhalgh",
+      "Mansi Phute",
+      "Aeree Cho",
+      "Matthew Hull",
+      "Alec Helbling",
+      "Duen Horng",
+      "Chau"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09098",
+    "abstract": "Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for their residual streams.",
+    "detected": "2026-12-08",
+    "topics": []
+  },
+  "arxiv:2612.09082": {
+    "id": "arxiv:2612.09082",
+    "title": "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing",
+    "authors": [
+      "Mao Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.09082",
+    "abstract": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers.",
+    "detected": "2026-12-08",
+    "topics": []
+  },
+  "arxiv:2612.08873": {
+    "id": "arxiv:2612.08873",
+    "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+    "authors": [
+      "Akash Das",
+      "Ishan Roy"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08873",
+    "abstract": "As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challenge. Traditional categorical guardrails are fundamentally insufficient, frequently collapsing under adversarial strain or enforcing a severe…",
+    "detected": "2026-12-08",
+    "topics": [
+      "alignment",
+      "governance",
+      "security"
+    ]
+  },
+  "arxiv:2612.08421": {
+    "id": "arxiv:2612.08421",
+    "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+    "authors": [
+      "K. Jack Scott"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08421",
+    "abstract": "Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety.",
+    "detected": "2026-12-08",
+    "topics": [
+      "governance"
+    ]
+  },
+  "arxiv:2612.08417": {
+    "id": "arxiv:2612.08417",
+    "title": "Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models",
+    "authors": [
+      "Yangyi Li",
+      "Mengdi Huai"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08417",
+    "abstract": "Large reasoning models (LRMs) increasingly support Web-facing applications such as conversational search assistants and Web agents. Because these models generate explicit reasoning traces that provide evidence beyond final-answer accuracy, trustworthy evaluation of both traces and answers is essential for safety…",
+    "detected": "2026-12-08",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.08340": {
+    "id": "arxiv:2612.08340",
+    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+    "authors": [
+      "Haolin Chen",
+      "Frank Wang",
+      "Leon Qi",
+      "Steve Brown",
+      "Deon Metelski",
+      "Tao Xia",
+      "Joonyul Lee",
+      "Bill Achenbach",
+      "Joey Kennedy",
+      "Qixuan Wang",
+      "Caiming Xiong",
+      "Bo Li",
+      "Weiran Yao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08340",
+    "abstract": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires…",
+    "detected": "2026-12-08",
+    "topics": [
+      "alignment",
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.08233": {
+    "id": "arxiv:2612.08233",
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "authors": [
+      "Sunggun Lee",
+      "Zachary Ravichandran",
+      "Hamed Hassani",
+      "George J. Pappas"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.08233",
+    "abstract": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability.",
+    "detected": "2026-12-08",
+    "topics": [
+      "security"
+    ]
+  },
   "arxiv:2612.07896": {
     "id": "arxiv:2612.07896",
     "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
@@ -10353,285 +10725,5 @@
     "topics": [
       "evals"
     ]
-  },
-  "arxiv:2610.10405": {
-    "id": "arxiv:2610.10405",
-    "title": "Reasoning-Token Spikes Under Prompted Untruthful Responding in Large Language Models",
-    "authors": [
-      "Maverick Morales",
-      "Tomáš Dominik",
-      "Vermut Gao",
-      "Katrina Shirey",
-      "Paulius Rimkevičius",
-      "Aaron Schurger",
-      "Uri Maoz"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.10405",
-    "abstract": "Monitoring the chain-of-thought of reasoning artificial intelligence (AI) models remains a key approach to detecting deception and other forms of misbehavior in such models. However, semantic chain-of-thought monitoring depends on reasoning traces being legible and sufficiently faithful to the underlying computations…",
-    "detected": "2026-10-08",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.10301": {
-    "id": "arxiv:2610.10301",
-    "title": "Revisiting Explainable AI through Model-Independent Concept Dictionaries",
-    "authors": [
-      "Thomas Schnake",
-      "Doreen Schöppenthau",
-      "Alexander Meyer",
-      "Jacques Corbeil",
-      "Klaus-Robert Müller",
-      "Grégoire Montavon"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.10301",
-    "abstract": "Modern applications of AI rely on increasingly complex models. Explainable AI (XAI) has emerged as a set of techniques aimed at improving model transparency.",
-    "detected": "2026-10-08",
-    "topics": []
-  },
-  "arxiv:2610.10285": {
-    "id": "arxiv:2610.10285",
-    "title": "AI Safety Considerations for Agents With Limited Time to Act",
-    "authors": [
-      "Leo Zeitler",
-      "Jack Richings",
-      "Victoria Nockles"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.10285",
-    "abstract": "In the wake of the increasingly public discussion about AI alignment, recent work has tried to propose specific AI architectures that behave safely. However, the proposed arguments that seemingly demonstrate proved alignment mostly neglect the environment the agent needs to act in.",
-    "detected": "2026-10-08",
-    "topics": [
-      "alignment"
-    ]
-  },
-  "arxiv:2610.10276": {
-    "id": "arxiv:2610.10276",
-    "title": "PatchBench: Measuring Collateral Damage in Activation Patching",
-    "authors": [
-      "Alexi Canesse",
-      "Mathis Le Bail",
-      "Maël Jenny",
-      "Clément Elliker",
-      "Mahammed El Sharkawy",
-      "Sonia Vanier"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.10276",
-    "abstract": "An LLM safety patch can pass a benchmark while still being a poor repair. This risk is especially acute for jailbreak repairs, where the goal is to correct a specific unsafe behaviour without changing unrelated behaviours.",
-    "detected": "2026-10-08",
-    "topics": [
-      "evals",
-      "security"
-    ]
-  },
-  "arxiv:2610.10064": {
-    "id": "arxiv:2610.10064",
-    "title": "Comprehension Audits to Mitigate Risks from Automated AI Research",
-    "authors": [
-      "Ronald J. Bodkin",
-      "Bahrad A. Sokhansanj",
-      "Gillian K. Hadfield"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.10064",
-    "abstract": "AI is already writing a majority of code for frontier AI labs. This creates a safety risk if there is insufficient human oversight.",
-    "detected": "2026-10-08",
-    "topics": [
-      "governance"
-    ]
-  },
-  "arxiv:2610.09973": {
-    "id": "arxiv:2610.09973",
-    "title": "From Expected Harmfulness to Likelihood: A Probabilistic Reformulation of Jailbreaking LLM Agents",
-    "authors": [
-      "Juanyang Xu",
-      "Zheng Wang",
-      "Xingyu Zhao",
-      "Siddartha Khastgir",
-      "Andi Zhang"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09973",
-    "abstract": "When the harmfulness of an LLM agent's output can be quantified, a natural jailbreaking objective is to maximize expected harmfulness over admissible input modifications. An alternative approach constructs or selects harmful target outputs and modifies the input to increase their likelihood.",
-    "detected": "2026-10-08",
-    "topics": [
-      "security"
-    ]
-  },
-  "arxiv:2610.09906": {
-    "id": "arxiv:2610.09906",
-    "title": "Constrained-Action AI Remediation for SIEM/XDR via a NeMo-Guardrails Proxy",
-    "authors": [
-      "Georgios Koutidis",
-      "Nikolaos Kekatos",
-      "Tom Nianios",
-      "Alexios Lekidis"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09906",
-    "abstract": "Security Operations Centers (SOCs) for information technology and operational technology share one incident-response problem: a flood of correlated alerts and too few analysts. Large Language Models (LLMs) are increasingly proposed as reasoning engines that triage alerts and, in autonomous deployments, issue commands…",
-    "detected": "2026-10-08",
-    "topics": [
-      "security"
-    ]
-  },
-  "arxiv:2610.09892": {
-    "id": "arxiv:2610.09892",
-    "title": "Defensive Sufficiency in a Stackelberg Model of AI Security",
-    "authors": [
-      "Subhabrata Majumdar",
-      "Rajlakshmi Chavan"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09892",
-    "abstract": "Feedback from automated testing, human red teaming, and incident response can strengthen an AI system's defenses when discovered failures lead to effective repairs. We study when this feedback process provides sufficient protection and when investing in it is economically worthwhile.",
-    "detected": "2026-10-08",
-    "topics": [
-      "evals",
-      "security"
-    ]
-  },
-  "arxiv:2610.09891": {
-    "id": "arxiv:2610.09891",
-    "title": "A Scoping Review and Experimental Study on Reinforcement Learning from Human Feedback for Human-Robot Collaboration",
-    "authors": [
-      "Alexandra Coroiu",
-      "Andrea Vogt",
-      "Viktor Werbilo",
-      "Andreas Poppele",
-      "Johann Christensen",
-      "Sven Hallerbach"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09891",
-    "abstract": "Human-Robot Collaboration (HRC) can facilitate mass customisation in Industry 4.0, with Reinforcement Learning from Human Feedback (RLHF) representing a promising approach for developing safe AI-based robots. Practical challenges remain regarding safety during AI development, human feedback quality, and bidirectional…",
-    "detected": "2026-10-08",
-    "topics": [
-      "alignment"
-    ]
-  },
-  "arxiv:2610.09703": {
-    "id": "arxiv:2610.09703",
-    "title": "Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs",
-    "authors": [
-      "Shuailong Wang",
-      "Xinyu Lyu",
-      "Shengming Yuan",
-      "Jingkuan Song",
-      "Heng Tao Shen",
-      "Lianli Gao"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09703",
-    "abstract": "Token-Pruning accelerates Vision-Language Models by removing redundant visual tokens, yet its safety implications remain underexplored. In this work, we present the first comprehensive safety evaluation of Token-Pruning mechanisms and find that: most pruning strategies significantly degrade safety as pruning ratios…",
-    "detected": "2026-10-08",
-    "topics": [
-      "evals"
-    ]
-  },
-  "arxiv:2610.09496": {
-    "id": "arxiv:2610.09496",
-    "title": "Sparse Feature Policy Unlearning Mitigates State Hallucination in Vision-Language-Action Models",
-    "authors": [
-      "Jiho Lee",
-      "Jeongeun Park",
-      "Heayoun Choi",
-      "Taekyung Kim",
-      "Eunwoo Kim"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09496",
-    "abstract": "Vision-Language-Action (VLA) models have shown strong generalization in robotic manipulation by leveraging rich representations from pretrained vision-language models. However, their deployment in real-world environments remains limited by recurring unreliable behaviors.",
-    "detected": "2026-10-08",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.09384": {
-    "id": "arxiv:2610.09384",
-    "title": "The Persona Hierarchy Model: Understanding Contextual Generalization in Fine-Tuning LLMs",
-    "authors": [
-      "Jiachen Zhao",
-      "Zhengxuan Wu",
-      "David Bau",
-      "Weiyan Shi"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09384",
-    "abstract": "Language models are routinely fine-tuned under a fixed context, such as a generic system prompt, persona or domain-specific instruction, yet the learned behavior sometimes stays confined to that context and sometimes broadly generalizes to unseen contexts. We propose the Persona Hierarchy Model to explain this: a…",
-    "detected": "2026-10-08",
-    "topics": []
-  },
-  "arxiv:2610.09240": {
-    "id": "arxiv:2610.09240",
-    "title": "Adversarial Images Hijack Web Agents from Visual Grounding to Browser Execution",
-    "authors": [
-      "Wanjing Han",
-      "Levi Taiji Li",
-      "Mu Zhang",
-      "Yue Jiang",
-      "Guanhong Tao"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09240",
-    "abstract": "Modern web agents built on large vision-language models process webpages, select relevant UI elements, and translate model outputs into browser actions. Existing visual red-teaming approaches use adversarial visual content to manipulate this process.",
-    "detected": "2026-10-08",
-    "topics": [
-      "evals",
-      "security"
-    ]
-  },
-  "arxiv:2610.09159": {
-    "id": "arxiv:2610.09159",
-    "title": "SpecGuard: Proving a Task Is Broken Before the Agent Cheats",
-    "authors": [
-      "Param Biyani",
-      "Krishnamurthy Dvijotham"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09159",
-    "abstract": "As autonomous coding agents get increasingly deployed, the risk that accidental or adversarially injected misspecifications in tasks lead to dangerous agent behavior is critical to address. Prior work has shown that agents given such tasks rarely flag the conflict and instead cheat, editing tests or hard-coding…",
-    "detected": "2026-10-08",
-    "topics": [
-      "security"
-    ]
-  },
-  "arxiv:2610.09087": {
-    "id": "arxiv:2610.09087",
-    "title": "U-Space: Uncovering When and Why Uncertainty Arises in Language Models",
-    "authors": [
-      "Tobias Braun",
-      "Nils Loose",
-      "Alexander Herzog",
-      "Virginia Ceccatelli",
-      "Marcus Rohrbach",
-      "Thomas Eisenbarth",
-      "Lorenzo Cavallaro"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09087",
-    "abstract": "Large language models are informing decisions with ever-higher stakes. As the consequences of their errors grow, a central question becomes harder to ignore: how much can we trust an individual answer?",
-    "detected": "2026-10-08",
-    "topics": []
-  },
-  "arxiv:2610.09043": {
-    "id": "arxiv:2610.09043",
-    "title": "Careful Judge: Safe and Efficient Human-AI Collaborative Decision Making",
-    "authors": [
-      "Chenyu Zhang",
-      "Rachel Luo",
-      "Boyi Li",
-      "Anjali Parashar",
-      "Marco Pavone",
-      "Apoorva Sharma"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.09043",
-    "abstract": "In human-AI collaborative decision making, human review can prevent unsafe AI decisions, but each human judgment is costly. Treating human intervention after AI abstention as a one-off fallback misses the opportunity to improve future AI decisions for greater automation, yet AI adaptively learning from selectively…",
-    "detected": "2026-10-08",
-    "topics": []
   }
 }

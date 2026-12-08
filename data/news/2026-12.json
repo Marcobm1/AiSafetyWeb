@@ -1,5 +1,100 @@
 [
   {
+    "id": "25525fe26daf47d3",
+    "url": "https://newsletter.safe.ai/p/aisn-87-ai-discoveries-prompt-urgent",
+    "title": "AISN #87: AI Discoveries Prompt Urgent Call to Strengthen Encryption",
+    "source": "AI Safety Newsletter (CAIS)",
+    "source_id": "ai-safety-newsletter",
+    "published": "2026-12-08T14:31:33Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Also, a new framework to enable accountability for AI agents’ online actions.",
+    "topics": [],
+    "authors": [
+      "Laura Hiscott"
+    ],
+    "summary": null
+  },
+  {
+    "id": "bb51eaff13d00b38",
+    "url": "https://www.lesswrong.com/posts/XjNCWDeQEwDTaWxk2/sky-above-sky",
+    "title": "Sky Above Sky",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-08T10:43:21Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "TL;DR: Many in AI safety may quietly feel despair, having lost hope. I argue for a frame of hope that is compatible with our extraordinary times, and talk a little bit about how hope plays a role in my life and career.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "David Africa"
+    ],
+    "summary": null
+  },
+  {
+    "id": "32319a83f96039e8",
+    "url": "https://arxiv.org/abs/2612.11547",
+    "title": "AI Safety: How Would We Know? Optimization, Evidence, and Assurance",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T17:33:45Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "How do we know if an AI system is actually safe: not just in principle or a benchmark, but under deployment and optimization pressure? This book explores this question from the point of view of assurance: developing and assessing arguments for safety claims under explicit assumptions.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Zachary Robertson"
+    ],
+    "arxiv_id": "2612.11547",
+    "summary": null
+  },
+  {
+    "id": "511bbe7b11b30283",
+    "url": "https://arxiv.org/abs/2612.11370",
+    "title": "Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T16:07:52Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Yusuf Hussein",
+      "Kobe Sauwens",
+      "Tim Van hamme",
+      "Lieven Desmet"
+    ],
+    "arxiv_id": "2612.11370",
+    "summary": null
+  },
+  {
+    "id": "b49b27091b2f1d3f",
+    "url": "https://arxiv.org/abs/2612.11264",
+    "title": "Unguided Automatic Jailbreaking",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T15:10:54Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Malicious users can manipulate LLMs into producing harmful outputs through crafted prompts, known as jailbreaks. To search the vast prompt space, automated red-teaming prescribes strategies that tell the attacker how to build jailbreaks and fixes an interaction structure that governs how its messages are spread across…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Amos Groß",
+      "Daniele Lunghi",
+      "Jordan Samhi",
+      "Jacques Klein",
+      "Tegawendé F. Bissyandé"
+    ],
+    "arxiv_id": "2612.11264",
+    "summary": null
+  },
+  {
     "id": "7db9117a0237e834",
     "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai",
     "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
@@ -14,6 +109,121 @@
     "authors": [
       "Jack Clark"
     ],
+    "summary": null
+  },
+  {
+    "id": "e94be426a1adcfbe",
+    "url": "https://arxiv.org/abs/2612.11046",
+    "title": "Scaling Long-Horizon Cyber Red-Teaming Capabilities for Frontier LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T13:24:56Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "In this paper, we provide the principled designs for scaling the red-teaming capabilities (e.g., long-horizon system penetration and exploitation) for frontier LLMs. Genuine cyber red-teaming requires an autonomous agent to operate strictly black-box against live production systems, chain vulnerabilities across…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Sheng Guo",
+      "Sheng He",
+      "Shuo Li",
+      "Liming Yan",
+      "Liangchi Yang",
+      "Qiuyang Zhan",
+      "Lepeng Zhao",
+      "Zhuotao Liu"
+    ],
+    "arxiv_id": "2612.11046",
+    "summary": null
+  },
+  {
+    "id": "447702226f62d29e",
+    "url": "https://arxiv.org/abs/2612.10624",
+    "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T08:52:58Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eight vulnerability categories on Ethereum…",
+    "topics": [
+      "evals",
+      "governance",
+      "security"
+    ],
+    "authors": [
+      "Xiaohai Xu"
+    ],
+    "arxiv_id": "2612.10624",
+    "summary": null
+  },
+  {
+    "id": "fbde315ee9269a14",
+    "url": "https://arxiv.org/abs/2612.10623",
+    "title": "HARLEY: Measuring single-turn misalignment under user pressure with matched controls",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T08:52:09Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Frontier language models refuse most of clearly harmful requests in a single turn, but users can still pressure them toward biased, deceptive, or harmful responses. Models should resist this pressure and not give in to unverified claim or pretext, while staying helpful on genuine requests.",
+    "topics": [],
+    "authors": [
+      "Ty Brassington",
+      "Himani Paudayal",
+      "Mitchell Brown",
+      "Ryan Phan",
+      "Tu Vu",
+      "Marzena Karpinska"
+    ],
+    "arxiv_id": "2612.10623",
+    "summary": null
+  },
+  {
+    "id": "19427b4f1a0dcae2",
+    "url": "https://arxiv.org/abs/2612.10511",
+    "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T07:33:16Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core institutional assignments -- naturally yields…",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Han Wu",
+      "Lu Zhang",
+      "Jihao Gu",
+      "Xiaoxu He",
+      "Yichen Wang",
+      "Hanbo Song",
+      "Zheyou Ai",
+      "Wayne Cao",
+      "Lingxiao Han",
+      "Yihua Huo",
+      "Li Jiang",
+      "Jiawei Li",
+      "Keman Li",
+      "Elliot Liu",
+      "Gloria Liu",
+      "Shucen Liu",
+      "Zixun Liu",
+      "Mingwei Lyu",
+      "Zheng Tan",
+      "Siyu Wang",
+      "Beacon Wu",
+      "Billy Yang",
+      "Ivan Yang",
+      "Jingyi Yu",
+      "Jing Zhang",
+      "Yinuo Zhang",
+      "Guanghui Zheng",
+      "Zoey Zhou",
+      "Pengyu Zhao",
+      "Yeyi Yun"
+    ],
+    "arxiv_id": "2612.10511",
     "summary": null
   },
   {
@@ -34,6 +244,95 @@
     "summary": null
   },
   {
+    "id": "eed49d29a5d827b4",
+    "url": "https://arxiv.org/abs/2612.10316",
+    "title": "Cloak: Acoustic Jailbreak Beats Test-Time Defenses in Large Audio-Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T04:32:14Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Optimization-based acoustic jailbreaks can achieve high attack success against undefended large audio-language models (LALMs), but their effectiveness under test-time defenses remains unclear. We evaluate this transfer by optimizing each adversarial input only against the undefended model, freezing it, and evaluating…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Jia-Kai Dong",
+      "Zhao Xu",
+      "Tong Xie",
+      "Neiv Gupta",
+      "Cho-Jui Hsieh",
+      "Hung-yi Lee"
+    ],
+    "arxiv_id": "2612.10316",
+    "summary": null
+  },
+  {
+    "id": "df412c50fd4bf06e",
+    "url": "https://arxiv.org/abs/2612.10167",
+    "title": "What Do Imperfect Verifiers Teach Models? Persistent Susceptibility to Reward Hacking",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T01:29:06Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Verifiers supply rewards, select answers, and filter the data used to train new models. Scaling reliable verification is a bottleneck for LLMs, yet practical verifiers make systematic errors.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Yufa Zhou",
+      "Xunjian Yin",
+      "Yichen Wang",
+      "Yu Li",
+      "Anru R. Zhang"
+    ],
+    "arxiv_id": "2612.10167",
+    "summary": null
+  },
+  {
+    "id": "97b40da89dc33268",
+    "url": "https://arxiv.org/abs/2612.09835",
+    "title": "Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-06T15:51:58Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Across GPT-2 Small, Gemma-2-2B, and Llama-3.1-8B, replacing individual words in natural text induces layerwise hidden-state directions that generalize to unseen contexts (even sentences where those words never appear) and causally steer predictions. Building on this finding, we introduce the Counterfactual Lexical…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Kaixiang Shu"
+    ],
+    "arxiv_id": "2612.09835",
+    "summary": null
+  },
+  {
+    "id": "c376931cbbf5594f",
+    "url": "https://arxiv.org/abs/2612.09775",
+    "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-06T14:43:37Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Yunzhi Yao",
+      "Ningyu Zhang",
+      "Buqiang Xu",
+      "Hao Deng",
+      "Xu Wang",
+      "Shumin Deng",
+      "Mengru Wang",
+      "Xiang Wang",
+      "Huajun Chen"
+    ],
+    "arxiv_id": "2612.09775",
+    "summary": null
+  },
+  {
     "id": "e016ff73c7154968",
     "url": "https://www.lesswrong.com/posts/u28kGyDTnA8kGvpjW/frontier-models-fold-proteins-with-recall-not-reasoning",
     "title": "Frontier models fold proteins with recall, not reasoning",
@@ -48,6 +347,79 @@
     "authors": [
       "Jonathan Ouyang"
     ],
+    "summary": null
+  },
+  {
+    "id": "b3bf455e9c5381f0",
+    "url": "https://arxiv.org/abs/2612.09387",
+    "title": "Interpreting Learned Self-Organization in Neural Particle Automata: Analysis and Visualization of Internal Dynamics",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-06T04:37:03Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Neural Cellular Automata (NCA), Neural Particle Automata (NPA), and other learnable cellular automata architectures offer a new paradigm for designing self-organizing systems by optimizing local update rules directly from task objectives. Although these models can learn local interactions that produce complex global…",
+    "topics": [],
+    "authors": [
+      "Hyunsoo Kim",
+      "Woojoo Lee",
+      "Rafsan Habibullayev",
+      "Jinah Park"
+    ],
+    "arxiv_id": "2612.09387",
+    "summary": null
+  },
+  {
+    "id": "20b1159326ef1e88",
+    "url": "https://arxiv.org/abs/2612.09209",
+    "title": "Rarity is Specificity: A Zipf Scaling Law of Context for Rare Words in Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-05T22:04:01Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Rare words carry more context than frequent ones, but how much more, and how language models use it, has not been measured cleanly. Using bias-free collision estimators calibrated to read zero on shuffled text, we find a model-free Zipf law of context: a word's topical specificity grows as a power of its frequency…",
+    "topics": [],
+    "authors": [
+      "Galen J. Wilkerson"
+    ],
+    "arxiv_id": "2612.09209",
+    "summary": null
+  },
+  {
+    "id": "f95bbfd47a85edd1",
+    "url": "https://arxiv.org/abs/2612.09098",
+    "title": "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-05T18:21:26Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Do independently trained language models learn a common internal representation of language? Large language models are widely hypothesized to learn a shared geometry of text, and we discover that this property holds for their residual streams.",
+    "topics": [],
+    "authors": [
+      "Alexander D. Greenhalgh",
+      "Mansi Phute",
+      "Aeree Cho",
+      "Matthew Hull",
+      "Alec Helbling",
+      "Duen Horng",
+      "Chau"
+    ],
+    "arxiv_id": "2612.09098",
+    "summary": null
+  },
+  {
+    "id": "84116d99673ca1d2",
+    "url": "https://arxiv.org/abs/2612.09082",
+    "title": "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-05T17:54:10Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Open-ended questions once helped screen out survey bots that gave duplicative or nonsensical answers. Large language models (LLMs) can now give plausible answers.",
+    "topics": [],
+    "authors": [
+      "Mao Li"
+    ],
+    "arxiv_id": "2612.09082",
     "summary": null
   },
   {
@@ -82,6 +454,27 @@
     "authors": [
       "Ben Pace"
     ],
+    "summary": null
+  },
+  {
+    "id": "0def2cedd99c5398",
+    "url": "https://arxiv.org/abs/2612.08873",
+    "title": "Deterministic State-Space Governance of LLMs via Multi-Objective Optimization Envelopes and Jacobian Steering",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-05T13:20:22Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "As foundation models scale and integrate into complex workflows, securing them against sophisticated adversarial attacks and structural jailbreaks remains a critical challenge. Traditional categorical guardrails are fundamentally insufficient, frequently collapsing under adversarial strain or enforcing a severe…",
+    "topics": [
+      "alignment",
+      "governance",
+      "security"
+    ],
+    "authors": [
+      "Akash Das",
+      "Ishan Roy"
+    ],
+    "arxiv_id": "2612.08873",
     "summary": null
   },
   {
@@ -168,6 +561,76 @@
     "summary": null
   },
   {
+    "id": "563191ba46cb207f",
+    "url": "https://arxiv.org/abs/2612.08421",
+    "title": "When keeping pace is not enough: An accounting framework for artificial intelligence catastrophic risk",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T23:29:34Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Whether frontier AI should be developed faster or slower depends partly on whether safety progress keeps pace with capability. Developers argue that advances in AI capability are needed for safety.",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "K. Jack Scott"
+    ],
+    "arxiv_id": "2612.08421",
+    "summary": null
+  },
+  {
+    "id": "4d85e0581b51ccb6",
+    "url": "https://arxiv.org/abs/2612.08417",
+    "title": "Strategic Underperformance in Reasoning: Sandbagging in Large Reasoning Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T23:23:32Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Large reasoning models (LRMs) increasingly support Web-facing applications such as conversational search assistants and Web agents. Because these models generate explicit reasoning traces that provide evidence beyond final-answer accuracy, trustworthy evaluation of both traces and answers is essential for safety…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Yangyi Li",
+      "Mengdi Huai"
+    ],
+    "arxiv_id": "2612.08417",
+    "summary": null
+  },
+  {
+    "id": "cdef2e714fcab4c8",
+    "url": "https://arxiv.org/abs/2612.08340",
+    "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T21:44:37Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires…",
+    "topics": [
+      "alignment",
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Haolin Chen",
+      "Frank Wang",
+      "Leon Qi",
+      "Steve Brown",
+      "Deon Metelski",
+      "Tao Xia",
+      "Joonyul Lee",
+      "Bill Achenbach",
+      "Joey Kennedy",
+      "Qixuan Wang",
+      "Caiming Xiong",
+      "Bo Li",
+      "Weiran Yao"
+    ],
+    "arxiv_id": "2612.08340",
+    "summary": null
+  },
+  {
     "id": "2d3cc6c5844cc643",
     "url": "https://www.lesswrong.com/posts/XF2BmgQDzjsrpWZrH/moral-grandstanding-as-pillar-of-ethical-society",
     "title": "Moral Grandstanding As Pillar of Ethical Society",
@@ -183,6 +646,27 @@
     "authors": [
       "Ben Pace"
     ],
+    "summary": null
+  },
+  {
+    "id": "00421d8ab1b6a806",
+    "url": "https://arxiv.org/abs/2612.08233",
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T19:26:37Z",
+    "fetched_at": "2026-12-08T17:29:50Z",
+    "excerpt": "Foundation models (FMs) are increasingly used for robotic control. The code-as-policies (CaP) paradigm, in which a vision-language model (VLM) writes executable code to solve a robotic task, is an especially popular approach due to its expressiveness and generalizability.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Sunggun Lee",
+      "Zachary Ravichandran",
+      "Hamed Hassani",
+      "George J. Pappas"
+    ],
+    "arxiv_id": "2612.08233",
     "summary": null
   },
   {
