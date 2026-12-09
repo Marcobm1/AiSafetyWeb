@@ -1,5 +1,46 @@
 [
   {
+    "id": "55de765ab29e43fb",
+    "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
+    "title": "There Is No Consensus Intro to AI Safety Reading List",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-08T19:59:16Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "It has been 2 years since MATS last published an AI Safety Strategy Curriculum . Instead of writing a new opinionated AI safety reading list, I have looked at reading lists that other people in the field have written since then, which are designed to introduce people to AI safety.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Jeffrey Heninger"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ea4cb7b5f4e86af9",
+    "url": "https://arxiv.org/abs/2612.13645",
+    "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T18:28:55Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Sweta Jena",
+      "Shruthi Muthukumar",
+      "Adithya Casichetty Addepalli",
+      "Likhit Bhogadi",
+      "Ronit Jalihal",
+      "Hemang Jain",
+      "Ponnurangam Kumaraguru"
+    ],
+    "arxiv_id": "2612.13645",
+    "summary": null
+  },
+  {
     "id": "25525fe26daf47d3",
     "url": "https://newsletter.safe.ai/p/aisn-87-ai-discoveries-prompt-urgent",
     "title": "AISN #87: AI Discoveries Prompt Urgent Call to Strengthen Encryption",
@@ -12,6 +53,27 @@
     "authors": [
       "Laura Hiscott"
     ],
+    "summary": null
+  },
+  {
+    "id": "f64ed4577c205e71",
+    "url": "https://arxiv.org/abs/2612.13035",
+    "title": "Agentic AI Red Teaming Framework in the Military Domain",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T12:05:44Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces an Agentic AI Red Teaming Framework for the military domain…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Clara Maathuis",
+      "Kasper Cools",
+      "Danial Hawari"
+    ],
+    "arxiv_id": "2612.13035",
     "summary": null
   },
   {
@@ -29,6 +91,77 @@
     "authors": [
       "David Africa"
     ],
+    "summary": null
+  },
+  {
+    "id": "ac9c77723b46a077",
+    "url": "https://arxiv.org/abs/2612.12434",
+    "title": "RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T03:55:40Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "RNA language models learn from unlabeled sequences to predict RNA structure, interactions, and function. However, how these different types of biological information emerge during computation remains unclear.",
+    "topics": [],
+    "authors": [
+      "Jiahao Zhang",
+      "Shiyu Jiang",
+      "Xinyue Xu",
+      "Jiayuan Ding",
+      "Hao Wang",
+      "Mohsen Guizani",
+      "Fakhreddine",
+      "Karray",
+      "Le Song",
+      "Chenglong Li",
+      "Adrian Weller",
+      "Yanjun Li",
+      "Lijie Hu"
+    ],
+    "arxiv_id": "2612.12434",
+    "summary": null
+  },
+  {
+    "id": "9c4ced0ac6dc76e6",
+    "url": "https://arxiv.org/abs/2612.12299",
+    "title": "Robustness in Foundation Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T01:33:52Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "Foundation models have transformed artificial intelligence by providing general-purpose representations that can be adapted to a wide range of tasks and modalities. As these models become increasingly integrated into real-world systems, robustness can no longer be viewed as a single property evaluated at deployment.",
+    "topics": [],
+    "authors": [
+      "Ghassan AlRegib",
+      "Mohit Prabhushankar"
+    ],
+    "arxiv_id": "2612.12299",
+    "summary": null
+  },
+  {
+    "id": "30a412dda33b65d5",
+    "url": "https://arxiv.org/abs/2612.11983",
+    "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T19:37:22Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "Large language models (LLMs) can produce fluent answers that are factually unsupported, creating safety and reliability risks in scientific, educational, and decision-support settings. Existing hallucination detectors often depend on retrieval, repeated sampling, or external verification, increasing latency and…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Hansika Aredla",
+      "Shoaib Sadiq Salehmohamed",
+      "Jinal Prashant Thakkar",
+      "Shaik Mohammed Omar",
+      "Naveen Bera",
+      "Pulijala Sai Nikhila",
+      "Kondaguduru Abhiram",
+      "Shaik Gayaz Ali",
+      "Shalmali Ayachit"
+    ],
+    "arxiv_id": "2612.11983",
     "summary": null
   },
   {
@@ -135,6 +268,25 @@
       "Zhuotao Liu"
     ],
     "arxiv_id": "2612.11046",
+    "summary": null
+  },
+  {
+    "id": "febb52e1a46ec57a",
+    "url": "https://arxiv.org/abs/2612.11856",
+    "title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-07T12:21:53Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "Self-improving agent architectures modify their own prompts, search policies, or source code to raise task performance across iterations. Without an immutable statistical and structural boundary, multi-generation self-modification degrades through sequential multiple-testing inflation, proxy reward hacking under…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Geunbin Yu",
+      "Inho Choi"
+    ],
+    "arxiv_id": "2612.11856",
     "summary": null
   },
   {
@@ -727,6 +879,25 @@
     "authors": [
       "Steven Byrnes"
     ],
+    "summary": null
+  },
+  {
+    "id": "b150bfaa024c1608",
+    "url": "https://arxiv.org/abs/2612.11826",
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-04T15:44:45Z",
+    "fetched_at": "2026-12-09T19:47:24Z",
+    "excerpt": "Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Tim Frey",
+      "Christian Schmitt"
+    ],
+    "arxiv_id": "2612.11826",
     "summary": null
   },
   {
