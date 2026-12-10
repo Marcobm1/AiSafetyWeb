@@ -1,4 +1,114 @@
 {
+  "arxiv:2612.15265": {
+    "id": "arxiv:2612.15265",
+    "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+    "authors": [
+      "Kristina Bodeman",
+      "Mattias Gaalnander",
+      "Dalton Duvio",
+      "Marko Orescanin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15265",
+    "abstract": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem.",
+    "detected": "2026-12-10",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.15066": {
+    "id": "arxiv:2612.15066",
+    "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+    "authors": [
+      "Qingyuan Zhong",
+      "Zhan Yu",
+      "Jing Zhao",
+      "Hao Li",
+      "Zhe Zhao",
+      "Yanlin Wang",
+      "Zhenxiang Yan",
+      "Jiachi Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15066",
+    "abstract": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on developing training…",
+    "detected": "2026-12-10",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.14846": {
+    "id": "arxiv:2612.14846",
+    "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+    "authors": [
+      "Zhuang Qiang Bok",
+      "Zhongtian Sun"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.14846",
+    "abstract": "AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model. Across multiple language models and agent environments, we show that previously reliable monitors can perform no better than random guessing or even mistake safe behavior for harmful…",
+    "detected": "2026-12-10",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.14611": {
+    "id": "arxiv:2612.14611",
+    "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+    "authors": [
+      "Xi Wang",
+      "Songlei Jian",
+      "Yiming Zhang",
+      "Xiaopeng Li",
+      "Bin Ji",
+      "Ma Jun",
+      "Baosheng Wang",
+      "Jie Yu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.14611",
+    "abstract": "Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks.",
+    "detected": "2026-12-10",
+    "topics": [
+      "alignment",
+      "security"
+    ]
+  },
+  "arxiv:2612.14080": {
+    "id": "arxiv:2612.14080",
+    "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+    "authors": [
+      "Daniele Comi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.14080",
+    "abstract": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted.",
+    "detected": "2026-12-10",
+    "topics": [
+      "alignment",
+      "security"
+    ]
+  },
+  "arxiv:2612.14029": {
+    "id": "arxiv:2612.14029",
+    "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+    "authors": [
+      "Yang Zhang",
+      "Chengquan Guo",
+      "Qichang Liu",
+      "Bo Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.14029",
+    "abstract": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk…",
+    "detected": "2026-12-10",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
   "arxiv:2612.13645": {
     "id": "arxiv:2612.13645",
     "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",

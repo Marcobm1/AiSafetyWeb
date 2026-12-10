@@ -1,5 +1,191 @@
 [
   {
+    "id": "67504087f93d0529",
+    "url": "https://www.lesswrong.com/posts/MDfoftHbExKMBMEwc/staircase-model-an-empirical-analysis",
+    "title": "Staircase Model: An Empirical Analysis",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-10T17:36:46Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "This project began as part of the MARS program, under the mentorship of Dmitry Vaintrob. I am now continuing this work at Principles of Intelligence (PrincInt) .",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "salekseev"
+    ],
+    "summary": null
+  },
+  {
+    "id": "718a509b0bd2944f",
+    "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+    "title": "The Stop AI Now (SAIN) Plan",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-10T06:34:15Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "This is a copy of my essay The SAIN Plan . I've also Tweeted about it here . --------------------------------------------------------------------------------------------------- The world should seek to coordinate around what I call the Stop AI Now (SAIN) Plan: Institute an immediate, indefinite, international…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "David Scott Krueger"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0391cbb569630bc6",
+    "url": "https://www.lesswrong.com/posts/jQj69eHaJqww8Sfvu/analyzing-sb-27-keeping-human-control-of-ai-act",
+    "title": "Analyzing SB 27: Keeping Human Control of AI Act",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-10T04:32:18Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "Crossposted from the AI Futures Project blog . Yesterday, two AI bills that we’re excited about were introduced in the California legislature: AB 1, the ASSURE Act from Assemblymember Rebecca Bauer-Kahan, and SB 27, the Keeping Human Control of AI Act , from Senator Josh Becker.",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "brendanhalstead"
+    ],
+    "summary": null
+  },
+  {
+    "id": "c88a55658c5c434d",
+    "url": "https://arxiv.org/abs/2612.15265",
+    "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-09T16:35:22Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "Planning red-team operations requires choosing actions from incomplete and changing observations. We present SPELL, an agentic software system for supporting authorized cyber assessments, and study its planning and operational-memory subsystem.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Kristina Bodeman",
+      "Mattias Gaalnander",
+      "Dalton Duvio",
+      "Marko Orescanin"
+    ],
+    "arxiv_id": "2612.15265",
+    "summary": null
+  },
+  {
+    "id": "5abcec2c59e4b2bc",
+    "url": "https://arxiv.org/abs/2612.15066",
+    "title": "SafeGuide: From Refusal to Positive Guidance, A Large-Scale Bilingual Dataset for LLM Safety Alignment",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-09T14:30:10Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "The rapid advancement of Large Language Models (LLMs) has highlighted the importance of ensuring their safety. However, progress in LLM safety alignment is hindered by two limitations: (1) current research mainly focuses on designing safety benchmarks and safety classifiers, with little emphasis on developing training…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Qingyuan Zhong",
+      "Zhan Yu",
+      "Jing Zhao",
+      "Hao Li",
+      "Zhe Zhao",
+      "Yanlin Wang",
+      "Zhenxiang Yan",
+      "Jiachi Chen"
+    ],
+    "arxiv_id": "2612.15066",
+    "summary": null
+  },
+  {
+    "id": "23844c0963d5ac87",
+    "url": "https://arxiv.org/abs/2612.14846",
+    "title": "Monitorability Is Not Portability: Directed Evidence for Runtime Monitor Reuse",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-09T11:58:43Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "AI safety monitors cannot be assumed to remain reliable when the underlying agent changes, even when upgrading to a more capable model. Across multiple language models and agent environments, we show that previously reliable monitors can perform no better than random guessing or even mistake safe behavior for harmful…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Zhuang Qiang Bok",
+      "Zhongtian Sun"
+    ],
+    "arxiv_id": "2612.14846",
+    "summary": null
+  },
+  {
+    "id": "2d89d7f3769ace6b",
+    "url": "https://arxiv.org/abs/2612.14611",
+    "title": "GeoHyper: A Geometry-Constrained Hypernetwork for Context-Conditioned LoRA Generation in Multimodal Jailbreak Defense",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-09T09:08:48Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "Despite advances in safety alignment, Vision-Language Models (VLMs) frequently fail to generalize across structurally diverse and evasive attack scenarios. While recent defenses use independently derived safety-reference signals to guide inference-time decisions, they remain vulnerable to diverse jailbreaks.",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "Xi Wang",
+      "Songlei Jian",
+      "Yiming Zhang",
+      "Xiaopeng Li",
+      "Bin Ji",
+      "Ma Jun",
+      "Baosheng Wang",
+      "Jie Yu"
+    ],
+    "arxiv_id": "2612.14611",
+    "summary": null
+  },
+  {
+    "id": "8e45002e239572ef",
+    "url": "https://arxiv.org/abs/2612.14080",
+    "title": "GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T23:20:11Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted.",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "Daniele Comi"
+    ],
+    "arxiv_id": "2612.14080",
+    "summary": null
+  },
+  {
+    "id": "b5d4da4ce0932726",
+    "url": "https://arxiv.org/abs/2612.14029",
+    "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-08T22:07:00Z",
+    "fetched_at": "2026-12-10T21:43:12Z",
+    "excerpt": "As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, such as falsifying research records or helping proliferate controlled substances. Existing evaluations of scientific agents are inadequate in either incomplete risk…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Yang Zhang",
+      "Chengquan Guo",
+      "Qichang Liu",
+      "Bo Li"
+    ],
+    "arxiv_id": "2612.14029",
+    "summary": null
+  },
+  {
     "id": "55de765ab29e43fb",
     "url": "https://www.lesswrong.com/posts/vJ3ohbbGSvGsAGT2J/there-is-no-consensus-intro-to-ai-safety-reading-list",
     "title": "There Is No Consensus Intro to AI Safety Reading List",
