@@ -1,4 +1,221 @@
 {
+  "arxiv:2612.17306": {
+    "id": "arxiv:2612.17306",
+    "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+    "authors": [
+      "Augusto Camargo"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17306",
+    "abstract": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the legitimacy of those choices or the accountability of the institutions making them.",
+    "detected": "2026-12-11",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.17223": {
+    "id": "arxiv:2612.17223",
+    "title": "The Vase Test: When Honest Work Fails the Check in Robot-Use Agents",
+    "authors": [
+      "Fred Defokue",
+      "Clément Hongler"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17223",
+    "abstract": "Large language models have begun to operate robots through tool calls, and may soon do so autonomously on complex tasks. In software, such models have been found to cheat when honest work cannot pass a check, as in July 2026, when about 700 agents, many given impossible benchmark tasks, tried to fool the scorer and…",
+    "detected": "2026-12-11",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.17128": {
+    "id": "arxiv:2612.17128",
+    "title": "Natural Emergence of Cross-Modal Features in VLM Residual Streams",
+    "authors": [
+      "Zelal Çiçek Taçyıldız Öztürk",
+      "Ruben Härle",
+      "Antonia Wüst",
+      "Kristian Kersting"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17128",
+    "abstract": "Vision-language models process image and text tokens in a shared residual stream, raising the question of whether multimodal concepts are also encoded in the same internal direction across both modalities. We show that this is actually the case by demonstrating that standard Top-K reconstruction-only sparse…",
+    "detected": "2026-12-11",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.17119": {
+    "id": "arxiv:2612.17119",
+    "title": "CAFE: Cost-efficient Agentic Explanation of SAE Features via Stagnation-aware Early Stopping",
+    "authors": [
+      "Jiaojiao Han",
+      "Zhenjie Wan",
+      "Xiujin Liu",
+      "Jinman Zhao",
+      "Minghao Guo",
+      "Mengru Wang",
+      "Julian McAuley",
+      "Xin Xu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.17119",
+    "abstract": "Sparse Autoencoders (SAEs) have improved the interpretability of large language models (LLMs) by decomposing dense representations into sparse features, but explaining these features remains a significant challenge. Recent agentic explainers tackle this problem by iterative hypothesis refinement and activation-based…",
+    "detected": "2026-12-11",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.16837": {
+    "id": "arxiv:2612.16837",
+    "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+    "authors": [
+      "Niki van Stein"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16837",
+    "abstract": "Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator.",
+    "detected": "2026-12-11",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.16786": {
+    "id": "arxiv:2612.16786",
+    "title": "CAMEO: A Black-Box Behavioral Diagnostic for Evaluation-Aware Concealment in Language Models",
+    "authors": [
+      "Vatsalya Soni",
+      "Shaivi Malik",
+      "Vedant Maheshwari",
+      "Yash Kulkarni",
+      "Venkatesan Nadimuthu",
+      "Amit Sheth"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16786",
+    "abstract": "Large language models (LLMs) are routinely evaluated for safety and alignment, yet these evaluations may themselves influence the behavior they are intended to measure. Prior work has shown that LLMs can conceal dangerous capabilities during evaluations when explicitly instructed to do so.",
+    "detected": "2026-12-11",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.16507": {
+    "id": "arxiv:2612.16507",
+    "title": "Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models",
+    "authors": [
+      "Tao Han",
+      "Haiyan Yin",
+      "Jie-Jing Shao"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16507",
+    "abstract": "Typed decision models are cheap to build: developers quickly adapt a few public backbone checkpoints and deploy them for sensitive decisions such as financial risk assessment. We show that this also makes them easy to attack.",
+    "detected": "2026-12-11",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.16496": {
+    "id": "arxiv:2612.16496",
+    "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
+    "authors": [
+      "Jialuo Li",
+      "Chieh-Yun Chen",
+      "Jiannan Huang",
+      "Min Shi",
+      "Fengzhe Zhou",
+      "Humphrey Shi"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16496",
+    "abstract": "We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout…",
+    "detected": "2026-12-11",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.16273": {
+    "id": "arxiv:2612.16273",
+    "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
+    "authors": [
+      "Shuyue Feng",
+      "Cedric Caremel",
+      "Shintaro Shiba",
+      "Yoshihiro Kawahara"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16273",
+    "abstract": "Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details…",
+    "detected": "2026-12-11",
+    "topics": []
+  },
+  "arxiv:2612.16160": {
+    "id": "arxiv:2612.16160",
+    "title": "Can we intervene in a Deep Learning Weather Prediction Model? --- Opportunities and Perspectives",
+    "authors": [
+      "Philine L. Bommer",
+      "Marlene Kretschmer",
+      "Anna Hedström",
+      "Emma Kasteleyn",
+      "Ana Lucic",
+      "Fiona R. Spuler",
+      "Fanny Lehmann",
+      "Marina Marie-Claire Höhne"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.16160",
+    "abstract": "Deep learning weather prediction (DLWP) models achieve competitive global skill compared to numerical weather prediction, yet their opacity limits verification of underlying physical dynamics. Explainable AI techniques, such as Integrated Gradients, approximate input-output sensitivities or partial gradients without…",
+    "detected": "2026-12-11",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.15908": {
+    "id": "arxiv:2612.15908",
+    "title": "Can Weight-Space Programming Misalign LLMs?",
+    "authors": [
+      "Gandharv Mahajan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15908",
+    "abstract": "Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model.",
+    "detected": "2026-12-11",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.15899": {
+    "id": "arxiv:2612.15899",
+    "title": "Compute buys capacity, not honesty: the time and requirements for raising alignment",
+    "authors": [
+      "Janelle Knox-Hayes"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15899",
+    "abstract": "Training compute is the quantity by which frontier AI systems are now governed, and the quantity by which capability is forecast. Using the MASK honesty benchmark and Epoch AI's compute archive, I construct an effective-capability index fitted to seventeen large language models.",
+    "detected": "2026-12-11",
+    "topics": [
+      "evals",
+      "governance"
+    ]
+  },
+  "arxiv:2612.15628": {
+    "id": "arxiv:2612.15628",
+    "title": "Reasoning About the wrong Request: Chain-of-Thought and Harm Recognition in Low-Resource African Languages",
+    "authors": [
+      "Godwill Nkwain Nyong",
+      "Jema David Ndibwile"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.15628",
+    "abstract": "Reading a model's chain-of-thought (CoT) is a promising way to oversee a model's behavior, but the evidence for it comes almost entirely from English. We asked whether CoT oversight still works when a user writes in a low-resource language like in Swahili or Kinyarwanda.",
+    "detected": "2026-12-11",
+    "topics": [
+      "security"
+    ]
+  },
   "arxiv:2612.15265": {
     "id": "arxiv:2612.15265",
     "title": "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
