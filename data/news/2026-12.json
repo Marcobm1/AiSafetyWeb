@@ -1,5 +1,75 @@
 [
   {
+    "id": "4ce5b4484228df12",
+    "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
+    "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-12T20:43:41Z",
+    "fetched_at": "2026-12-12T21:23:02Z",
+    "excerpt": "See also: https://www.apolloresearch.ai/blog/scheming-assessments Summary In this post, we describe Scheming assessments, which is our program for embedded evaluations. It includes Part 1: Training run assessments: Understand the dynamics of the training process and whether they reinforce scheming cognition.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Marius Hobbhahn"
+    ],
+    "summary": null
+  },
+  {
+    "id": "d21ce66b64e9dce3",
+    "url": "https://thezvi.wordpress.com/2026/12/12/alignment-fake-it-until-you-make-it",
+    "title": "Alignment: Fake It Until You Make It",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-12T17:31:46Z",
+    "fetched_at": "2026-12-12T21:23:02Z",
+    "excerpt": "A common concern for many alignment researchers is that AIs might be aware they are being trained or evaluated, and that those AIs might then change their behaviors. Google DeepMind has a new post out about eval awareness.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "b5d2d683ca7be8a3",
+    "url": "https://www.lesswrong.com/posts/wHxxBxZX6uJtTJEu4/has-there-been-a-fire-alarm",
+    "title": "Has there been a fire alarm?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-12T10:03:19Z",
+    "fetched_at": "2026-12-12T21:23:02Z",
+    "excerpt": "In 2017, Eliezer published There's No Fire Alarm For Artificial General Intelligence . He distinguishes a fire alarm (which provides common knowledge that everyone should evacuate the building) from smoke coming in from under the door (where this is merely obvious).",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "philh"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0404ab0b277e58df",
+    "url": "https://www.lesswrong.com/posts/HtpZesgvFmEXmkBHu/the-nuclear-freeze-movement-offers-an-invaluable-blueprint",
+    "title": "The Nuclear Freeze movement offers an invaluable blueprint for AI safety",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-12T04:06:55Z",
+    "fetched_at": "2026-12-12T21:23:02Z",
+    "excerpt": "Everyone working to protect the world from AI should know about the Nuclear Freeze movement. But in my experience, few people have even heard of it.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "garrison"
+    ],
+    "summary": null
+  },
+  {
     "id": "990fc22c28ae64e4",
     "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
     "title": "Ambitious mechanistic estimation",
