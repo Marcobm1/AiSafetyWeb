@@ -1,5 +1,22 @@
 [
   {
+    "id": "840a33748de90382",
+    "url": "https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7",
+    "title": "Risk Rises For Anthropic’s Model 7",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-13T13:32:13Z",
+    "fetched_at": "2026-12-13T20:42:23Z",
+    "excerpt": "Anthropic recently trained an internal model, known as Model 7, that could pose a new level of risk related to high-stakes misalignment or automated AI R&D. Thus, we have an updated risk report, with a call from Alignment lead Evan … Continue reading →",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
     "id": "4ce5b4484228df12",
     "url": "https://www.alignmentforum.org/posts/LFJMw7cH446fdpHpW/scheming-assessments-apollo-research-s-embedded-evaluations",
     "title": "Scheming Assessments: Apollo Research's Embedded Evaluations Program",
