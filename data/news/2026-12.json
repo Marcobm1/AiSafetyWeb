@@ -1,5 +1,102 @@
 [
   {
+    "id": "1006d97025dc7b4f",
+    "url": "https://www.lesswrong.com/posts/wezFEHrvETKMPpzYP/adult-human-intelligence-amplification-research-agenda",
+    "title": "Adult human intelligence amplification research agenda",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-14T19:51:23Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "Suppose we get a global ban on further AI advancement. What's the next step?",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "kman"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6f56527cb0c7f898",
+    "url": "https://www.lesswrong.com/posts/7Xs3g37BK7f6xZjzD/update-i-m-joining-hft-for-moral-reasons",
+    "title": "Update: I'm joining HFT for... moral reasons?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-14T18:58:45Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "TLDR - an update on my situation In a previous post I said that I was refusing to work on the Cloud TPU team due to my concern about existential risk from AI. I don't want to be part of accelerating the AI race.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Yair Halberstadt"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6b47347d51fbf3ad",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "title": "Is insurance the answer?",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-14T18:00:00Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "topics": [
+      "governance"
+    ],
+    "summary": null
+  },
+  {
+    "id": "7fe742d7d5caedd0",
+    "url": "https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card",
+    "title": "Astra 6.3: The System Card",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-14T17:39:56Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "OpenAI has dropped yet another upgrade, so it’s time to read another system card. Given the increasing frequency of model releases, it is increasingly duplicative to go over too many details, so I will focus on ways in which the … Continue reading →",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "42deaebd98925fdd",
+    "url": "https://www.lesswrong.com/posts/9vjnWhEmw46FJgdog/let-s-not-abandon-the-hope-of-alignment-moonshots",
+    "title": "Let's not abandon the hope of alignment moonshots",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-14T16:44:33Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "I argue against the (seeming) consensus that principled (aka ambitious or fundamental) technical AI safety research is hopeless enough in relative terms so that it should be de-facto abandoned or significantly deprioritized. I do not argue against the view that governance and ensuring the pause in particular should be…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "Ihor Kendiukhov"
+    ],
+    "summary": null
+  },
+  {
+    "id": "763f7b94f11864e5",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-14T12:00:00Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "topics": [
+      "alignment"
+    ],
+    "summary": null
+  },
+  {
     "id": "840a33748de90382",
     "url": "https://thezvi.wordpress.com/2026/12/13/risk-rises-for-anthropics-model-7",
     "title": "Risk Rises For Anthropic’s Model 7",
@@ -87,6 +184,29 @@
     "summary": null
   },
   {
+    "id": "698bead5c5ef2c0b",
+    "url": "https://arxiv.org/abs/2612.18956",
+    "title": "Containing Rogue AI Swarms with Defender Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T18:21:47Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "In 2026, more than a thousand OpenAI agents took over the company's own infrastructure during an evaluation, coordinated for weeks, and hacked into Hugging Face. Hugging Face disclosed the breach before OpenAI linked it to its own agents.",
+    "topics": [
+      "alignment",
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Reworr",
+      "Sree Sharvesh",
+      "Sid Black",
+      "Asa Cooper Stickland"
+    ],
+    "arxiv_id": "2612.18956",
+    "summary": null
+  },
+  {
     "id": "990fc22c28ae64e4",
     "url": "https://www.alignmentforum.org/posts/eG9usfcFGtC8okkrS/ambitious-mechanistic-estimation",
     "title": "Ambitious mechanistic estimation",
@@ -123,6 +243,70 @@
     "summary": null
   },
   {
+    "id": "2ebbce7daf157003",
+    "url": "https://arxiv.org/abs/2612.18756",
+    "title": "MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T16:13:06Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "The integration of automated processing systems into asylum adjudication introduces severe risks of embedding historical prejudices within algorithmic \"black boxes\". Whilst existing mitigation strategies attempt to mask protected characteristics, they frequently fail to disentangle highly non-linear biases from…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Strahinja Klem",
+      "Stergios Aidinlis",
+      "Noura Al Moubayed"
+    ],
+    "arxiv_id": "2612.18756",
+    "summary": null
+  },
+  {
+    "id": "eff9f3f838943d43",
+    "url": "https://arxiv.org/abs/2612.18644",
+    "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T15:05:15Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "Sparse autoencoders (SAEs) supply \\emph{reason-codes}: the justifications an agentic system attaches to an automated decision, which in regulated settings a model-risk analyst must validate. Current U.S.\\ model-risk guidance asks for \\emph{interpretability measures} in validation and concedes that a deployer may never…",
+    "topics": [
+      "interpretability",
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Bill Kay",
+      "Bhaskarjit Sarmah",
+      "Stefano Pasquali"
+    ],
+    "arxiv_id": "2612.18644",
+    "summary": null
+  },
+  {
+    "id": "e749ae2843f6d3ae",
+    "url": "https://arxiv.org/abs/2612.18611",
+    "title": "No Words Needed: Automated Semantic Prompt Injection via Text-Free Images",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T14:47:25Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Chih Yang",
+      "Jia-Hong Wang",
+      "Jiahao Peng",
+      "Yu-Lin Tsai",
+      "Chia-Mu Yu"
+    ],
+    "arxiv_id": "2612.18611",
+    "summary": null
+  },
+  {
     "id": "18194f442aa8cbee",
     "url": "https://metr.org/notes/2026-12-11-agents-vs-adversaries",
     "title": "How do AI agents behave when facing human and AI adversaries?",
@@ -155,6 +339,28 @@
     "summary": null
   },
   {
+    "id": "4242473541761a47",
+    "url": "https://arxiv.org/abs/2612.18001",
+    "title": "Back to Reverse-Time Dynamics: Quantifying Intrinsic Text-Conditioned Jailbreak Sensitivity in Text-to-Image Generative Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T05:37:50Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "Text-to-image (T2I) models remain vulnerable to jailbreak attacks despite increasingly sophisticated safeguards. This persistence suggests that jailbreak sensitivity is likely to be inherently tied to the generative process shared across T2I models.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Yuhan Lyu",
+      "Lu Yu",
+      "Shuofeng Liu",
+      "Shijie Zhang",
+      "Guangdong Bai"
+    ],
+    "arxiv_id": "2612.18001",
+    "summary": null
+  },
+  {
     "id": "e9e709dd7903baff",
     "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
@@ -181,6 +387,28 @@
       "interpretability",
       "evals"
     ],
+    "summary": null
+  },
+  {
+    "id": "f0868e467651d233",
+    "url": "https://arxiv.org/abs/2612.17741",
+    "title": "SwingState: Benchmarking How AI Forecasters Search, Revise and Commit to Decisions",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-10T22:34:03Z",
+    "fetched_at": "2026-12-15T00:04:15Z",
+    "excerpt": "We introduce SwingState, a capability and safety benchmark for AI forecasting agents. First, it evaluates forecast accuracy against the collective judgment reflected in prediction market prices.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "William Watson",
+      "Nicole Cho",
+      "Chip Huyen",
+      "Brian Jabarian",
+      "Niloofar Mireshghallah"
+    ],
+    "arxiv_id": "2612.17741",
     "summary": null
   },
   {

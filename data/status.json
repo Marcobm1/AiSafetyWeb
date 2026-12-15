@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-13T20:42:23Z",
-  "duration_seconds": 9.4,
-  "new_entries": 1,
+  "last_run": "2026-12-15T00:04:15Z",
+  "duration_seconds": 17.1,
+  "new_entries": 12,
   "sources": [
     {
       "id": "alignment-forum",
@@ -17,7 +17,7 @@
       "name": "Don't Worry About the Vase",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 2,
+      "kept": 3,
       "new": 1,
       "error": null
     },
@@ -26,8 +26,8 @@
       "name": "LessWrong",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 3,
-      "new": 0,
+      "kept": 5,
+      "new": 3,
       "error": null
     },
     {
@@ -53,7 +53,7 @@
       "name": "METR",
       "status": "ok",
       "items_in_feed": 112,
-      "kept": 4,
+      "kept": 3,
       "new": 0,
       "error": null
     },
@@ -89,7 +89,7 @@
       "name": "Import AI",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 2,
+      "kept": 1,
       "new": 0,
       "error": null
     },
@@ -106,9 +106,9 @@
       "id": "openai",
       "name": "OpenAI News",
       "status": "ok",
-      "items_in_feed": 1459,
+      "items_in_feed": 1465,
       "kept": 7,
-      "new": 0,
+      "new": 2,
       "error": null
     },
     {
@@ -125,15 +125,15 @@
       "name": "arXiv",
       "status": "ok",
       "items_in_feed": 100,
-      "kept": 94,
-      "new": 0,
+      "kept": 84,
+      "new": 6,
       "error": null
     }
   ],
   "candidates": {
-    "added": 0,
+    "added": 6,
     "removed_promoted": 0,
-    "pruned": 0,
-    "total": 593
+    "pruned": 47,
+    "total": 552
   }
 }
