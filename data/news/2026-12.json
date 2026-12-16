@@ -1,5 +1,51 @@
 [
   {
+    "id": "23695ecd0b830734",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "source": "Google DeepMind",
+    "source_id": "google-deepmind",
+    "published": "2026-12-16T16:00:35Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "764a3493f15b751e",
+    "url": "https://thezvi.wordpress.com/2026/12/16/dario-amodei-downplays-misalignment-and-existential-ai-risks",
+    "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-16T12:07:40Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Dario Amodei and his co-founders are having a moment in the spotlight. Dario Amodei is now the TIME Person of the Year and got to sit down for an extended interview with 60 Minutes.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "d2e54dd7200f7770",
+    "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
+    "title": "Current Research Threads in Agent Foundations at Resolution",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-16T02:19:37Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Introduction In revolutionary times, technology demands mathematical and scientific support. The steam revolution had thermodynamics.",
+    "topics": [],
+    "authors": [
+      "SamEisenstat"
+    ],
+    "summary": null
+  },
+  {
     "id": "789d0189a02a1235",
     "url": "https://www.lesswrong.com/posts/FxLbHDyqrgZv9E5Eu/beltway-institute-for-machine-ethics",
     "title": "Beltway Institute for Machine Ethics",
@@ -34,6 +80,28 @@
     "summary": null
   },
   {
+    "id": "6a60fa4cb4078562",
+    "url": "https://arxiv.org/abs/2612.25035",
+    "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T18:18:34Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Alignment training lets vision-language models (VLMs) refuse requests about harmful visual concepts, such as weapons or gore. However, these models can still recognize the concepts, so jailbreak prompts can make them resurface in the model's responses.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Luca Zhou",
+      "Alessandro Zirilli",
+      "Donato Crisostomi",
+      "Amil Dravid",
+      "Emanuele Rodolà"
+    ],
+    "arxiv_id": "2612.25035",
+    "summary": null
+  },
+  {
     "id": "4474ad40f1555cd4",
     "url": "https://openai.com/index/dynamic-weird-machine-programming",
     "title": "Dynamic Weird Machine Programming",
@@ -62,6 +130,29 @@
     "summary": null
   },
   {
+    "id": "7df73452ae953295",
+    "url": "https://arxiv.org/abs/2612.24715",
+    "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T15:45:20Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Abdulazeez Mohammed",
+      "Narin Bilal",
+      "Buse Yaren Kazangirler",
+      "Alimata Olabissi",
+      "Dini Zinatou",
+      "Ammar Mohammed"
+    ],
+    "arxiv_id": "2612.24715",
+    "summary": null
+  },
+  {
     "id": "56a746e1fd01fb2a",
     "url": "https://www.lesswrong.com/posts/ZgDLx9mekbiDcnsLX/ai-is-more-than-doubling-output-across-mathematics",
     "title": "AI is more than doubling output across mathematics",
@@ -79,6 +170,87 @@
     "summary": null
   },
   {
+    "id": "f853e15de907b6b2",
+    "url": "https://arxiv.org/abs/2612.24509",
+    "title": "Explicit Context-Driven Development: From Vibe Coding to Verifiable Workflows in AI-Augmented Software Engineering",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T13:58:48Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "AI-assisted programming can accelerate delivery, but informal \"vibe coding\" with large language models (LLMs) often leads to context loss, architectural drift, and weak traceability. We propose Explicit Context-Driven Development (ECDD), a reusable, artifact-centric methodology that externalizes prompts and project…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Murat Karakaya"
+    ],
+    "arxiv_id": "2612.24509",
+    "summary": null
+  },
+  {
+    "id": "3f06fc00afc30d8f",
+    "url": "https://arxiv.org/abs/2612.24037",
+    "title": "Beyond Usefulness: A Child-Rights and AI-Governance Audit of AIEdTech Tools for Teachers",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T08:57:38Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "This paper translates child-rights and AI-governance requirements into an operationalized audit framework for teacher-facing and teacher-mediated Generative AI integrated into Educational Technology (AIEdTech) for K-12 education. It demonstrates its analytical value through application of the framework to five…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Natasha Chan",
+      "Virginia N. L. Franqueira"
+    ],
+    "arxiv_id": "2612.24037",
+    "summary": null
+  },
+  {
+    "id": "f5f79b3f2194c616",
+    "url": "https://arxiv.org/abs/2612.24033",
+    "title": "Predicting Reward Hacking in RLVR Requires Accounting for Gradient Geometry",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T08:54:21Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Reinforcement Learning from Verifiable Rewards (RLVR) has driven rapid LLM progress in math and coding, where verifying solutions is cheap. To move beyond these domains, RLVR is now commonly used with imperfect verifiers such as LLM judges.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Tobias Steinbrecher",
+      "Florian E. Dorner",
+      "Fanny Yang"
+    ],
+    "arxiv_id": "2612.24033",
+    "summary": null
+  },
+  {
+    "id": "99a52e7ded9a1a24",
+    "url": "https://arxiv.org/abs/2612.23993",
+    "title": "Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T08:20:53Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an attacker's goal.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Sanghyeok Park",
+      "Ik-hwan Kim",
+      "Soohyuk Jang",
+      "Gyeongtae Yoo",
+      "Wuhyeong Doh",
+      "Sungroh Yoon"
+    ],
+    "arxiv_id": "2612.23993",
+    "summary": null
+  },
+  {
     "id": "167479ad78065c84",
     "url": "https://metr.org/blog/2026-12-15-monitorability",
     "title": "Measuring AI Abilities to Conceal and Detect Off Task Actions",
@@ -92,6 +264,29 @@
       "evals",
       "governance"
     ],
+    "summary": null
+  },
+  {
+    "id": "347f01edec0959ff",
+    "url": "https://arxiv.org/abs/2612.23707",
+    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T04:25:12Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Mickel Liu",
+      "Arman Zharmagambetov",
+      "Liwei Jiang",
+      "Jacqueline He",
+      "Luke Zettlemoyer",
+      "Natasha Jaques"
+    ],
+    "arxiv_id": "2612.23707",
     "summary": null
   },
   {
@@ -112,6 +307,132 @@
     "summary": null
   },
   {
+    "id": "3abf55323b2cdf07",
+    "url": "https://arxiv.org/abs/2612.23605",
+    "title": "An Empirical Study of the Nuances in Probe Design for Reward Hacking Monitoring in RL",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T02:40:09Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Studies have shown that under certain conditions, reinforcement learning based fine-tuning of LLMs with a myopic reward policy can incentivize an LLM to reward hack. A detection probe can be trained to recognize dishonest internal activation drifts, which can then be used to harness the training process.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Siddharth Gadepalli",
+      "Lan Dinh",
+      "Arnav Mahajan"
+    ],
+    "arxiv_id": "2612.23605",
+    "summary": null
+  },
+  {
+    "id": "f397f162c9ee41c1",
+    "url": "https://arxiv.org/abs/2612.23553",
+    "title": "Ambiguity-Aware AI Auditing: A Risk-Based Governance Framework for Psychiatric Decision Support",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T01:43:13Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Artificial intelligence is increasingly used to support organizational decision making, creating new challenges for governance, accountability, and oversight. Existing evaluation approaches emphasize predictive accuracy but provide limited insight into ambiguity, uncertainty, and audit risk.",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Guanghua Wang",
+      "Hongmin William Du",
+      "Zimeng Lyu",
+      "Yan ma"
+    ],
+    "arxiv_id": "2612.23553",
+    "summary": null
+  },
+  {
+    "id": "8413e3842541f0fc",
+    "url": "https://arxiv.org/abs/2612.23541",
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T01:30:35Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reasoning, tool calls, and environment…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Joshua C. Yang",
+      "Catherine Ge-Wang",
+      "Addie Foote",
+      "Alejandro Tlaie Boria",
+      "Alfie Lamerton",
+      "Anand Shah",
+      "Andrew Sorota",
+      "Andrew Trask",
+      "Azza Bouleimen",
+      "Caleb Parikh",
+      "Dave Banerjee",
+      "Divya Siddarth",
+      "Dohun Lee",
+      "Fazl Barez",
+      "Filippo Staffoni",
+      "George Balston",
+      "Gregory Kollmer",
+      "Imanol Schlag",
+      "Jacob Charnock",
+      "James Lucassen",
+      "Jasmine Li",
+      "Jason Wolfe",
+      "Joal Stein",
+      "John Kitaoka",
+      "Koen van der Veen",
+      "Krish Sen",
+      "Leyton Ho",
+      "Louis Cooper-Thomson",
+      "Madeleine Lee",
+      "Michael Ofengenden",
+      "Michael Celone",
+      "Miles Brundage",
+      "Nicholas Caputo",
+      "Patricia Paskov",
+      "Rishi Bommasani",
+      "Robert McCarthy",
+      "Robert Trager",
+      "Sean McGregor",
+      "Sraavya Sambara",
+      "Tyler Tracy",
+      "Tyna Eloundou",
+      "Wayne Tee",
+      "Yasmine Frizlen",
+      "Zarinah Agnew",
+      "Jeff Wu",
+      "Michiel A. Bakker"
+    ],
+    "arxiv_id": "2612.23541",
+    "summary": null
+  },
+  {
+    "id": "12278ea1267cca8a",
+    "url": "https://arxiv.org/abs/2612.23265",
+    "title": "When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-14T20:04:48Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads.",
+    "topics": [
+      "alignment",
+      "security"
+    ],
+    "authors": [
+      "Markiian Chaklosh",
+      "Kamil Faber",
+      "Bartłomiej Śnieżyński"
+    ],
+    "arxiv_id": "2612.23265",
+    "summary": null
+  },
+  {
     "id": "1006d97025dc7b4f",
     "url": "https://www.lesswrong.com/posts/wezFEHrvETKMPpzYP/adult-human-intelligence-amplification-research-agenda",
     "title": "Adult human intelligence amplification research agenda",
@@ -126,6 +447,29 @@
     "authors": [
       "kman"
     ],
+    "summary": null
+  },
+  {
+    "id": "19d11681f09158c4",
+    "url": "https://arxiv.org/abs/2612.23209",
+    "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-14T19:17:14Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit language-model safety mechanisms, but visual inputs introduce an additional failure mode: images can carry unsafe instructions through scene text, typographic…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Yuyu Guo",
+      "Hao Wu",
+      "Pengpeng Zeng",
+      "Hang Yu",
+      "Jingkuan Song"
+    ],
+    "arxiv_id": "2612.23209",
     "summary": null
   },
   {
@@ -376,6 +720,31 @@
       "Joseph E. Gonzalez"
     ],
     "arxiv_id": "2612.21970",
+    "summary": null
+  },
+  {
+    "id": "df22b0bd5ccb9550",
+    "url": "https://arxiv.org/abs/2612.24307",
+    "title": "SIEVE: Scalable Interpretability & EValuation Engine",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-14T08:43:50Z",
+    "fetched_at": "2026-12-16T16:32:53Z",
+    "excerpt": "Studying, developing, and deploying large language models (LLMs) requires analyzing their behavior and internal representations. As LLMs are deployed widely, even rare model failure modes can have outsized impact, and researchers need scalable systems for LLM safety and alignment research.",
+    "topics": [
+      "alignment",
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Jonathan F. Jao",
+      "Victoria R. Li",
+      "Yuxin Xie",
+      "Edward Sun",
+      "Nattaput Namchittai",
+      "Andrew Kyle Lampinen"
+    ],
+    "arxiv_id": "2612.24307",
     "summary": null
   },
   {
