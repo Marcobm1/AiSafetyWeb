@@ -1,4 +1,139 @@
 {
+  "arxiv:2612.27214": {
+    "id": "arxiv:2612.27214",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "authors": [
+      "Mantas Mazeika",
+      "Addison J. Wu",
+      "Richard Ren",
+      "Matei Anghel",
+      "Zhengyang Shan",
+      "Kaijian Zou",
+      "Jaehyuk J. Lim",
+      "Long Phan",
+      "Dan Hendrycks"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27214",
+    "abstract": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences.",
+    "detected": "2026-12-17",
+    "topics": [
+      "evals",
+      "governance"
+    ]
+  },
+  "arxiv:2612.26960": {
+    "id": "arxiv:2612.26960",
+    "title": "Generative Artificial Intelligence",
+    "authors": [
+      "Raphaël Millière",
+      "Cameron Buckner"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.26960",
+    "abstract": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how…",
+    "detected": "2026-12-17",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.26858": {
+    "id": "arxiv:2612.26858",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "authors": [
+      "Titus Buckworth",
+      "Yulia Volkova",
+      "Raja Mehta Moreno",
+      "Ayush Panda",
+      "Tyler Tracy",
+      "James Lucassen",
+      "Francis Rhys Ward"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.26858",
+    "abstract": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends.",
+    "detected": "2026-12-17",
+    "topics": [
+      "alignment",
+      "evals",
+      "governance",
+      "security"
+    ]
+  },
+  "arxiv:2612.26458": {
+    "id": "arxiv:2612.26458",
+    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+    "authors": [
+      "Krysto Dagues de la Hellerie",
+      "Mokhtar Boumedyen Billami",
+      "Catherine Faron",
+      "Fabien Gandon",
+      "Pierre Monnin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.26458",
+    "abstract": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures.",
+    "detected": "2026-12-17",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.26079": {
+    "id": "arxiv:2612.26079",
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "authors": [
+      "Tongxu Luo",
+      "Jiaxi Bi",
+      "Zilong Huang",
+      "Yuxuan Cheng",
+      "Chenglong Shi",
+      "Yuxin Chen",
+      "Yi Zhang",
+      "Minghao Wu",
+      "Ziang Ye",
+      "Tianjie Ju",
+      "Aiden Lin",
+      "Guo Zhu",
+      "Chenming Xu",
+      "Hejia Zhang",
+      "Shengnan Chen",
+      "Yibo Zhang",
+      "Shuyi Zhang",
+      "Hao Qin",
+      "Fan Bu",
+      "Longtai Xie",
+      "Xiaotong Zhang",
+      "Fei Xiong",
+      "Benyou Wang",
+      "Zhengyang Tang",
+      "Xierui Song"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.26079",
+    "abstract": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
+    "detected": "2026-12-17",
+    "topics": [
+      "evals",
+      "governance"
+    ]
+  },
+  "arxiv:2612.25475": {
+    "id": "arxiv:2612.25475",
+    "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+    "authors": [
+      "Jonas Vinson",
+      "Jack Ji",
+      "Erfan Pirmorad"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.25475",
+    "abstract": "Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a…",
+    "detected": "2026-12-17",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
   "arxiv:2612.25035": {
     "id": "arxiv:2612.25035",
     "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",

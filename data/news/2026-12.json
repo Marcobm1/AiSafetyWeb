@@ -1,5 +1,180 @@
 [
   {
+    "id": "4ab23a10507764e4",
+    "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1",
+    "title": "Obstacles to Scalable Oversight",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-17T06:53:42Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Superintelligence is coming soon The usual existential risk story often implies that only a very general system would have the skills or propensities necessary to take over the world. But we could also lose control of the world to narrow AI systems.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Geoffrey Irving"
+    ],
+    "summary": null
+  },
+  {
+    "id": "5baa02fbf18293bf",
+    "url": "https://www.lesswrong.com/posts/rkWE9rsbjn2MnwEAN/some-weird-things-about-chips-part-2",
+    "title": "Some weird things about chips: part 2",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-17T02:49:42Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "In part 1 , we wrote about how Alibaba renamed chips in Ulanqab to match the names of chips not subject to export controls, such as calling their B300s “ L20D ”s. They would often give away the game not only in their own repos: # HANDOFF_BF16_20260925.md, lines 123-125 ## 8. 环境与构建 实验机器为同集群的144/145，每台 8×B300 。机器名 L20D…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "agg"
+    ],
+    "summary": null
+  },
+  {
+    "id": "08a100ee79a757a1",
+    "url": "https://www.lesswrong.com/posts/fgh4fhyYxWx3AAcJN/empirical-scalable-oversight-at-resolution",
+    "title": "Empirical Scalable Oversight at Resolution",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-17T00:04:14Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "AI development increasingly relies on models themselves to harden and improve task specifications. As model capabilities improve, it will be difficult or impossible for humans (and weaker models) to verify the safety or veracity of their outputs, especially outputs used in the training process of other models.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Jacob Pfau"
+    ],
+    "summary": null
+  },
+  {
+    "id": "9c56cf3a31cb5399",
+    "url": "https://www.lesswrong.com/posts/hiRBoSyx8BnLHByzF/considering-supporting-evitable",
+    "title": "Considering supporting Evitable?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-16T23:20:51Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "I'm the executive director of Evitable . Our mission is to inform and organize the public to confront societal-scale risks of AI, and put an end to the reckless race to develop superintelligent AI.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "David Scott Krueger"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4321d92b256931eb",
+    "url": "https://www.lesswrong.com/posts/BMpoqyJzzE2vbiBxr/my-statement-for-rhode-island-v-openai",
+    "title": "My Statement for Rhode Island v. OpenAI",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-16T21:43:45Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "This is the statement I provided for The State of Rhode Island et al. v. OpenAI et al. .",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Geoffrey Irving"
+    ],
+    "summary": null
+  },
+  {
+    "id": "cf2376b4d734409a",
+    "url": "https://arxiv.org/abs/2612.27214",
+    "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T18:58:06Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences.",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Mantas Mazeika",
+      "Addison J. Wu",
+      "Richard Ren",
+      "Matei Anghel",
+      "Zhengyang Shan",
+      "Kaijian Zou",
+      "Jaehyuk J. Lim",
+      "Long Phan",
+      "Dan Hendrycks"
+    ],
+    "arxiv_id": "2612.27214",
+    "summary": null
+  },
+  {
+    "id": "728708f2a6b4e62f",
+    "url": "https://newsletter.safe.ai/p/aisn-88-cais-2026-year-in-review",
+    "title": "AISN #88: CAIS 2026 Year in Review",
+    "source": "AI Safety Newsletter (CAIS)",
+    "source_id": "ai-safety-newsletter",
+    "published": "2026-12-16T17:40:32Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Welcome to the AI Safety Newsletter by the Center for AI Safety. We discuss developments in AI and AI safety.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Laura Hiscott"
+    ],
+    "summary": null
+  },
+  {
+    "id": "33e293e30a6fbb2d",
+    "url": "https://arxiv.org/abs/2612.26960",
+    "title": "Generative Artificial Intelligence",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T16:59:45Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "This Element offers a philosophical analysis of generative artificial intelligence, with a focus on language models and their variants. Rather than meeting these systems with uncritical enthusiasm or blanket dismissal, we evaluate them against explicit criteria, drawing on three sources of evidence: facts about how…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Raphaël Millière",
+      "Cameron Buckner"
+    ],
+    "arxiv_id": "2612.26960",
+    "summary": null
+  },
+  {
+    "id": "67f145d762d0ddcd",
+    "url": "https://arxiv.org/abs/2612.26858",
+    "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T16:00:57Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Frontier AI agents are being internally deployed at AI companies to automate AI R&D. Malicious developers, or misaligned agents, could sabotage internal AI R&D to achieve their own ends.",
+    "topics": [
+      "alignment",
+      "evals",
+      "governance",
+      "security"
+    ],
+    "authors": [
+      "Titus Buckworth",
+      "Yulia Volkova",
+      "Raja Mehta Moreno",
+      "Ayush Panda",
+      "Tyler Tracy",
+      "James Lucassen",
+      "Francis Rhys Ward"
+    ],
+    "arxiv_id": "2612.26858",
+    "summary": null
+  },
+  {
     "id": "23695ecd0b830734",
     "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
     "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -11,6 +186,28 @@
     "topics": [
       "security"
     ],
+    "summary": null
+  },
+  {
+    "id": "79665b881636789e",
+    "url": "https://arxiv.org/abs/2612.26458",
+    "title": "The Duty to Remember Memory: the DORY Unified SKOS Thesaurus of Memory Definitions",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T12:16:42Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Memory systems have been studied across multiple domains. Psychology and cognitive neurosciences studied human memory, knowledge management surveyed and designed corporate memories for decades, and artificial intelligence research developed many types of memories including the latest agentic memory architectures.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Krysto Dagues de la Hellerie",
+      "Mokhtar Boumedyen Billami",
+      "Catherine Faron",
+      "Fabien Gandon",
+      "Pierre Monnin"
+    ],
+    "arxiv_id": "2612.26458",
     "summary": null
   },
   {
@@ -31,6 +228,49 @@
     "summary": null
   },
   {
+    "id": "a2a1fb96aed93028",
+    "url": "https://arxiv.org/abs/2612.26079",
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T07:46:41Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, they still struggle dramatically.",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Tongxu Luo",
+      "Jiaxi Bi",
+      "Zilong Huang",
+      "Yuxuan Cheng",
+      "Chenglong Shi",
+      "Yuxin Chen",
+      "Yi Zhang",
+      "Minghao Wu",
+      "Ziang Ye",
+      "Tianjie Ju",
+      "Aiden Lin",
+      "Guo Zhu",
+      "Chenming Xu",
+      "Hejia Zhang",
+      "Shengnan Chen",
+      "Yibo Zhang",
+      "Shuyi Zhang",
+      "Hao Qin",
+      "Fan Bu",
+      "Longtai Xie",
+      "Xiaotong Zhang",
+      "Fei Xiong",
+      "Benyou Wang",
+      "Zhengyang Tang",
+      "Xierui Song"
+    ],
+    "arxiv_id": "2612.26079",
+    "summary": null
+  },
+  {
     "id": "d2e54dd7200f7770",
     "url": "https://www.alignmentforum.org/posts/29tqNXhfSQkZksuHp/current-research-threads-in-agent-foundations-at-resolution",
     "title": "Current Research Threads in Agent Foundations at Resolution",
@@ -43,6 +283,41 @@
     "authors": [
       "SamEisenstat"
     ],
+    "summary": null
+  },
+  {
+    "id": "4c652b4198480763",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-16T00:00:00Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "b7bb2dab7ca4a452",
+    "url": "https://arxiv.org/abs/2612.25475",
+    "title": "Agentic Red-Teaming for Cyber Fraud Defense: Adversarial Simulation with LLM-Driven Adaptation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T20:56:45Z",
+    "fetched_at": "2026-12-17T12:10:53Z",
+    "excerpt": "Financial fraud losses exceeded 12 billion US dollars in 2024, yet widely deployed defenses remain reactive, learning only from historical incidents after losses occur. We propose an LLM-driven red-teaming framework for cyber fraud defense that takes a proactive approach: Red and Blue LLM agents alternate in a…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Jonas Vinson",
+      "Jack Ji",
+      "Erfan Pirmorad"
+    ],
+    "arxiv_id": "2612.25475",
     "summary": null
   },
   {
