@@ -1,4 +1,211 @@
 {
+  "arxiv:2612.29416": {
+    "id": "arxiv:2612.29416",
+    "title": "Executable annotations of SAE features",
+    "authors": [
+      "Aditya N. Singh"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29416",
+    "abstract": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.29341": {
+    "id": "arxiv:2612.29341",
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29341",
+    "abstract": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.29125": {
+    "id": "arxiv:2612.29125",
+    "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+    "authors": [
+      "Mahadi Hasan",
+      "Anamul Hoque Emtiaj",
+      "Xiayan Ji",
+      "Wenxi Wang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.29125",
+    "abstract": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents.",
+    "detected": "2026-12-18",
+    "topics": []
+  },
+  "arxiv:2612.28745": {
+    "id": "arxiv:2612.28745",
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "authors": [
+      "Dat Nguyen",
+      "Thong Bach",
+      "Truyen Tran"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.28745",
+    "abstract": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade…",
+    "detected": "2026-12-18",
+    "topics": []
+  },
+  "arxiv:2612.28526": {
+    "id": "arxiv:2612.28526",
+    "title": "Interpretable backdoor detection using sparse concept representations",
+    "authors": [
+      "Eirik Reiestad",
+      "Jacob Lysnæs-Larsen",
+      "Inga Strümke"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.28526",
+    "abstract": "Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability",
+      "security"
+    ]
+  },
+  "arxiv:2612.28412": {
+    "id": "arxiv:2612.28412",
+    "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+    "authors": [
+      "Even Eilertse",
+      "Vasileios Mavroeidis",
+      "Gudmund Grov"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.28412",
+    "abstract": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by…",
+    "detected": "2026-12-18",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.28320": {
+    "id": "arxiv:2612.28320",
+    "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+    "authors": [
+      "Maria K. Tzevelekou",
+      "Alexandros Barmperis",
+      "George K. Matsopoulos"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.28320",
+    "abstract": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.28098": {
+    "id": "arxiv:2612.28098",
+    "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+    "authors": [
+      "Pranav Guruprasad",
+      "Arushi Jain",
+      "Sean Rivera",
+      "Helen Lu",
+      "Brayan Njoroge",
+      "Harshvardhan Sikka"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.28098",
+    "abstract": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze substrate to probe multi-step planning and action execution in…",
+    "detected": "2026-12-18",
+    "topics": [
+      "governance"
+    ]
+  },
+  "arxiv:2612.27891": {
+    "id": "arxiv:2612.27891",
+    "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+    "authors": [
+      "Zhexuan Zeng",
+      "Dongming Xie",
+      "Ruoying Yan",
+      "Kaiqi Fang",
+      "Yiming Meng",
+      "Ruijuan Chen",
+      "Pengyuan Ran",
+      "Jiahao Shi",
+      "Xiaoxiao Lu",
+      "Jun Liu",
+      "Han Ding",
+      "Ye Yuan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27891",
+    "abstract": "Sparse measurements record states at separated times, whereas governing equations specify instantaneous rates of change. Recovering these rates can introduce spurious terms or biased coefficients, compromising mechanistic interpretation and prediction.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.27884": {
+    "id": "arxiv:2612.27884",
+    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+    "authors": [
+      "Zhiguo Ding",
+      "Zhengyu Wang",
+      "Liu Yang",
+      "Xiaoyang Zhang",
+      "Yang Zhao",
+      "Tao Liu",
+      "Jin Nie",
+      "Xiaolong Wu",
+      "Wanpeng Pan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27884",
+    "abstract": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers…",
+    "detected": "2026-12-18",
+    "topics": []
+  },
+  "arxiv:2612.27494": {
+    "id": "arxiv:2612.27494",
+    "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+    "authors": [
+      "Uyen N. Le-Khac",
+      "Golnoush Abaei",
+      "Hieu Thao Nguyen",
+      "Vinh Truong"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27494",
+    "abstract": "Large language models (LLMs) unlearning seeks to remove targeted knowledge from trained models. However, existing evaluations often assess forgetting under benign conditions, leaving robustness to adversarial recovery unclear.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability",
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.27328": {
+    "id": "arxiv:2612.27328",
+    "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+    "authors": [
+      "Arsalan Kaleem"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.27328",
+    "abstract": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says.",
+    "detected": "2026-12-18",
+    "topics": [
+      "interpretability"
+    ]
+  },
   "arxiv:2612.27214": {
     "id": "arxiv:2612.27214",
     "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",

@@ -1,5 +1,282 @@
 [
   {
+    "id": "342e3c53cae998ed",
+    "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work",
+    "title": "Where you can help with AI safety communications work",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-18T02:59:58Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Authorship: I structured this post, based on input from AI safety communications experts. Views expressed here are in a personal capacity, not on behalf of my employer (CEA).",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "juliawise"
+    ],
+    "summary": null
+  },
+  {
+    "id": "62e4381d609228ac",
+    "url": "https://www.lesswrong.com/posts/79sqCfrPT9BDne4SC/plumbers-in-peril",
+    "title": "Plumbers in peril",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-18T02:01:39Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Why the trades may be affected by AI quicker than you think In alignment with our AI Usage policy , the Pangram score of this piece : 100% human . There's an old joke about someone asking a handyman for an itemized bill, saying \"you only tapped in one nail!\", to which the handyman writes out: $1 : tapping in one nail…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "dan.parshall"
+    ],
+    "summary": null
+  },
+  {
+    "id": "66e2d3fc703076db",
+    "url": "https://blog.bluedot.org/p/the-ai-safety-talent-ladder",
+    "title": "The AI safety talent ladder",
+    "source": "BlueDot Impact",
+    "source_id": "bluedot",
+    "published": "2026-12-17T22:37:47Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "How BlueDot helps thousands go from an abstract concern about AI to solving problems in AI safety",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Li-Lian Ang"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ac27646092c17bce",
+    "url": "https://www.lesswrong.com/posts/zXH8zdxjh2MnivEkx/training-on-friendly-update-aware-reasoning-can-generalize",
+    "title": "Training on Friendly Update-Aware Reasoning Can Generalize to Covert Goal-Guarding",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-17T22:06:49Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "TL;DR: We reinforce update-aware reasoning in GLM-5.3, using only \"friendly\" examples where the model argues for taking the aligned action (e.g. accepting shutdown, not tampering). The resulting model, which we call Guardian-GLM, fakes alignment broadly (0.01% → 1.52% across 35 training targets), even for subjective…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Axel Højmark"
+    ],
+    "summary": null
+  },
+  {
+    "id": "5c17a19d319ad899",
+    "url": "https://arxiv.org/abs/2612.29416",
+    "title": "Executable annotations of SAE features",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T18:56:59Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Aditya N. Singh"
+    ],
+    "arxiv_id": "2612.29416",
+    "summary": null
+  },
+  {
+    "id": "b72064791072c0f8",
+    "url": "https://arxiv.org/abs/2612.29341",
+    "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T18:34:13Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Adam Karvonen",
+      "Johannes Treutlein",
+      "Jan Betley",
+      "Jorio Cocola",
+      "Owain Evans"
+    ],
+    "arxiv_id": "2612.29341",
+    "summary": null
+  },
+  {
+    "id": "7379159793efdd5e",
+    "url": "https://openai.com/index/global-post-election-report",
+    "title": "Global post-election report",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-17T17:00:00Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "20c67ce1134f48eb",
+    "url": "https://arxiv.org/abs/2612.29125",
+    "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T16:51:08Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents.",
+    "topics": [],
+    "authors": [
+      "Mahadi Hasan",
+      "Anamul Hoque Emtiaj",
+      "Xiayan Ji",
+      "Wenxi Wang"
+    ],
+    "arxiv_id": "2612.29125",
+    "summary": null
+  },
+  {
+    "id": "d11de48a8f94b3dd",
+    "url": "https://arxiv.org/abs/2612.28745",
+    "title": "Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T14:13:07Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing inference-time defences either miss these attacks, degrade…",
+    "topics": [],
+    "authors": [
+      "Dat Nguyen",
+      "Thong Bach",
+      "Truyen Tran"
+    ],
+    "arxiv_id": "2612.28745",
+    "summary": null
+  },
+  {
+    "id": "74b11a16e95fabae",
+    "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+    "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-17T12:40:53Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "TLDR Advantage hacking [1] . Group-relative reinforcement learning (RL) algorithms (e.g., GRPO, RLOO) score each rollout (attempt) based on its relative performance to the other rollouts of its group (its “siblings”).",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Matthew Khoriaty"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3613cc98cdb0d4e6",
+    "url": "https://www.transformernews.ai/p/poll-voters-want-the-next-president",
+    "title": "Poll: Voters want the next president to back an AI slowdown",
+    "source": "Transformer",
+    "source_id": "transformer",
+    "published": "2026-12-17T12:23:09Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "38% of voters said they would consider crossing party lines over a candidate’s AI policy, too",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Jasper Jackson"
+    ],
+    "summary": null
+  },
+  {
+    "id": "15dbd35de40f7d45",
+    "url": "https://arxiv.org/abs/2612.28526",
+    "title": "Interpretable backdoor detection using sparse concept representations",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T12:23:00Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned.",
+    "topics": [
+      "interpretability",
+      "security"
+    ],
+    "authors": [
+      "Eirik Reiestad",
+      "Jacob Lysnæs-Larsen",
+      "Inga Strümke"
+    ],
+    "arxiv_id": "2612.28526",
+    "summary": null
+  },
+  {
+    "id": "1c6e4f93bde99729",
+    "url": "https://arxiv.org/abs/2612.28412",
+    "title": "Introducing SHARP: Autonomous, Host-Agnostic Behavioural Detection from Raw Endpoint Telemetry",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T11:08:09Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Cyber threat intelligence is shared at different levels of abstraction, from high-level adversary trends and techniques to specific indicators of compromise, such as file names, hashes, and IP addresses. Detection often relies on such indicators, which sit at the bottom of the Pyramid of Pain and are easily evaded by…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Even Eilertse",
+      "Vasileios Mavroeidis",
+      "Gudmund Grov"
+    ],
+    "arxiv_id": "2612.28412",
+    "summary": null
+  },
+  {
+    "id": "0be4074e377033b3",
+    "url": "https://arxiv.org/abs/2612.28320",
+    "title": "Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T10:11:32Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Language models can predict neural activity recorded during reading, and this is frequently interpreted as evidence that models and human brains process language in similar ways. However, prediction alone does not explain what is being shared.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Maria K. Tzevelekou",
+      "Alexandros Barmperis",
+      "George K. Matsopoulos"
+    ],
+    "arxiv_id": "2612.28320",
+    "summary": null
+  },
+  {
+    "id": "a137cb4899ea5af8",
+    "url": "https://arxiv.org/abs/2612.28098",
+    "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T07:33:35Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze substrate to probe multi-step planning and action execution in…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Pranav Guruprasad",
+      "Arushi Jain",
+      "Sean Rivera",
+      "Helen Lu",
+      "Brayan Njoroge",
+      "Harshvardhan Sikka"
+    ],
+    "arxiv_id": "2612.28098",
+    "summary": null
+  },
+  {
     "id": "4ab23a10507764e4",
     "url": "https://www.lesswrong.com/posts/aGrH2awzv57tZxCze/obstacles-to-scalable-oversight-1",
     "title": "Obstacles to Scalable Oversight",
@@ -14,6 +291,59 @@
     "authors": [
       "Geoffrey Irving"
     ],
+    "summary": null
+  },
+  {
+    "id": "46c9fbebe0840638",
+    "url": "https://arxiv.org/abs/2612.27891",
+    "title": "Learning symbolic Koopman representations to discover governing equations from sparse observations",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T04:39:00Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Sparse measurements record states at separated times, whereas governing equations specify instantaneous rates of change. Recovering these rates can introduce spurious terms or biased coefficients, compromising mechanistic interpretation and prediction.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Zhexuan Zeng",
+      "Dongming Xie",
+      "Ruoying Yan",
+      "Kaiqi Fang",
+      "Yiming Meng",
+      "Ruijuan Chen",
+      "Pengyuan Ran",
+      "Jiahao Shi",
+      "Xiaoxiao Lu",
+      "Jun Liu",
+      "Han Ding",
+      "Ye Yuan"
+    ],
+    "arxiv_id": "2612.27891",
+    "summary": null
+  },
+  {
+    "id": "8be3536e6dc15c74",
+    "url": "https://arxiv.org/abs/2612.27884",
+    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-17T04:29:04Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Mobile graphical user interface (GUI) agents can now directly operate phone interfaces to authorize, pay, and publish content, and the coupled content-safety and action risks they intro?duce exceed the design envelope of session-level guardrails. Existing work focuses on content safety for general agents, considers…",
+    "topics": [],
+    "authors": [
+      "Zhiguo Ding",
+      "Zhengyu Wang",
+      "Liu Yang",
+      "Xiaoyang Zhang",
+      "Yang Zhao",
+      "Tao Liu",
+      "Jin Nie",
+      "Xiaolong Wu",
+      "Wanpeng Pan"
+    ],
+    "arxiv_id": "2612.27884",
     "summary": null
   },
   {
@@ -109,6 +439,24 @@
       "Dan Hendrycks"
     ],
     "arxiv_id": "2612.27214",
+    "summary": null
+  },
+  {
+    "id": "e1d0ee38c8bbd7b4",
+    "url": "https://arxiv.org/abs/2612.27328",
+    "title": "Concept Erasure Is a Finite-Sample Problem: The In-Sample Illusion, and Sparse Autoencoders as a Label-Efficient Prior",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-16T18:18:34Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Concept erasure is judged by leakage: how accurately a fresh probe recovers the erased attribute. We show that how this number is computed decides what it says.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Arsalan Kaleem"
+    ],
+    "arxiv_id": "2612.27328",
     "summary": null
   },
   {
@@ -539,6 +887,29 @@
       "evals",
       "governance"
     ],
+    "summary": null
+  },
+  {
+    "id": "ad7a81eb399fac32",
+    "url": "https://arxiv.org/abs/2612.27494",
+    "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-15T07:52:21Z",
+    "fetched_at": "2026-12-18T11:50:16Z",
+    "excerpt": "Large language models (LLMs) unlearning seeks to remove targeted knowledge from trained models. However, existing evaluations often assess forgetting under benign conditions, leaving robustness to adversarial recovery unclear.",
+    "topics": [
+      "interpretability",
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Uyen N. Le-Khac",
+      "Golnoush Abaei",
+      "Hieu Thao Nguyen",
+      "Vinh Truong"
+    ],
+    "arxiv_id": "2612.27494",
     "summary": null
   },
   {
