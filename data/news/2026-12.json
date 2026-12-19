@@ -1,5 +1,58 @@
 [
   {
+    "id": "08b9b87fe80c43ae",
+    "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+    "title": "Towards Scalable Weight-Sparse Models",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-19T10:38:11Z",
+    "fetched_at": "2026-12-19T11:17:54Z",
+    "excerpt": "TLDR We introduce SEAM (Sparse wEight Associative Memory), a weight-sparse sequence modeling architecture which maintains an forwards/backwards pass as network width is scaled. In preliminary experiments, SEAM outperforms data-matched weight-sparse transformers ( Gao et al.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Andrew Mack"
+    ],
+    "summary": null
+  },
+  {
+    "id": "c39e59da95f2fb23",
+    "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai",
+    "title": "Shrimp, Cows, Hnau: On What We Owe AI",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-18T23:05:15Z",
+    "fetched_at": "2026-12-19T11:17:54Z",
+    "excerpt": "I want to briefly outline three possible ethical stances towards AI, how these stances mostly don’t entail each other, and some of their possible consequences. In part, I’m doing this because I think people are trying to reject all three through arguments that at most could only lead you to reject one.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "1a3orn"
+    ],
+    "summary": null
+  },
+  {
+    "id": "a18bac574cd7041a",
+    "url": "https://www.alignmentforum.org/posts/CGBJmXgwWpiDqNvGB/control-evals-are-pretty-cursed",
+    "title": "Control evals are pretty cursed",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-18T22:30:24Z",
+    "fetched_at": "2026-12-19T11:17:54Z",
+    "excerpt": "This post was written in my own time and does not necessarily reflect the views of my employer. It's not intended as a critique of the control methodology used as a conservative way to improve control protocols.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Charlie Griffin"
+    ],
+    "summary": null
+  },
+  {
     "id": "342e3c53cae998ed",
     "url": "https://www.lesswrong.com/posts/KQwPdWPQkDdWEnQom/where-you-can-help-with-ai-safety-communications-work",
     "title": "Where you can help with AI safety communications work",
@@ -30,6 +83,20 @@
     ],
     "authors": [
       "dan.parshall"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6c7cbcec4d6bb91b",
+    "url": "https://transformer-circuits.pub/2026/birthyears/index.html",
+    "title": "How many neurons does a model use to store someone’s birthday?",
+    "source": "Transformer Circuits Thread (Anthropic)",
+    "source_id": "transformer-circuits",
+    "published": "2026-12-18T00:00:00Z",
+    "fetched_at": "2026-12-19T11:17:54Z",
+    "excerpt": "Some facts have an interpretable neuron, but many can’t be understood by looking at one neuron at a time.",
+    "topics": [
+      "interpretability"
     ],
     "summary": null
   },
@@ -251,6 +318,20 @@
       "George K. Matsopoulos"
     ],
     "arxiv_id": "2612.28320",
+    "summary": null
+  },
+  {
+    "id": "0be4dbf233a9bee2",
+    "url": "https://metr.org/blog/2026-12-17-hawk",
+    "title": "Open-Source Agent Evaluation Platform",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-17T08:00:00Z",
+    "fetched_at": "2026-12-19T11:17:54Z",
+    "excerpt": "METR maintains Hawk , an open-source AI evaluation platform: infrastructure for running large-scale and long-duration agentic evaluations, in which an AI model uses tools over many steps to complete a task. Hawk is already used by multiple organizations, including the EU AI Office , Trajectory Labs , SaferAI , and…",
+    "topics": [
+      "evals"
+    ],
     "summary": null
   },
   {
