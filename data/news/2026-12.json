@@ -1,5 +1,40 @@
 [
   {
+    "id": "dd26f43e8751e905",
+    "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai",
+    "title": "Don't Starve Yourself to Stop AI",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-19T20:04:16Z",
+    "fetched_at": "2026-12-20T11:27:01Z",
+    "excerpt": "One of the more depressing things about the AI safety movement is how much more seriously some people seem to take the prospect of human extinction than the question of what to do about it. Over the past year or so, a number of people concerned about existential risk from AI have taken to hunger striking outside the…",
+    "topics": [
+      "alignment",
+      "governance"
+    ],
+    "authors": [
+      "stanichor"
+    ],
+    "summary": null
+  },
+  {
+    "id": "e046dd68f4cefafe",
+    "url": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment",
+    "title": "Trying to Avoid RSI and Misalignment",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-19T15:49:32Z",
+    "fetched_at": "2026-12-20T11:27:01Z",
+    "excerpt": "OpenAI Head of Alignment Kai Chen has now come out with a new official statement that they are not pursuing ‘full recursive self-improvement.’ As with many such statements, I am happy to see it. It is a positive step.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
     "id": "08b9b87fe80c43ae",
     "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
     "title": "Towards Scalable Weight-Sparse Models",
@@ -14,6 +49,21 @@
     ],
     "authors": [
       "Andrew Mack"
+    ],
+    "summary": null
+  },
+  {
+    "id": "d0a87a58f20ad44f",
+    "url": "https://metr.org/notes/2026-12-19-five-basic-questions-about-reward-hacking",
+    "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-19T08:00:00Z",
+    "fetched_at": "2026-12-20T11:27:01Z",
+    "excerpt": "Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key , exploiting the grader’s blind spots , and tampering with the evaluation itself .",
+    "topics": [
+      "alignment",
+      "evals"
     ],
     "summary": null
   },
