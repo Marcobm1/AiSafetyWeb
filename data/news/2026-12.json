@@ -1,5 +1,90 @@
 [
   {
+    "id": "d09cd07e4c256f42",
+    "url": "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy",
+    "title": "Markets Prefer Extinction to Bankruptcy",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-21T06:28:51Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Peter Thiel’s Optimistic Thought Experiment argues that the market values a company that fails by extinction higher than it values a company that fails by bankruptcy. We recap this argument and offer further analysis now that x-risk may play an active role in live market valuations.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Sam Worthington"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ae08d72b525ef960",
+    "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+    "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-20T16:59:04Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "TL;DR: The AI safety field is working in small bubbles. I think this limitation is a historic remnant of research culture and we ought to overcome it.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Antonia Fichtbauer"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4c748603eb886b13",
+    "url": "https://www.lesswrong.com/posts/WxuHp7mSdbXo3HbAZ/the-local-loss-landscape-of-tinystories-1",
+    "title": "The local loss landscape of TinyStories",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-20T16:05:41Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Introduction An idea that needs little defending in these parts is that understanding the (local) loss landscape of a model is important for interpretability. Here by loss landscape I mean (more or less) the level set [1] in weight space of weights , for which the associated model performs well (attains surplus loss…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "summary": null
+  },
+  {
+    "id": "b5829d8e9e343210",
+    "url": "https://thezvi.wordpress.com/2026/12/20/lack-of-observed-active-damage-from-ai-misalignment-is-not-evidence-of-lower-future-risk-from-misalignment",
+    "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-20T13:50:02Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Let me state the general problem first, then move to the specific challenge. Periodically we get arguments of the form ‘you predicted before that future superintelligent AIs will do [X] in the future, but they are not doing [X] now, … Continue reading →",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "8c1f8d616769d7ab",
+    "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work",
+    "title": "\"America Winning AI\" frames that might plausibly work",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-20T06:28:44Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "I’ve heard through the grapevine that some Republican leadership are coming around to “okay, it looks like for America to Win At AI, we do actually need safety/alignment.” They’d are interested in concrete plans that let them do that. They are not interested in longwinded excuses about why this is philosophically…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Raemon"
+    ],
+    "summary": null
+  },
+  {
     "id": "dd26f43e8751e905",
     "url": "https://www.lesswrong.com/posts/mSw9yjbExw2LeJiCn/don-t-starve-yourself-to-stop-ai",
     "title": "Don't Starve Yourself to Stop AI",
@@ -100,6 +185,198 @@
     "authors": [
       "Charlie Griffin"
     ],
+    "summary": null
+  },
+  {
+    "id": "5ac8ec1f59277fe1",
+    "url": "https://arxiv.org/abs/2612.31309",
+    "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T18:38:11Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Maria-Florina Balcan",
+      "Avrim Blum"
+    ],
+    "arxiv_id": "2612.31309",
+    "summary": null
+  },
+  {
+    "id": "58f3420bfce98f95",
+    "url": "https://arxiv.org/abs/2612.31243",
+    "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T18:04:46Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take is clear, but what counts as 'large'…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Wanyu Du",
+      "Sandesh Swamy",
+      "Min Bai"
+    ],
+    "arxiv_id": "2612.31243",
+    "summary": null
+  },
+  {
+    "id": "f83a2c14287c8734",
+    "url": "https://arxiv.org/abs/2612.31107",
+    "title": "SAE-Locked LoRA: Edit-Specific Sparse-Feature Gradient Routing for Low-Interference Knowledge Editing",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T16:32:27Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Knowledge edits should change a requested behavior without perturbing unrelated behavior, yet a low-rank adapter can alter broad internal directions despite updating few parameters. We introduce SAE-Locked LoRA, which uses a frozen sparse autoencoder as an edit-specific coordinate system for LoRA optimization.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Rifat Rafiuddin",
+      "Faria Zarin Subah"
+    ],
+    "arxiv_id": "2612.31107",
+    "summary": null
+  },
+  {
+    "id": "e20656e6bae026b1",
+    "url": "https://arxiv.org/abs/2612.30999",
+    "title": "Defending Against a Diverse Attack Vector with Low-Rank Adaptation (LoRA) Adapters",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T15:42:33Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Adaptive red teaming trains an attacker to find failures in a defender. A previous experiment showed that successful attacker training can narrow the generated attack distribution.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Chris Tava"
+    ],
+    "arxiv_id": "2612.30999",
+    "summary": null
+  },
+  {
+    "id": "de1482bbdcf2609e",
+    "url": "https://arxiv.org/abs/2612.30987",
+    "title": "One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T15:36:50Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Multimodal foundation models couple visual and textual information, which can make jailbreak behavior transferable across architectures. Many universal attacks rely on surrogate-side optimization without target-specific adaptation, whereas query-based black-box methods often require fresh target queries for every…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Mengqi He",
+      "Xin Shen",
+      "Xinyu Tian",
+      "Shu Zou",
+      "Jinhong Ni",
+      "Linwei Zhang",
+      "Zhaoyuan Yang",
+      "Xuesong Li",
+      "Jing Zhang"
+    ],
+    "arxiv_id": "2612.30987",
+    "summary": null
+  },
+  {
+    "id": "b77903bdd04e4f14",
+    "url": "https://arxiv.org/abs/2612.30946",
+    "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T15:12:33Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Danial Namazifard",
+      "Peter Schneider-Kamp",
+      "Lukas Galke Poech"
+    ],
+    "arxiv_id": "2612.30946",
+    "summary": null
+  },
+  {
+    "id": "2a3e715388d9a01a",
+    "url": "https://arxiv.org/abs/2612.30583",
+    "title": "DeeperSWE: Same Repository, Deeper Tasks for Coding Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T12:01:28Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Repository-level coding benchmarks and reinforcement learning (RL) datasets draw many tasks from pull requests where fixes touch only one or two functions because surrounding helper logic is already in place. As agents master these localized fixes, benchmarks lose discriminative power and within-group RL reward…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Sicong Li",
+      "Zhaoyang Zhu",
+      "Zihan Liao",
+      "Luyao Ma",
+      "Zhihua Zhang",
+      "Lei Liu",
+      "Yue Shen",
+      "Jian Wang",
+      "Jinjie Gu"
+    ],
+    "arxiv_id": "2612.30583",
+    "summary": null
+  },
+  {
+    "id": "e4cb8bb1b9561162",
+    "url": "https://arxiv.org/abs/2612.30148",
+    "title": "Scalable Search Heuristics for Inoculation Prompting",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T06:39:34Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Inoculation prompting (IP) defends against undesired behavioral generalization by fine-tuning models with prompts that explicitly request the undesired behavior. However, selecting an effective IP requires a per-candidate fine-tuning run, making prompt search computationally expensive.",
+    "topics": [],
+    "authors": [
+      "Avyukth R. Nilajagi",
+      "Xinyue Liu",
+      "Nikhil Maturi",
+      "Bhiman Kumar Baghel"
+    ],
+    "arxiv_id": "2612.30148",
+    "summary": null
+  },
+  {
+    "id": "bff6be1394fd104f",
+    "url": "https://arxiv.org/abs/2612.29963",
+    "title": "Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T03:22:05Z",
+    "fetched_at": "2026-12-21T13:55:56Z",
+    "excerpt": "Large Vision-Language Models (LVLMs) are widely integrated into embodied agents to improve multimodal understanding and planning capabilities, and recent research has increasingly explored jailbreak attacks to reveal their vulnerabilities. However, existing methods have not systematically investigated how multimodal…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Daichi Zhang",
+      "Tianyu Cui",
+      "Yong Xiao",
+      "Hang Su",
+      "Ke Xu",
+      "Qi Li"
+    ],
+    "arxiv_id": "2612.29963",
     "summary": null
   },
   {
