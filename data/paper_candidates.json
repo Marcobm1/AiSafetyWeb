@@ -1,4 +1,432 @@
 {
+  "arxiv:2612.35406": {
+    "id": "arxiv:2612.35406",
+    "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+    "authors": [
+      "Jingwu Tang",
+      "Xingzhi Guo",
+      "Chen Henry Wu",
+      "Zhiwei Steven Wu",
+      "Fei Fang",
+      "Joo-Kyung Kim"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35406",
+    "abstract": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward.",
+    "detected": "2026-12-22",
+    "topics": []
+  },
+  "arxiv:2612.35319": {
+    "id": "arxiv:2612.35319",
+    "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+    "authors": [
+      "Daniel Palamarchuk",
+      "Zhongzheng Xu",
+      "Sarah Wiegreffe"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35319",
+    "abstract": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across…",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability",
+      "evals"
+    ]
+  },
+  "arxiv:2612.35258": {
+    "id": "arxiv:2612.35258",
+    "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+    "authors": [
+      "Robin Hesse",
+      "Amin Parchami-Araghi",
+      "Umut Kaan Kavaklı",
+      "Bernt Schiele"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35258",
+    "abstract": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by…",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.35224": {
+    "id": "arxiv:2612.35224",
+    "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+    "authors": [
+      "Eric Ye",
+      "Tom Yan",
+      "Yining Zhao",
+      "Natasha Jaques"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35224",
+    "abstract": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.35217": {
+    "id": "arxiv:2612.35217",
+    "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+    "authors": [
+      "Tuğçe Nur Pekçetin",
+      "Michael F. Xu",
+      "Bilge Mutlu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35217",
+    "abstract": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human…",
+    "detected": "2026-12-22",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.35192": {
+    "id": "arxiv:2612.35192",
+    "title": "Engineering Public Health Data Readiness for AI-Enabled Decisions: A Mission-Driven, Decision-Specific and Equity-Aware Framework",
+    "authors": [
+      "Nikolay Lipskiy",
+      "Stephen V. Flowerday",
+      "Dmitrii Kharchevnikov"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35192",
+    "abstract": "Background: Responsible AI adoption and growing expectations for AI democratization underscore the need for equity-aware implementation in public health. Data that appear adequate in aggregate can be insufficient for particular public health decisions and affected populations.",
+    "detected": "2026-12-22",
+    "topics": [
+      "governance"
+    ]
+  },
+  "arxiv:2612.35140": {
+    "id": "arxiv:2612.35140",
+    "title": "Are Feature Discovery Algorithms Geometrically Biased?",
+    "authors": [
+      "Se Eun Choi",
+      "Paul Breiding"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35140",
+    "abstract": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery…",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.35118": {
+    "id": "arxiv:2612.35118",
+    "title": "Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models",
+    "authors": [
+      "Kemal Akman",
+      "Vanessa Schwarz"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.35118",
+    "abstract": "A persona denotes a context-dependent configuration of covarying behavioral dispositions. Internal persona representations can predict and influence behavior; whether they generalize better than alternative coordinates remains open.",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.34948": {
+    "id": "arxiv:2612.34948",
+    "title": "Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders",
+    "authors": [
+      "Simone Ciarella",
+      "Federica Riti"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.34948",
+    "abstract": "Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own.",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.34758": {
+    "id": "arxiv:2612.34758",
+    "title": "Behavioral Change Supervision for Sequential Decision Making",
+    "authors": [
+      "Liyuan Mao",
+      "Zhi Zhou",
+      "Weinan Zhang",
+      "Xianyuan Zhan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.34758",
+    "abstract": "In this work, we develop a learning paradigm of sequential decision making that extracts and exploits information about behavioral changes (shifts in policy behavior along trajectories). Inherent in the structure of sequential data, this information is crucial yet largely overlooked.",
+    "detected": "2026-12-22",
+    "topics": []
+  },
+  "arxiv:2612.34327": {
+    "id": "arxiv:2612.34327",
+    "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+    "authors": [
+      "Yiming Sun",
+      "Chunyu Hong",
+      "Mi Zhang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.34327",
+    "abstract": "Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost.",
+    "detected": "2026-12-22",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.34306": {
+    "id": "arxiv:2612.34306",
+    "title": "When More Advice Is Worse",
+    "authors": [
+      "Ronen Gradwohl"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.34306",
+    "abstract": "Can a user protect herself against a potentially misaligned AI by consulting a second one? We study the payoff a decision maker can guarantee when misaligned advisers can pool their evidence.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.34295": {
+    "id": "arxiv:2612.34295",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "authors": [
+      "Emilio Ferrara"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.34295",
+    "abstract": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices.",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability",
+      "evals"
+    ]
+  },
+  "arxiv:2612.33995": {
+    "id": "arxiv:2612.33995",
+    "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
+    "authors": [
+      "Caleb DeLeeuw",
+      "Taggart Tufte",
+      "Hong Kiat Tan",
+      "Thanh Long Vu",
+      "Christopher Ta",
+      "Leonardo Piano",
+      "Jorge Roldan",
+      "Mirella Zeisler",
+      "Samuel Baumohl",
+      "David Williams-King",
+      "Linh Le"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33995",
+    "abstract": "Password-locked model organisms are the canonical way to experiment with sandbagging LLMs, which underperform relative to their true capabilities. Being able to reliably unlock and recover true sandbagged capabilities is very important when those capabilities might be hidden dangerous behaviors.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.33857": {
+    "id": "arxiv:2612.33857",
+    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+    "authors": [
+      "Niloofar Mireshghallah",
+      "Charlie George",
+      "Brian Jabarian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33857",
+    "abstract": "Would AI agents trade off economic growth and existential risk like their human principals? We extend the growth vs existential risk framework from Jones (2024) to AI delegation, and examine 1.3+ million agentic decisions in simulated environments.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.33811": {
+    "id": "arxiv:2612.33811",
+    "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+    "authors": [
+      "Niclas Dern",
+      "Shengrui Lyu",
+      "Kamal Ndousse"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33811",
+    "abstract": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is hard, and models often find creative ways to achieve high reward without fulfilling the designer's intent, known as reward hacking.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.33210": {
+    "id": "arxiv:2612.33210",
+    "title": "PlotTwist: Deception-Aware Reasoning in Visual Riddles",
+    "authors": [
+      "Ali Sadafi",
+      "Mohammad Amin Koohi",
+      "Amirreza Mehrzadian",
+      "Kasra Sheikhy",
+      "Mahyar Rezaie poor khalili"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.33210",
+    "abstract": "Large vision-language models (LVLMs) have made substantial progress in visual understanding, yet their ability to reason when an image offers compelling evidence for competing answers remains largely unexplored. A misleading clue can make one interpretation entirely plausible in isolation, even when another detail…",
+    "detected": "2026-12-22",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.32645": {
+    "id": "arxiv:2612.32645",
+    "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
+    "authors": [
+      "Anwen Huang",
+      "Jessica Dai",
+      "Augusto Garcia-Agundez",
+      "Catherine Nasrallah",
+      "Sarah J. Pollet",
+      "Sara G. Murray",
+      "Jinoos Yazdany",
+      "Irene Y. Chen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32645",
+    "abstract": "AI scribes are widely deployed in health systems, but how their drafted notes differ from what clinicians intended, which we call discrepancies, remains understudied. Clinician feedback provided at the point of care is a direct but sparse and voluntary source of information for evaluation, while the edits clinicians…",
+    "detected": "2026-12-22",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.32406": {
+    "id": "arxiv:2612.32406",
+    "title": "Adapt or Sparsify? Foundation Models for Imbalanced SAR Ship Classification",
+    "authors": [
+      "Ch Muhammad Awais",
+      "Marco Reggiannini",
+      "Davide Moroni"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32406",
+    "abstract": "In Synthetic Aperture Radar ship classification, rare ship types are both underrepresented and difficult to discriminate, as small, low-resolution targets provide few distinctive features. Sparse representations, which encode each image with a small number of active features, are a plausible means of isolating such…",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.32344": {
+    "id": "arxiv:2612.32344",
+    "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
+    "authors": [
+      "Niccolò Ronchetti"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32344",
+    "abstract": "A promising way to monitor language models cheaply is a two-stage cascade: a lightweight probe inspects internal activations during inference and escalates only suspicious turns to an LLM safety judge. While these cascades catch most static jailbreaks on hosted models, we test whether they hold up on open-weight…",
+    "detected": "2026-12-22",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.32216": {
+    "id": "arxiv:2612.32216",
+    "title": "From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability",
+    "authors": [
+      "Haoguang Zhou",
+      "Jinghan Fu",
+      "Runqi Lin",
+      "Yuhao Wu",
+      "Suqin Yuan",
+      "Zhen Fang",
+      "Chris Russell",
+      "Tongliang Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32216",
+    "abstract": "Optimisation-based jailbreaking attacks can reliably elicit harmful behaviour from the source model, yet fail to consistently manipulate target models after transfer. To understand this gap, we utilise causal interventions to characterise localised attack effectiveness and trace its changes from source to target…",
+    "detected": "2026-12-22",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.32176": {
+    "id": "arxiv:2612.32176",
+    "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+    "authors": [
+      "Zesheng Shi",
+      "Yuxuan Zhou"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32176",
+    "abstract": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and…",
+    "detected": "2026-12-22",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.32019": {
+    "id": "arxiv:2612.32019",
+    "title": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+    "authors": [
+      "Hongyu Yan",
+      "Ming Jin"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.32019",
+    "abstract": "A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and continuing with a safe answer that still serves the request rather than refusing.",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.31995": {
+    "id": "arxiv:2612.31995",
+    "title": "AI Alignment: Incomplete Communication and Guardrail Design",
+    "authors": [
+      "Tan Gan",
+      "Yingkai Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.31995",
+    "abstract": "We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences…",
+    "detected": "2026-12-22",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.31979": {
+    "id": "arxiv:2612.31979",
+    "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+    "authors": [
+      "Yuejia Li",
+      "Chenhao Yang",
+      "Xiyuan Yang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.31979",
+    "abstract": "Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task.",
+    "detected": "2026-12-22",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.31553": {
+    "id": "arxiv:2612.31553",
+    "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+    "authors": [
+      "Mahyar Mahmoudi",
+      "Tieming Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.31553",
+    "abstract": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true.",
+    "detected": "2026-12-22",
+    "topics": []
+  },
   "arxiv:2612.31309": {
     "id": "arxiv:2612.31309",
     "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
@@ -9251,231 +9679,6 @@
     "topics": [
       "governance",
       "security"
-    ]
-  },
-  "arxiv:2610.30051": {
-    "id": "arxiv:2610.30051",
-    "title": "From Reasoning to Action: Benchmarking Frontier AI Models on LIBERO-10 Robot Manipulation Tasks",
-    "authors": [
-      "May Espinola",
-      "Qifan Zhang",
-      "Yu Xiang"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.30051",
-    "abstract": "Recent advances in frontier AI models have demonstrated remarkable capabilities in visual understanding, reasoning, planning, and tool use, raising the possibility of using general-purpose AI models for robot manipulation without task-specific training. However, their manipulation capabilities have not been…",
-    "detected": "2026-10-22",
-    "topics": [
-      "evals",
-      "governance"
-    ]
-  },
-  "arxiv:2610.30006": {
-    "id": "arxiv:2610.30006",
-    "title": "Building Auditable AI Text Detectors with Sparse Autoencoders",
-    "authors": [
-      "Liam Dugan",
-      "Callum McDougall",
-      "Matthew Denton",
-      "Philip Pham",
-      "Christine Kaeser-Chen",
-      "Chris Callison-Burch"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.30006",
-    "abstract": "AI-generated text detectors are increasingly deployed in consequential settings---peer review, education, admissions, journalism, and content moderation---where their outputs directly affect individuals. Yet the strongest detectors are fine-tuned neural classifiers whose decisions are opaque, while transparent…",
-    "detected": "2026-10-22",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.29734": {
-    "id": "arxiv:2610.29734",
-    "title": "Monitorability Is Trainable: Post-Training for Chain-of-Thought Monitorability",
-    "authors": [
-      "Usman Anwar",
-      "Tim Bakker",
-      "Christos Louizos",
-      "David Krueger"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.29734",
-    "abstract": "Chain-of-thought (CoT) monitoring is one of the few practical tools available for overseeing capable AI systems, but it is fragile: a model's reasoning is only useful to a monitor if it remains coupled to what the model actually does. This coupling can be degraded during training through, for example, CoT compression…",
-    "detected": "2026-10-22",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.29225": {
-    "id": "arxiv:2610.29225",
-    "title": "Beyond Binary Labels: Diagnostic Evaluation of LLM Safety with Prompt-Level Rubrics",
-    "authors": [
-      "Hongyu Li",
-      "Xinlong Huang",
-      "Zhan Yu",
-      "Jing Zhao",
-      "Zhe Zhao",
-      "Juntao Zhong",
-      "Xiong Kuang",
-      "Rui Yuan",
-      "ZhenXiang Yan",
-      "Huilin Xu",
-      "Haitao Yu",
-      "Lilin Wang",
-      "Rui Chen",
-      "Blaze Chen",
-      "Fengzong Lian",
-      "Renfen Hu"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.29225",
-    "abstract": "Current LLM safety benchmarks predominantly rely on binary safe or unsafe labels, lacking explanatory depth and suffering from low consistency across automated judges. To address this, we introduce DiagSafe, a diagnostic evaluation framework that moves beyond binary classification by employing prompt-level rubrics.",
-    "detected": "2026-10-22",
-    "topics": [
-      "alignment",
-      "evals"
-    ]
-  },
-  "arxiv:2610.29129": {
-    "id": "arxiv:2610.29129",
-    "title": "Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering",
-    "authors": [
-      "Austin Meek",
-      "Kyle Cox",
-      "Matthew Nguyen",
-      "Austin J. Brockmeier",
-      "Steven Basart"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.29129",
-    "abstract": "Reward hacking is a major problem in current production machine learning systems, resulting in costly and dangerous failures. Here we study how to monitor for and mitigate reward hacking in realistic settings, including tool calls and long contexts.",
-    "detected": "2026-10-22",
-    "topics": [
-      "alignment"
-    ]
-  },
-  "arxiv:2610.28992": {
-    "id": "arxiv:2610.28992",
-    "title": "Language Impairment as a Lens onto Large Language Models",
-    "authors": [
-      "Muxuan He",
-      "Wang Bill Zhu",
-      "Yue Chen",
-      "Elsi Kaiser",
-      "Weizhi Du",
-      "Yao Du",
-      "Samuel Nastase",
-      "Yanjun Gao"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28992",
-    "abstract": "Although large language models (LLMs) encode language in highly distributed spaces, they remain vulnerable to focal disruptions---a phenomenon strikingly similar to how localized brain damage causes clinical aphasia in humans. To investigate this theoretical tension, we ask whether LLMs possess a functional structure…",
-    "detected": "2026-10-22",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.28966": {
-    "id": "arxiv:2610.28966",
-    "title": "Black-Box Red-Teaming of Multi-Agent Systems via Reinforcement Learning",
-    "authors": [
-      "Yuqi Jia",
-      "Hangsheng Zhang",
-      "Chenxi Liu",
-      "Junjie Liang",
-      "Xun Chen"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28966",
-    "abstract": "Large language model (LLM) agents are increasingly deployed in multi-agent systems (MAS) to accomplish complex tasks. Prior black-box red-teaming attacks mainly focus on single agents, but we find that these methods are far less effective in MAS, where multiple sub-agents may not directly interact with the user.",
-    "detected": "2026-10-22",
-    "topics": [
-      "evals",
-      "security"
-    ]
-  },
-  "arxiv:2610.28904": {
-    "id": "arxiv:2610.28904",
-    "title": "Tropical Cyclone Attributes in Sparse Autoencoder Features of an AI Weather Model",
-    "authors": [
-      "Jiapei Liu",
-      "Ruidong Li",
-      "Ting Sun",
-      "Guangheng Ni"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28904",
-    "abstract": "Artificial intelligence (AI) weather models now forecast weather events skillfully, but how they represent these events internally remains unknown. Sparse autoencoders (SAEs) provide sparse features for probing hidden states, but how information about multiple physical attributes of an event is organized across them…",
-    "detected": "2026-10-22",
-    "topics": [
-      "interpretability"
-    ]
-  },
-  "arxiv:2610.28819": {
-    "id": "arxiv:2610.28819",
-    "title": "LIFT: Scoped Constraints for Evaluating and Training Instruction Following",
-    "authors": [
-      "Eran Goldstein",
-      "Yuval Belfer",
-      "Yonatan Belinkov",
-      "Daniel Gissin"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28819",
-    "abstract": "Common instruction following (IF) benchmarks, such as IFEval, evaluate the ability of language models (LMs) to follow simple constraints that can easily be verified programmatically. These same constraints, in turn, are used as reward signals for reinforcement learning.",
-    "detected": "2026-10-22",
-    "topics": [
-      "alignment",
-      "evals"
-    ]
-  },
-  "arxiv:2610.28810": {
-    "id": "arxiv:2610.28810",
-    "title": "Combining Long-Term Memory and LLMs Comes at a High Cost: From Prompt Injection to Persistent Compromise",
-    "authors": [
-      "Pedro H. Barcha Correia",
-      "Matheus Azevedo de Sá",
-      "Paulo H. Gomes de Senna",
-      "Giovanni Mandel Martignago",
-      "Victor Takashi Hayashi",
-      "Charles Christian Miers",
-      "Marcos A. Simplicio"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28810",
-    "abstract": "The widespread adoption of generative artificial intelligence in recent years has brought a parallel rise in prompt injection and jailbreak attacks. By embedding malicious instructions, these exploits manipulate language models to bypass intended behavior and operational boundaries.",
-    "detected": "2026-10-22",
-    "topics": [
-      "security"
-    ]
-  },
-  "arxiv:2610.28799": {
-    "id": "arxiv:2610.28799",
-    "title": "Where Do Legal Factors Live in LLMs?",
-    "authors": [
-      "Li Zhang",
-      "Kevin Ashley"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28799",
-    "abstract": "In case-based legal reasoning, legal professionals identify legally significant fact patterns in a new dispute and compare them with those of decided cases. In AI & Law, HYPO dimensions and CATO factors represent these patterns symbolically, organizing expert knowledge distilled from case narratives as explicit…",
-    "detected": "2026-10-22",
-    "topics": []
-  },
-  "arxiv:2610.28707": {
-    "id": "arxiv:2610.28707",
-    "title": "SimHack: Predicting the onset of detectable reward hacking before RL training",
-    "authors": [
-      "Junwei Deng",
-      "Alex Bie",
-      "Natalia Ponomareva"
-    ],
-    "year": 2026,
-    "url": "https://arxiv.org/abs/2610.28707",
-    "abstract": "When training LLMs to code with reinforcement learning, reward hacking is often detectable but difficult to prevent, since (a) environment hardening is increasingly difficult as training environments grow more complex; and (b) training-time interventions incentivize models to obfuscate hacking behavior to bypass…",
-    "detected": "2026-10-22",
-    "topics": [
-      "alignment"
     ]
   }
 }

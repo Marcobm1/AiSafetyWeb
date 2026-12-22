@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-21T13:55:56Z",
-  "duration_seconds": 12.2,
-  "new_entries": 14,
+  "last_run": "2026-12-22T13:16:34Z",
+  "duration_seconds": 11.7,
+  "new_entries": 33,
   "sources": [
     {
       "id": "alignment-forum",
@@ -18,7 +18,7 @@
       "status": "ok",
       "items_in_feed": 10,
       "kept": 6,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     {
@@ -26,8 +26,8 @@
       "name": "LessWrong",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 6,
-      "new": 4,
+      "kept": 7,
+      "new": 5,
       "error": null
     },
     {
@@ -89,7 +89,7 @@
       "name": "Import AI",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 1,
+      "kept": 0,
       "new": 0,
       "error": null
     },
@@ -106,9 +106,9 @@
       "id": "openai",
       "name": "OpenAI News",
       "status": "ok",
-      "items_in_feed": 1481,
-      "kept": 7,
-      "new": 0,
+      "items_in_feed": 1487,
+      "kept": 9,
+      "new": 2,
       "error": null
     },
     {
@@ -125,15 +125,15 @@
       "name": "arXiv",
       "status": "ok",
       "items_in_feed": 100,
-      "kept": 97,
-      "new": 9,
+      "kept": 100,
+      "new": 26,
       "error": null
     }
   ],
   "candidates": {
-    "added": 9,
+    "added": 26,
     "removed_promoted": 0,
-    "pruned": 16,
-    "total": 531
+    "pruned": 12,
+    "total": 545
   }
 }

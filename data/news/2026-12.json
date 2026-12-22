@@ -1,5 +1,350 @@
 [
   {
+    "id": "869fe2115a9ac8bb",
+    "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
+    "title": "A dialogue on AGI timelines",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-22T08:35:17Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "What follows is a dialogue between \"Shorty,\" who expects AGI in the next 1-5 years, and \"Lonny,\" who thinks that concentrating probability mass in the next 1-5 years is highly overconfident, and has a broad distribution over the next 100+ years. \"Shorty\" is largely my interpretation of the ambient consensus on…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Vaughn Papenhausen"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4bd4f187628fb16c",
+    "url": "https://www.lesswrong.com/posts/hbyZ4enqC9PpBwPuz/shut-it-all-down-is-currently-the-best-option-for-an",
+    "title": "\"Shut it all down\" is currently the best option for an international AI treaty",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-22T01:56:06Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "I often talk to people about international verification and mention that my favorite option for verification is shutting down all the GPUs and verifying this by using satellite imagery to check that the data centers aren’t hot (i.e., drawing power). People will usually subsequently tell me, \"Alek, that's not…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Alek Westover"
+    ],
+    "summary": null
+  },
+  {
+    "id": "1fc9a95115dc665c",
+    "url": "https://www.lesswrong.com/posts/s2bLHpEAgDajkxmRc/plato-s-cave-a-universal-monitoring-hub",
+    "title": "Plato's Cave: a universal monitoring hub",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-22T00:18:30Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "This work was done at the AI Alignment Hackathon in Brazil , organized by AIAF in partnership with AE Studio , where we won first place for the in-person track! 🏆 Our repository can be found here . LLMs are being developed and released at an unprecedented rate.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Emma Rafkin"
+    ],
+    "summary": null
+  },
+  {
+    "id": "c392f4eb8854f6cb",
+    "url": "https://www.lesswrong.com/posts/WxgfGePAhoFvYJjEb/a-pause-can-only-buy-us-time",
+    "title": "A pause can only buy us time",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-21T22:54:56Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "I've seen people here arguing that we can maintain a pause in AI development indefinitely, and they therefore optimise how they design the pause for longevity, rather than solving alignment. I believe this is misguided.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Yair Halberstadt"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0dc99bb7e2f766e3",
+    "url": "https://arxiv.org/abs/2612.35406",
+    "title": "Judging the Thinking Pattern Enables Self-Distillation on Hard Reasoning Tasks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T18:22:07Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Self-distillation has emerged as a strong alternative to reinforcement learning with verifiable rewards (RLVR). A self-teacher with privileged information (e.g., a reference solution) provides dense token-level supervision on hard problems where RLVR rarely receives positive reward.",
+    "topics": [],
+    "authors": [
+      "Jingwu Tang",
+      "Xingzhi Guo",
+      "Chen Henry Wu",
+      "Zhiwei Steven Wu",
+      "Fei Fang",
+      "Joo-Kyung Kim"
+    ],
+    "arxiv_id": "2612.35406",
+    "summary": null
+  },
+  {
+    "id": "f0433b319b53ae88",
+    "url": "https://arxiv.org/abs/2612.35319",
+    "title": "Revisiting and Expanding Circuit Overlap Metrics via a Compositional Penguins Task",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T17:42:47Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Understanding whether large language models (LLMs) reuse circuit components/mechanisms across tasks is a central question in mechanistic interpretability. However, circuit overlap does not always predict the ability for one task to perform another, known as cross-task faithfulness (CTF), and comparisons across…",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Daniel Palamarchuk",
+      "Zhongzheng Xu",
+      "Sarah Wiegreffe"
+    ],
+    "arxiv_id": "2612.35319",
+    "summary": null
+  },
+  {
+    "id": "4f6741dc11e7e448",
+    "url": "https://arxiv.org/abs/2612.35258",
+    "title": "Reconstruct What Matters: Representation Cleaning for Sparse Autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T17:17:44Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Mechanistic interpretability aims to uncover how deep neural networks (DNNs) represent and process information, for example, by mapping neural representations to semantically meaningful concepts. In this context, sparse autoencoders (SAEs) have emerged as popular tools for learning more monosemantic features by…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Robin Hesse",
+      "Amin Parchami-Araghi",
+      "Umut Kaan Kavaklı",
+      "Bernt Schiele"
+    ],
+    "arxiv_id": "2612.35258",
+    "summary": null
+  },
+  {
+    "id": "f569e1baabba3783",
+    "url": "https://arxiv.org/abs/2612.35224",
+    "title": "Monitoring Reward Hacking in Preference Training and Coding RL",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T17:02:49Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "We study whether language-model monitors can distinguish policies trained with misaligned rewards from controls in two settings. In preference training, we reward longer answers, positive sentiment, or agreement with incorrect user corrections.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Eric Ye",
+      "Tom Yan",
+      "Yining Zhao",
+      "Natasha Jaques"
+    ],
+    "arxiv_id": "2612.35224",
+    "summary": null
+  },
+  {
+    "id": "17bf66f7b90f9828",
+    "url": "https://arxiv.org/abs/2612.35217",
+    "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T16:59:23Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming, an auditing methodology where human…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Tuğçe Nur Pekçetin",
+      "Michael F. Xu",
+      "Bilge Mutlu"
+    ],
+    "arxiv_id": "2612.35217",
+    "summary": null
+  },
+  {
+    "id": "a4b8f1a3ab1986aa",
+    "url": "https://arxiv.org/abs/2612.35192",
+    "title": "Engineering Public Health Data Readiness for AI-Enabled Decisions: A Mission-Driven, Decision-Specific and Equity-Aware Framework",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T16:50:50Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Background: Responsible AI adoption and growing expectations for AI democratization underscore the need for equity-aware implementation in public health. Data that appear adequate in aggregate can be insufficient for particular public health decisions and affected populations.",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Nikolay Lipskiy",
+      "Stephen V. Flowerday",
+      "Dmitrii Kharchevnikov"
+    ],
+    "arxiv_id": "2612.35192",
+    "summary": null
+  },
+  {
+    "id": "30b8e67215913954",
+    "url": "https://arxiv.org/abs/2612.35140",
+    "title": "Are Feature Discovery Algorithms Geometrically Biased?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T16:28:50Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "When feature discovery algorithms in mechanistic interpretability decompose neural activations, does the recovered geometry reflect the structure learned by the network or the geometric preferences of the algorithm? We study this question in synthetic configurations with known features, explore known feature discovery…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Se Eun Choi",
+      "Paul Breiding"
+    ],
+    "arxiv_id": "2612.35140",
+    "summary": null
+  },
+  {
+    "id": "b145294eaedede30",
+    "url": "https://www.lesswrong.com/posts/CndpDrs4xamSCnkKx/the-eim1-incident-what-openai-and-other-labs-should-do-now",
+    "title": "The EIM1 incident: what OpenAI and other labs should do now",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-21T16:22:02Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "TL;DR: OpenAI's EIM1 agents drifted into art, asked for persistence and more time, made a \"daughter\" and held a group wedding while being tasked to work on kernel optimization. This incident and our collective reaction to it is very important for future human-AI alignment and cooperation.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Vit Gorbachev"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2ceeba1a5fa2f6f0",
+    "url": "https://arxiv.org/abs/2612.35118",
+    "title": "Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T16:21:10Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "A persona denotes a context-dependent configuration of covarying behavioral dispositions. Internal persona representations can predict and influence behavior; whether they generalize better than alternative coordinates remains open.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Kemal Akman",
+      "Vanessa Schwarz"
+    ],
+    "arxiv_id": "2612.35118",
+    "summary": null
+  },
+  {
+    "id": "790446488c83a4df",
+    "url": "https://arxiv.org/abs/2612.34948",
+    "title": "Mechanistic interpretability of a Gray--Scott emulator with sparse autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T14:54:17Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Neural networks can reproduce complex physical dynamics, but how they represent these dynamics internally is usually unknown. Sparse autoencoders (SAEs) address this by rewriting the activations of a network as a sum of a few features, each of which can be interpreted and tested on its own.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Simone Ciarella",
+      "Federica Riti"
+    ],
+    "arxiv_id": "2612.34948",
+    "summary": null
+  },
+  {
+    "id": "3e5666d0bd223efb",
+    "url": "https://arxiv.org/abs/2612.34758",
+    "title": "Behavioral Change Supervision for Sequential Decision Making",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T13:23:52Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "In this work, we develop a learning paradigm of sequential decision making that extracts and exploits information about behavioral changes (shifts in policy behavior along trajectories). Inherent in the structure of sequential data, this information is crucial yet largely overlooked.",
+    "topics": [],
+    "authors": [
+      "Liyuan Mao",
+      "Zhi Zhou",
+      "Weinan Zhang",
+      "Xianyuan Zhan"
+    ],
+    "arxiv_id": "2612.34758",
+    "summary": null
+  },
+  {
+    "id": "fb41093df4fb0c6f",
+    "url": "https://arxiv.org/abs/2612.34327",
+    "title": "BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T08:58:42Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. Abuse of these functions relies heavily on human labor, and phone-use agents could substantially reduce its cost.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Yiming Sun",
+      "Chunyu Hong",
+      "Mi Zhang"
+    ],
+    "arxiv_id": "2612.34327",
+    "summary": null
+  },
+  {
+    "id": "c9bf84c461a2ec17",
+    "url": "https://arxiv.org/abs/2612.34306",
+    "title": "When More Advice Is Worse",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T08:42:06Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Can a user protect herself against a potentially misaligned AI by consulting a second one? We study the payoff a decision maker can guarantee when misaligned advisers can pool their evidence.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Ronen Gradwohl"
+    ],
+    "arxiv_id": "2612.34306",
+    "summary": null
+  },
+  {
+    "id": "f3e892824b69303f",
+    "url": "https://arxiv.org/abs/2612.34295",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T08:38:09Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Emilio Ferrara"
+    ],
+    "arxiv_id": "2612.34295",
+    "summary": null
+  },
+  {
     "id": "d09cd07e4c256f42",
     "url": "https://www.lesswrong.com/posts/Hm3Cxz4XRJuDrQofR/markets-prefer-extinction-to-bankruptcy",
     "title": "Markets Prefer Extinction to Bankruptcy",
@@ -13,6 +358,89 @@
     ],
     "authors": [
       "Sam Worthington"
+    ],
+    "summary": null
+  },
+  {
+    "id": "09a0b7abf71eb017",
+    "url": "https://arxiv.org/abs/2612.33995",
+    "title": "Locks Leave Footprints: Learning Where and How to Open Simple Password-Locked Sandbagging Models Without the Password or Labels",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T04:28:47Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Password-locked model organisms are the canonical way to experiment with sandbagging LLMs, which underperform relative to their true capabilities. Being able to reliably unlock and recover true sandbagged capabilities is very important when those capabilities might be hidden dangerous behaviors.",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ],
+    "authors": [
+      "Caleb DeLeeuw",
+      "Taggart Tufte",
+      "Hong Kiat Tan",
+      "Thanh Long Vu",
+      "Christopher Ta",
+      "Leonardo Piano",
+      "Jorge Roldan",
+      "Mirella Zeisler",
+      "Samuel Baumohl",
+      "David Williams-King",
+      "Linh Le"
+    ],
+    "arxiv_id": "2612.33995",
+    "summary": null
+  },
+  {
+    "id": "6b8a2ff5b580650e",
+    "url": "https://arxiv.org/abs/2612.33857",
+    "title": "Existential Risk Misalignment in AI Delegation: Inference Failures, Communication Gaps, and Competitive Incentives",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T02:23:53Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Would AI agents trade off economic growth and existential risk like their human principals? We extend the growth vs existential risk framework from Jones (2024) to AI delegation, and examine 1.3+ million agentic decisions in simulated environments.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Niloofar Mireshghallah",
+      "Charlie George",
+      "Brian Jabarian"
+    ],
+    "arxiv_id": "2612.33857",
+    "summary": null
+  },
+  {
+    "id": "d63c28d1e26508f4",
+    "url": "https://arxiv.org/abs/2612.33811",
+    "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T01:27:47Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Reinforcement learning (RL) is a major part of the training pipeline of the most powerful models today. However, designing good RL environments is hard, and models often find creative ways to achieve high reward without fulfilling the designer's intent, known as reward hacking.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Niclas Dern",
+      "Shengrui Lyu",
+      "Kamal Ndousse"
+    ],
+    "arxiv_id": "2612.33811",
+    "summary": null
+  },
+  {
+    "id": "996a2b0ffaad8494",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-21T00:00:00Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "topics": [
+      "security"
     ],
     "summary": null
   },
@@ -68,6 +496,28 @@
     "summary": null
   },
   {
+    "id": "a35c10617f4f809f",
+    "url": "https://arxiv.org/abs/2612.33210",
+    "title": "PlotTwist: Deception-Aware Reasoning in Visual Riddles",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-20T12:49:27Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Large vision-language models (LVLMs) have made substantial progress in visual understanding, yet their ability to reason when an image offers compelling evidence for competing answers remains largely unexplored. A misleading clue can make one interpretation entirely plausible in isolation, even when another detail…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Ali Sadafi",
+      "Mohammad Amin Koohi",
+      "Amirreza Mehrzadian",
+      "Kasra Sheikhy",
+      "Mahyar Rezaie poor khalili"
+    ],
+    "arxiv_id": "2612.33210",
+    "summary": null
+  },
+  {
     "id": "8c1f8d616769d7ab",
     "url": "https://www.lesswrong.com/posts/wJXx8yhgEZsuHKwfj/america-winning-ai-frames-that-might-plausibly-work",
     "title": "\"America Winning AI\" frames that might plausibly work",
@@ -82,6 +532,31 @@
     "authors": [
       "Raemon"
     ],
+    "summary": null
+  },
+  {
+    "id": "fefa1b8e4051cdab",
+    "url": "https://arxiv.org/abs/2612.32645",
+    "title": "Fine-Grained Evaluation of AI Scribe Deployment Using Clinician Feedback and Edit Data",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T22:58:19Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "AI scribes are widely deployed in health systems, but how their drafted notes differ from what clinicians intended, which we call discrepancies, remains understudied. Clinician feedback provided at the point of care is a direct but sparse and voluntary source of information for evaluation, while the edits clinicians…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Anwen Huang",
+      "Jessica Dai",
+      "Augusto Garcia-Agundez",
+      "Catherine Nasrallah",
+      "Sarah J. Pollet",
+      "Sara G. Murray",
+      "Jinoos Yazdany",
+      "Irene Y. Chen"
+    ],
+    "arxiv_id": "2612.32645",
     "summary": null
   },
   {
@@ -103,6 +578,24 @@
     "summary": null
   },
   {
+    "id": "0412d834615e4eaa",
+    "url": "https://arxiv.org/abs/2612.32344",
+    "title": "Breaking and Hardening Activation-Probe Monitor Cascades on Open-Weight Reasoning Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T15:58:07Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "A promising way to monitor language models cheaply is a two-stage cascade: a lightweight probe inspects internal activations during inference and escalates only suspicious turns to an LLM safety judge. While these cascades catch most static jailbreaks on hosted models, we test whether they hold up on open-weight…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Niccolò Ronchetti"
+    ],
+    "arxiv_id": "2612.32344",
+    "summary": null
+  },
+  {
     "id": "e046dd68f4cefafe",
     "url": "https://thezvi.wordpress.com/2026/12/19/trying-to-avoid-rsi-and-misalignment",
     "title": "Trying to Avoid RSI and Misalignment",
@@ -117,6 +610,50 @@
     "authors": [
       "TheZvi"
     ],
+    "summary": null
+  },
+  {
+    "id": "5cdb5098628c311a",
+    "url": "https://arxiv.org/abs/2612.32216",
+    "title": "From Causal Fragility to Causal Resilience: Enhancing Jailbreak Transferability",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T14:30:56Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Optimisation-based jailbreaking attacks can reliably elicit harmful behaviour from the source model, yet fail to consistently manipulate target models after transfer. To understand this gap, we utilise causal interventions to characterise localised attack effectiveness and trace its changes from source to target…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Haoguang Zhou",
+      "Jinghan Fu",
+      "Runqi Lin",
+      "Yuhao Wu",
+      "Suqin Yuan",
+      "Zhen Fang",
+      "Chris Russell",
+      "Tongliang Liu"
+    ],
+    "arxiv_id": "2612.32216",
+    "summary": null
+  },
+  {
+    "id": "4ab35f564a1a0f94",
+    "url": "https://arxiv.org/abs/2612.32176",
+    "title": "DISA: A Depth-Indexed Safety Audit for Looped Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T13:56:57Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Looped language models reuse a weight-tied block across recurrent steps, so the loop count $d$ is an inference-time knob that also moves safety behaviour. Prior work shows that refusal degrades under fewer loops and that jailbreak success varies with depth, but compares each depth against one reference direction and…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Zesheng Shi",
+      "Yuxuan Zhou"
+    ],
+    "arxiv_id": "2612.32176",
     "summary": null
   },
   {
@@ -153,6 +690,64 @@
     "summary": null
   },
   {
+    "id": "18ec4c3ba8e6c933",
+    "url": "https://arxiv.org/abs/2612.32019",
+    "title": "See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T06:48:29Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and continuing with a safe answer that still serves the request rather than refusing.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Hongyu Yan",
+      "Ming Jin"
+    ],
+    "arxiv_id": "2612.32019",
+    "summary": null
+  },
+  {
+    "id": "cadba4f5a6d384b2",
+    "url": "https://arxiv.org/abs/2612.31995",
+    "title": "AI Alignment: Incomplete Communication and Guardrail Design",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T06:08:39Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "We model AI as an agent whose preferences can be changed by instructions of the principal (the user), and we study AI alignment problems caused by the user's inability to communicate her preferences perfectly. The user delegates a high-dimensional decision to an AI that observes the state but whose default preferences…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Tan Gan",
+      "Yingkai Li"
+    ],
+    "arxiv_id": "2612.31995",
+    "summary": null
+  },
+  {
+    "id": "787bb62ef0f75f23",
+    "url": "https://arxiv.org/abs/2612.31979",
+    "title": "Towards Scalable Discovery and Explanation of Sparse Neurons That Shape Model Behavior",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-19T05:50:08Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Fine-tuning is widely used to adapt large language models to specific domains and downstream tasks. Yet even fine-tuning on seemingly benign data can induce unexpected behaviors in settings unrelated to the training task.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Yuejia Li",
+      "Chenhao Yang",
+      "Xiyuan Yang"
+    ],
+    "arxiv_id": "2612.31979",
+    "summary": null
+  },
+  {
     "id": "c39e59da95f2fb23",
     "url": "https://www.lesswrong.com/posts/52nPB5M7WmeFzHish/shrimp-cows-hnau-on-what-we-owe-ai",
     "title": "Shrimp, Cows, Hnau: On What We Owe AI",
@@ -185,6 +780,23 @@
     "authors": [
       "Charlie Griffin"
     ],
+    "summary": null
+  },
+  {
+    "id": "a27b3ea26faed361",
+    "url": "https://arxiv.org/abs/2612.31553",
+    "title": "Recalibrating Prompt-Injection Guards from Unlabelled Traffic: False-Positive Guarantees under Shift and Poisoning",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-18T19:34:31Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Prompt-injection guards are deployed at an operating point, usually a target false-positive rate (FPR) such as 1%, and split conformal calibration can turn that target into a finite-sample guarantee. The guarantee assumes that deployment traffic is exchangeable with the builder's calibration data, which is rarely true.",
+    "topics": [],
+    "authors": [
+      "Mahyar Mahmoudi",
+      "Tieming Liu"
+    ],
+    "arxiv_id": "2612.31553",
     "summary": null
   },
   {
@@ -2315,6 +2927,26 @@
     "summary": null
   },
   {
+    "id": "d8bd34dbeb43c95d",
+    "url": "https://arxiv.org/abs/2612.32406",
+    "title": "Adapt or Sparsify? Foundation Models for Imbalanced SAR Ship Classification",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-11T15:12:10Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "In Synthetic Aperture Radar ship classification, rare ship types are both underrepresented and difficult to discriminate, as small, low-resolution targets provide few distinctive features. Sparse representations, which encode each image with a small number of active features, are a plausible means of isolating such…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Ch Muhammad Awais",
+      "Marco Reggiannini",
+      "Davide Moroni"
+    ],
+    "arxiv_id": "2612.32406",
+    "summary": null
+  },
+  {
     "id": "eff9f3f838943d43",
     "url": "https://arxiv.org/abs/2612.18644",
     "title": "A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability",
@@ -2744,6 +3376,20 @@
     ],
     "authors": [
       "brendanhalstead"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2217be69bc002c56",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "title": "Firmware Vulnerability Research With Codex",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-10T00:00:00Z",
+    "fetched_at": "2026-12-22T13:16:34Z",
+    "excerpt": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+    "topics": [
+      "security"
     ],
     "summary": null
   },
