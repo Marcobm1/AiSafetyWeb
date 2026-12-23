@@ -1,5 +1,302 @@
 [
   {
+    "id": "9042b64b622fc378",
+    "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-23T05:26:58Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Authors: David Rein , Asa Cooper Stickland , and Hjalmar Wijk Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope (…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Tim Hua"
+    ],
+    "summary": null
+  },
+  {
+    "id": "8ba8f513f5fbbe20",
+    "url": "https://www.alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of",
+    "title": "My personal takes on METR’s alignment assessment of Anthropic models",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-23T04:57:08Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Today, METR released their reports on the state of alignment and control at Anthropic. Unlike the AI R&D update a few months ago, most of the evidence that affected the investigators' conclusions was not redacted .",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Buck"
+    ],
+    "summary": null
+  },
+  {
+    "id": "99422fab3d35c3f0",
+    "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1",
+    "title": "Shallow review of technical AI safety, 2026",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-23T01:09:59Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Website · Repo The 2026 taxonomy as a map. Each continent is one of six parts and each region is one of 51 agendas, sized roughly by its number of sources.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Stephen McAleese"
+    ],
+    "summary": null
+  },
+  {
+    "id": "87738fef5c8ea4fb",
+    "url": "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+    "source": "AI Alignment Forum",
+    "source_id": "alignment-forum",
+    "published": "2026-12-23T00:31:29Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we described as…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "ryan_greenblatt"
+    ],
+    "summary": null
+  },
+  {
+    "id": "34206f2ca0364480",
+    "url": "https://www.lesswrong.com/posts/wLwm8EQ9t9F576wdW/gradient-steering-is-necessary-for-deep-alignment",
+    "title": "Gradient steering is necessary for deep alignment",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-22T22:52:31Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Orient towards the sun, and the tree will grow to heaven. An upheld tree grows straight and stable.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Eye You"
+    ],
+    "summary": null
+  },
+  {
+    "id": "af55746ca4eb3a9d",
+    "url": "https://thezvi.wordpress.com/2026/12/22/claude-opus-5-6-and-sonnet-5-6-the-system-card",
+    "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-22T21:29:23Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6. The headline pitch for Opus 5.6 is the standard one: Introducing the world’s most … Continue reading →",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "f4a2b74a51c2a1e3",
+    "url": "https://www.lesswrong.com/posts/Xa4LYQyCPbakgQYW3/orthogonalization-kind-of-works-for-reward-hacking",
+    "title": "Orthogonalization Kind of Works for Reward Hacking",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-22T20:26:31Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "tldr: We find that you can do something similar to abliteration for reward hacking, by gathering DoM vectors from a toy reward hacking eval and projecting that direction out on the residual stream. This generalizes strongly to more realistic evals like CheatBench, with little to no impact on model ability.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "eekay"
+    ],
+    "summary": null
+  },
+  {
+    "id": "fd5f2c7ab38b77da",
+    "url": "https://arxiv.org/abs/2612.37651",
+    "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T18:21:19Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Large language model (LLM) agents increasingly automate software development, yet functionally correct implementations can still introduce security vulnerabilities. Integrating security review into these agents requires feedback that supports successful repair within a limited execution budget.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Yifeng Ding",
+      "Zhe Wang",
+      "Haoyu Zhai",
+      "Xinzhuo Li",
+      "Xiaona Zhou",
+      "Ismini Lourentzou",
+      "Lingming Zhang",
+      "Gang Wang"
+    ],
+    "arxiv_id": "2612.37651",
+    "summary": null
+  },
+  {
+    "id": "640cb12059c87e09",
+    "url": "https://arxiv.org/abs/2612.37479",
+    "title": "Nonmonotone Scaling of Best-of-N under Reward Misalignment",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T16:59:53Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Optimizing an imperfect proxy reward can lead to a decline in the true reward (i.e., reward hacking), or even lead to richer nonmonotonicities. We study this phenomenon in best-of-N selection, asking more generally how often expected true reward can change direction as the number of candidates N increases.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Ujval Misra",
+      "Nivasini Ananthakrishnan",
+      "Meena Jagadeesan"
+    ],
+    "arxiv_id": "2612.37479",
+    "summary": null
+  },
+  {
+    "id": "05b4320b4b5f3f7d",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "title": "Bringing real-time security oversight to AI agents",
+    "source": "Google DeepMind",
+    "source_id": "google-deepmind",
+    "published": "2026-12-22T14:02:46Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "topics": [
+      "security"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2d27e6a28717ae3d",
+    "url": "https://arxiv.org/abs/2612.37096",
+    "title": "ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T13:58:00Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Recent Text-to-Video (T2V) models are highly prompt-sensitive, motivating video prompt optimization. However, video prompt optimization is inherently multi-objective, because optimizing a prompt for one quality dimension can degrade performance on another.",
+    "topics": [],
+    "authors": [
+      "Ji-Hye Oh",
+      "Hyun Jung Lee",
+      "Eunjung Jo",
+      "Tae-Eui Kam"
+    ],
+    "arxiv_id": "2612.37096",
+    "summary": null
+  },
+  {
+    "id": "10478322df186bef",
+    "url": "https://arxiv.org/abs/2612.37084",
+    "title": "Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T13:52:48Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention. We develop a joint statistical-mechanical model with three coarse-grained input states and use a renormalization-group…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Miao-Miao Yi",
+      "C. P. Sun"
+    ],
+    "arxiv_id": "2612.37084",
+    "summary": null
+  },
+  {
+    "id": "c0efd3bb69fc754a",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-22T12:00:00Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "topics": [
+      "alignment"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ef1a3480f620dc91",
+    "url": "https://arxiv.org/abs/2612.36859",
+    "title": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T11:48:55Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Language models increasingly face choices, as advisors and as agents. Are these choices grounded in moral competence, a responsiveness to what matters in the situation, or merely in surface-level statistical associations?",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Pierre Beckmann",
+      "Matthieu Queloz",
+      "André Freitas"
+    ],
+    "arxiv_id": "2612.36859",
+    "summary": null
+  },
+  {
+    "id": "6f92062f964c145d",
+    "url": "https://arxiv.org/abs/2612.36745",
+    "title": "Measuring and Improving Sparse Autoencoder Monosemanticity",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T10:38:39Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Sparse autoencoders (SAEs) have recently attracted substantial attention in the field of mechanistic interpretability as a promising tool for interpreting the internal representations of large language models (LLMs), due to their ability to decompose dense LLM activations into more monosemantic and interpretable…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Yunhang Yao",
+      "Shijie Ren",
+      "Haoyang Zhou",
+      "Xiting Wang",
+      "Zongwei Wang",
+      "Jialing Tao",
+      "Jiaqi Weng"
+    ],
+    "arxiv_id": "2612.36745",
+    "summary": null
+  },
+  {
+    "id": "c51b0057d606c76b",
+    "url": "https://arxiv.org/abs/2612.36559",
+    "title": "Who Modulates Verbatim Memorization? Identifying One Single Neuron to Reduce It yet Preserve LLM Capability",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T08:48:02Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Large language models (LLMs) have demonstrated remarkable progress in various domains, but their increasing capabilities have also introduced various safety concerns. One such concern is verbatim memorization, which can lead to serious risks of privacy and copyright problems.",
+    "topics": [],
+    "authors": [
+      "Zeyu Zhang",
+      "Yutong Ke",
+      "Yansu Wang",
+      "Weiwei Liu",
+      "Kaizhu Huang"
+    ],
+    "arxiv_id": "2612.36559",
+    "summary": null
+  },
+  {
     "id": "869fe2115a9ac8bb",
     "url": "https://www.lesswrong.com/posts/LBnfBtwxRPBwWMKFR/a-dialogue-on-agi-timelines",
     "title": "A dialogue on AGI timelines",
@@ -14,6 +311,182 @@
     "authors": [
       "Vaughn Papenhausen"
     ],
+    "summary": null
+  },
+  {
+    "id": "f73cadd1f18e511a",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment",
+    "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-22T08:00:00Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Download PDF Primary assessment window: Mid-October – early December Scope: Anthropic agreed to a scope broader than the full scope of our monitoring and control assessment proposal ; for this report, we elected to focus on four of the five questions in that scope ( details ). Access: Anthropic provided access to most…",
+    "topics": [],
+    "summary": null
+  },
+  {
+    "id": "ee5b93e53c271b2e",
+    "url": "https://metr.org/blog/2026-12-22-amazon-ergo",
+    "title": "Summary of METR's review of evidence regarding Amazon Ergo",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-22T08:00:00Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Note: Amazon reviewed this post prior to publication and provided feedback around our description of the engagement, which we incorporated. This did not involve redaction of any conclusions or key information.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "summary": null
+  },
+  {
+    "id": "452bbd84dce01c6c",
+    "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+    "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+    "source": "METR",
+    "source_id": "metr",
+    "published": "2026-12-22T08:00:00Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Download PDF Primary assessment window: Sep 28, 2026 – early November (frontier model: Model 4) Scope: Anthropic agreed to a scope broader than the full scope of our alignment assessment proposal ; for this report, we elected to focus on the scope of our proposal ( details ). Access: Anthropic provided the access we…",
+    "topics": [
+      "alignment"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ec79475c5c64a417",
+    "url": "https://arxiv.org/abs/2612.36379",
+    "title": "The Multilingual Alignment Paradox: Preference Conflict Hurts Alignment but Prevents Language Collapse",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T06:26:39Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Preserving language-specific preferences is challenging under language-imbalanced training, especially when preferences conflict across languages. We study this interaction using a controlled preference dataset derived from global opinion data, varying language imbalance and cross-language preference conflict.",
+    "topics": [],
+    "authors": [
+      "Binwei Yao",
+      "Zhengguang Zhou",
+      "Rheeya Uppaal",
+      "Junjie Hu"
+    ],
+    "arxiv_id": "2612.36379",
+    "summary": null
+  },
+  {
+    "id": "1c195de716e50dfb",
+    "url": "https://arxiv.org/abs/2612.36348",
+    "title": "SPARK: From foundation-model representations to controllable feedback for creative ideation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T06:06:55Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Language models can evaluate open-ended human ideas, but interpreting the internal features behind those evaluations and turning them into controllable feedback remains an open challenge. We introduce SPARK (Sparse-autoencoder Probing for Actionable Representation Keys), a framework that converts a frozen…",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Jung Han Shin",
+      "Sang Ah Lee",
+      "Soyeon Jun"
+    ],
+    "arxiv_id": "2612.36348",
+    "summary": null
+  },
+  {
+    "id": "94a31a9407c69a03",
+    "url": "https://arxiv.org/abs/2612.36331",
+    "title": "RidgeSteer: Ridge-Regularized Activation Steering for Large Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T05:44:53Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Activation steering modifies LLM behavior at inference time by adding direction vectors to intermediate representations. However, unconstrained methods require manual strength search to balance behavioral gain against unintended distortion, whereas hard null-space projections require many domain-specific benign…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Mingxu Zhang",
+      "Ying Sun",
+      "Dazhong Shen",
+      "Yuhan Li",
+      "Lujundong Li",
+      "Shan Huang",
+      "Hui Xiong"
+    ],
+    "arxiv_id": "2612.36331",
+    "summary": null
+  },
+  {
+    "id": "8051c0b8d02802af",
+    "url": "https://arxiv.org/abs/2612.36261",
+    "title": "RLPgR: Reinforcement Learning from Dependency-Aware Progress Rewards",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T04:34:13Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Group-relative policy optimization (GRPO) provides a stable recipe for outcome-based RL on language model reasoning, but its credit assignment is coarse: it broadcasts a single trajectory advantage to every token, regardless of how individual steps contribute to the outcome. We call this the uniform-broadcast failure…",
+    "topics": [],
+    "authors": [
+      "Shaofan Liu",
+      "Tingyi Yang",
+      "Shihan Dou",
+      "Zhiheng Xi",
+      "Junlin Shang",
+      "Yuming Yang",
+      "Shaowen Wang",
+      "Jiayi Chen",
+      "Jiazheng Zhang",
+      "Guoqiang Zhang",
+      "Huaibing Xie",
+      "Pluto Zhou",
+      "Tao Gui",
+      "Qi Zhang",
+      "Xuanjing Huang"
+    ],
+    "arxiv_id": "2612.36261",
+    "summary": null
+  },
+  {
+    "id": "6430fd464614b695",
+    "url": "https://arxiv.org/abs/2612.36128",
+    "title": "CK-Red: Red-Teaming Voice Agents with Spoken Multi-Turn Attacks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T02:07:33Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Voice agents now answer customer phone lines and act on what callers say: they cancel bookings, issue refunds and read out account details. CK-Red attacks such agents in speech, turn by turn, with an attacker that changes tactics after every refusal.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Raaghav Raaj",
+      "Shashij Gupta",
+      "Dileep Chagam"
+    ],
+    "arxiv_id": "2612.36128",
+    "summary": null
+  },
+  {
+    "id": "b50b0329810b3119",
+    "url": "https://arxiv.org/abs/2612.36120",
+    "title": "Do Neurons Stay Clean When a Language Model Becomes a Retriever?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T01:59:19Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Search and recommendation systems increasingly build retrievers from large language models, often as encoders that turn a request or item into one vector. If such a retriever could be understood by reading its neurons, one could check why an item was retrieved. \\citet{cammarata2026clean} had a model explain neurons in…",
+    "topics": [],
+    "authors": [
+      "Benyu Zhang",
+      "Jianpeng Cheng",
+      "Qiang Zhang",
+      "Huiying Li",
+      "Yanli Liu",
+      "Jun Xiao"
+    ],
+    "arxiv_id": "2612.36120",
     "summary": null
   },
   {
@@ -66,6 +539,104 @@
     "authors": [
       "Yair Halberstadt"
     ],
+    "summary": null
+  },
+  {
+    "id": "752ce0e76dd219d6",
+    "url": "https://arxiv.org/abs/2612.35873",
+    "title": "Chain-of-Thought Controllability Evaluations are Underelicited",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T21:27:06Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Chain-of-thought (CoT) monitoring can help oversee powerful AI models, but its reliability depends on models being unable to control their CoT to evade monitors. This capability, CoT controllability, is measured by testing whether models can follow constraints on the form of their reasoning (e.g., writing only in…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Sebastian Prasanna",
+      "Arun Jose",
+      "Jurgis Kemeklis"
+    ],
+    "arxiv_id": "2612.35873",
+    "summary": null
+  },
+  {
+    "id": "745efd7d34d800b4",
+    "url": "https://arxiv.org/abs/2612.35831",
+    "title": "Is AI Becoming an Expert Reasoner? The Evolution of Reasoning Efficiency",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T20:42:11Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Across physics and chess experiments, the expertise literature shows that what differentiates experts from novices is not more search but less: experts take the necessary steps while novices employ a more circuitous trial-and-error approach. We ask how the token efficiency of large reasoning models has changed over…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Natalia Fischl-Lanzoni",
+      "Jonathan Rosenfeld",
+      "Matthias Mertens",
+      "Neil Thompson"
+    ],
+    "arxiv_id": "2612.35831",
+    "summary": null
+  },
+  {
+    "id": "144f15f897b1e14e",
+    "url": "https://arxiv.org/abs/2612.35770",
+    "title": "When Safety Training Blinds the Monitor: Undetected Harm in a Solvable Model",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T20:04:53Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "It is well known that training against a monitor can lead to behaviours such as obfuscation, whereby models learn to evade the monitor without necessarily reducing harm (avoid getting caught rather than avoid cheating). This is an example of a broader phenomenon known as Goodhart's law.",
+    "topics": [],
+    "authors": [
+      "Sebastian Lee",
+      "Andrew Saxe"
+    ],
+    "arxiv_id": "2612.35770",
+    "summary": null
+  },
+  {
+    "id": "975f181ad85817ef",
+    "url": "https://arxiv.org/abs/2612.35760",
+    "title": "Evolutionary Search for Epistatic Circuits in LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T19:59:51Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "We show that simple evolutionary search is an effective tool for discovering sparse, faithful circuits in language models. Attribution-based circuit discovery scores each edge while the model is largely intact, then assembles a circuit from the highest-scoring edges.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Aviral Chawla",
+      "Giorgio Boccarella",
+      "Juniper Lovato"
+    ],
+    "arxiv_id": "2612.35760",
+    "summary": null
+  },
+  {
+    "id": "ebb175c3b8c510f5",
+    "url": "https://arxiv.org/abs/2612.35713",
+    "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-21T19:28:50Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Josip Vrdoljak",
+      "Ivan Luksic",
+      "Domjan Baric"
+    ],
+    "arxiv_id": "2612.35713",
     "summary": null
   },
   {
@@ -476,6 +1047,24 @@
     "authors": [
       "Dmitry Vaintrob"
     ],
+    "summary": null
+  },
+  {
+    "id": "baa1d6d644cee6ee",
+    "url": "https://arxiv.org/abs/2612.35534",
+    "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-20T15:09:14Z",
+    "fetched_at": "2026-12-23T12:56:16Z",
+    "excerpt": "Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "David Y. Liu"
+    ],
+    "arxiv_id": "2612.35534",
     "summary": null
   },
   {
