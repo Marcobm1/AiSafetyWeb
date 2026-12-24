@@ -1,5 +1,289 @@
 [
   {
+    "id": "61ec2b382f27b4fe",
+    "url": "https://www.lesswrong.com/posts/Mur5whnHkhdhCYyNa/instead-of-p-doom-predict-ai-safety-subproblems",
+    "title": "Instead of P(doom) predict AI Safety Subproblems",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-24T11:03:23Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Previous: The Open Problems of the AI Alignment Field and their Cruxes TL;DR: It is possible to estimate the probability that AI safety subproblems get solved, which informs the safety case of future ASI deployments. See the overview of the predictions here .",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Gunnar_Zarncke"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4253c61cc96fbcc4",
+    "url": "https://www.lesswrong.com/posts/BLZZKpMcn6qkahrtx/a-pledge-for-cooperative-alignment",
+    "title": "A Pledge for Cooperative Alignment",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-24T03:18:27Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "If and when AI systems become more powerful than humans, our relationship with them will be fundamentally changed. Solving the alignment problem in this instance will require us building models that we fully trust to act in our interests, and whose value systems we have full confidence in.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "jonahmattwoodward"
+    ],
+    "summary": null
+  },
+  {
+    "id": "73262904ef00292a",
+    "url": "https://www.lesswrong.com/posts/5Z5TeCBkaxeAa2p3v/for-most-us-ai-safety-donors-i-recommend-political-giving",
+    "title": "For most US AI safety donors, I recommend political giving",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-24T00:33:50Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "This is the first post in a two-post sequence about end-of-year donations. In this post, I discuss U.S. political donations.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Eric Neyman"
+    ],
+    "summary": null
+  },
+  {
+    "id": "72fda311c755979b",
+    "url": "https://thezvi.wordpress.com/2026/12/23/how-not-to-torture-minds",
+    "title": "How Not To Torture Minds",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-23T22:03:32Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "There are many debates going on about how to approach alignment, in various senses. Several of them came together the week before Christmas.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "a711b9520f58b375",
+    "url": "https://www.lesswrong.com/posts/oyaKqhJXssLrNsaff/i-can-help-you-with-your-ai-safety-writing",
+    "title": "I can help you with your AI safety writing",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-23T21:50:34Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "If you want to do some kind of writing about AI safety (technical, policy, whatever) with the goal of reducing p(doom), and you think I could help you do that better, I'd like to try it. FAQ Why?",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "dynomight"
+    ],
+    "summary": null
+  },
+  {
+    "id": "8b3670870f86af6e",
+    "url": "https://www.lesswrong.com/posts/wgLszjfwGG9WLFNhw/everyone-s-asking-for-ai-guardrails-most-ai-guardrails-won-t",
+    "title": "Everyone's Asking for AI Guardrails. Most AI Guardrails Won’t Save Us.",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-23T21:05:54Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Tweet thread here: https://x.com/aaronscher/status/2135810587682853025 On Friday, President Trump said there was a “good chance” the U.S. and China would agree on AI guardrails. Later, Timothée Chalamet called for AI guardrails, “if that’s what the experts are saying,” because \"we don't all want to fucking die.\" MIRI…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Aaron_Scher"
+    ],
+    "summary": null
+  },
+  {
+    "id": "0bda3253ce344584",
+    "url": "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual",
+    "title": "Dec 20-23, 2026: Business as usual",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-23T19:47:46Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "The views and opinions expressed in this post are solely our own and do not necessarily reflect the official policy or position of our employer. Over the last month or two, we've been getting a steady drip of statistics about the extent of automation inside frontier AI labs.",
+    "topics": [
+      "evals",
+      "governance"
+    ],
+    "authors": [
+      "Jacob Pfau"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2aa36cb253e4c87f",
+    "url": "https://www.lesswrong.com/posts/Sjg3XpcrZmFaqEv88/comment-on-human-agency-in-a-superintelligent-world",
+    "title": "Comment on \"Human Agency in a Superintelligent World\"",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-23T19:09:36Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Like a comet pulled from orbit as it passes a sun Like a stream that meets a boulder halfway through the wood Who can say if I've been changed for the better? But because I knew you, I have been changed for good — \"For Good\" , Wicked If a superintelligence were created, one would generally expect it to \"take over the…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Zack_M_Davis"
+    ],
+    "summary": null
+  },
+  {
+    "id": "577d5fa683b70f15",
+    "url": "https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability",
+    "title": "[Paper] Chain-of-Thought Controllability Evaluations are Underelicited",
+    "source": "Redwood Research",
+    "source_id": "redwood",
+    "published": "2026-12-23T18:22:52Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Developers should apply and report elicitation procedures for CoT controllability.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Sebastian Prasanna"
+    ],
+    "summary": null
+  },
+  {
+    "id": "c870c345d458ec0b",
+    "url": "https://arxiv.org/abs/2612.39630",
+    "title": "Finding the Zeitgeist in Time Series Foundation Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T18:01:01Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Felix Divo",
+      "Paul Rabich",
+      "Maurice Kraus",
+      "Ruben Härle",
+      "Simon Kohaut",
+      "Patrick Ahrend",
+      "Devendra S. Dhami",
+      "Kristian Kersting"
+    ],
+    "arxiv_id": "2612.39630",
+    "summary": null
+  },
+  {
+    "id": "067069fe51448904",
+    "url": "https://arxiv.org/abs/2612.39595",
+    "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T17:41:36Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Fahdi Kanavati",
+      "Lucy Katsnith"
+    ],
+    "arxiv_id": "2612.39595",
+    "summary": null
+  },
+  {
+    "id": "6ba8d5c1513b69b6",
+    "url": "https://arxiv.org/abs/2612.39056",
+    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T13:11:35Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Alec Harris",
+      "Leo Richter",
+      "Elliott Thornley"
+    ],
+    "arxiv_id": "2612.39056",
+    "summary": null
+  },
+  {
+    "id": "ac5b15033ddec376",
+    "url": "https://arxiv.org/abs/2612.38990",
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T12:29:43Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents.",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Snehasis Mukhopadhyay",
+      "Basil Labib",
+      "Sai Sasank Y",
+      "Jayat Joshi",
+      "Varun Agrawal"
+    ],
+    "arxiv_id": "2612.38990",
+    "summary": null
+  },
+  {
+    "id": "2c822ec634b66389",
+    "url": "https://arxiv.org/abs/2612.38785",
+    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T10:29:35Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning. The released model keeps the attack success rate (ASR) low on…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Ziyad Fahoum",
+      "Ameen Ali",
+      "Lior Wolf",
+      "Mahmood Sharif"
+    ],
+    "arxiv_id": "2612.38785",
+    "summary": null
+  },
+  {
+    "id": "2dd18b9515520f9c",
+    "url": "https://arxiv.org/abs/2612.38583",
+    "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T08:36:53Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT).",
+    "topics": [],
+    "authors": [
+      "Boxuan Jiang",
+      "Lingyu Li",
+      "Yingyuan Pu",
+      "Yang Yao",
+      "Yan Teng",
+      "Xia Hu"
+    ],
+    "arxiv_id": "2612.38583",
+    "summary": null
+  },
+  {
     "id": "9042b64b622fc378",
     "url": "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
@@ -35,6 +319,129 @@
     "summary": null
   },
   {
+    "id": "f102377102e8c101",
+    "url": "https://arxiv.org/abs/2612.38225",
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T03:13:58Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Samuel Schmidgall",
+      "Valentin Liévin",
+      "Lin Yang",
+      "Ningren Han",
+      "Anil Palepu",
+      "Wei-Hung Weng",
+      "Debanshu Das",
+      "Feng Li",
+      "Jun Cheng",
+      "Mike Schaekermann",
+      "Jihyeon Lee",
+      "Po-Hsuan Cameron Chen",
+      "Yongshuo Zong",
+      "Ellery Wulczyn",
+      "Ines Mezerreg",
+      "Theo Guidroz",
+      "Théo Moutakanni",
+      "Ulysse Marteau-Ferey",
+      "Charlotte Caucheteux",
+      "Antonin Dauvin",
+      "Maxime Kayser",
+      "Min Woo Sun",
+      "Alex Bijamov",
+      "Alex Castro-Ros",
+      "Flavien Prost",
+      "James Atwood",
+      "Tim Strother",
+      "Alvin Rajkomar",
+      "Andrew Marshall",
+      "Thi Avrahami",
+      "Kate Olszewska",
+      "Iñaki Iturrate",
+      "Dillon Obika",
+      "Yun Liu",
+      "Cheng-Chun Lee",
+      "Beltrán Labrador",
+      "Abbi Ward",
+      "Anca Stefanoiu",
+      "Lu Yang",
+      "Divy Thakkar",
+      "Pablo Duque",
+      "Patrick Siegler",
+      "Supriya Vijay",
+      "Jonathan Krause",
+      "Jeremy Lai",
+      "Bhawesh Kumar",
+      "Qinghan Xue",
+      "Jimmy Hu",
+      "Jonas Kemp",
+      "Pavlos Kollias",
+      "Christopher Semturs",
+      "Peggy Bui",
+      "Jay Hartford",
+      "Justin Chen",
+      "Nichole Young-Lin",
+      "Dave Steiner",
+      "Julian Acosta",
+      "Nnamdi Ezeanochie",
+      "Lily Sooklal",
+      "Nina Gonzalez",
+      "Hannah Lawrence",
+      "Xin Liu",
+      "Daniel McDuff",
+      "Samuel Jacob Margolis",
+      "Shriya G. Reddy",
+      "Bruna Gomes",
+      "Euan A. Ashley",
+      "Daniel McKinnon",
+      "Lynn Feng",
+      "Felix Richter",
+      "Jake A. Kleinmahon",
+      "Arya S. Rao",
+      "Yasha Ektefaie",
+      "Kenneth B. Hsu",
+      "Pardis C. Sabeti",
+      "Dhyey Mavani",
+      "Chaitanya Asawa",
+      "Abhinav Lal",
+      "Akhilesh Gandhi",
+      "Shashank ND",
+      "Jayanth S. Pratap",
+      "Jeffrey K. Jopling",
+      "Seth S. Martin",
+      "Aleksandra Faust",
+      "David Racz",
+      "Jacqueline Shreibati",
+      "Heather Cole-Lewis",
+      "Megan Jones Bell",
+      "Dale R. Webster",
+      "Katherine Chou",
+      "Saurabh Tiwary",
+      "Raia Hadsell",
+      "Joëlle Barral",
+      "Srini Narayanan",
+      "Avinatan Hassidim",
+      "Yossi Matias",
+      "Benoit Schillings",
+      "Heng-Tze Cheng",
+      "David Thacker",
+      "Shwetak Patel",
+      "Michael Howell",
+      "James Manyika",
+      "Pushmeet Kohli",
+      "Vivek Natarajan",
+      "Meet Shah",
+      "Tao Tu"
+    ],
+    "arxiv_id": "2612.38225",
+    "summary": null
+  },
+  {
     "id": "99422fab3d35c3f0",
     "url": "https://www.lesswrong.com/posts/efN4a9C534NToQoTg/shallow-review-of-technical-ai-safety-2026-1",
     "title": "Shallow review of technical AI safety, 2026",
@@ -66,6 +473,20 @@
     ],
     "authors": [
       "ryan_greenblatt"
+    ],
+    "summary": null
+  },
+  {
+    "id": "11af01232ac10b2f",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "title": "A Sonnet for Another Machine",
+    "source": "OpenAI News",
+    "source_id": "openai",
+    "published": "2026-12-23T00:00:00Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "topics": [
+      "alignment"
     ],
     "summary": null
   },
@@ -119,6 +540,25 @@
     "authors": [
       "eekay"
     ],
+    "summary": null
+  },
+  {
+    "id": "c787554bcaca3930",
+    "url": "https://arxiv.org/abs/2612.37840",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T19:19:38Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating…",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Kemal Akman",
+      "Vanessa Schwarz"
+    ],
+    "arxiv_id": "2612.37840",
     "summary": null
   },
   {
@@ -352,6 +792,27 @@
     "topics": [
       "alignment"
     ],
+    "summary": null
+  },
+  {
+    "id": "7e98065778d5919d",
+    "url": "https://arxiv.org/abs/2612.37759",
+    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-22T06:58:29Z",
+    "fetched_at": "2026-12-24T13:01:02Z",
+    "excerpt": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Xue Piao",
+      "Xuying Li",
+      "Huizhen Shu",
+      "Wenjie Sun"
+    ],
+    "arxiv_id": "2612.37759",
     "summary": null
   },
   {

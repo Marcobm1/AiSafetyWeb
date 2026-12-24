@@ -1,4 +1,261 @@
 {
+  "arxiv:2612.39630": {
+    "id": "arxiv:2612.39630",
+    "title": "Finding the Zeitgeist in Time Series Foundation Models",
+    "authors": [
+      "Felix Divo",
+      "Paul Rabich",
+      "Maurice Kraus",
+      "Ruben Härle",
+      "Simon Kohaut",
+      "Patrick Ahrend",
+      "Devendra S. Dhami",
+      "Kristian Kersting"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.39630",
+    "abstract": "Time series foundation models (TSFMs) achieve strong zero-shot and transfer performance across diverse tasks, yet their internal representations remain poorly understood. Although sparse autoencoders (SAEs) have emerged as a powerful tool for mechanistic interpretability in language and vision models, this has not yet…",
+    "detected": "2026-12-24",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.39595": {
+    "id": "arxiv:2612.39595",
+    "title": "Recovering identifiable principal eigenvectors: sparsity, regularized autoencoders, and independent principal component analysis (part I: linear perspective)",
+    "authors": [
+      "Fahdi Kanavati",
+      "Lucy Katsnith"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.39595",
+    "abstract": "Principal component analysis (PCA) is intrinsically connected to linear autoencoders. This connection does not disappear when autoencoders are regularized.",
+    "detected": "2026-12-24",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.39056": {
+    "id": "arxiv:2612.39056",
+    "title": "Shutdownable Agents through Length-Neutral Policy Optimization",
+    "authors": [
+      "Alec Harris",
+      "Leo Richter",
+      "Elliott Thornley"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.39056",
+    "abstract": "AI agents are increasingly used to autonomously solve long-horizon tasks. Research suggests that models trained in this way might resist shutdown, increasing loss of control risk.",
+    "detected": "2026-12-24",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.38990": {
+    "id": "arxiv:2612.38990",
+    "title": "HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs",
+    "authors": [
+      "Snehasis Mukhopadhyay",
+      "Basil Labib",
+      "Sai Sasank Y",
+      "Jayat Joshi",
+      "Varun Agrawal"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.38990",
+    "abstract": "Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents.",
+    "detected": "2026-12-24",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.38785": {
+    "id": "arxiv:2612.38785",
+    "title": "Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models",
+    "authors": [
+      "Ziyad Fahoum",
+      "Ameen Ali",
+      "Lior Wolf",
+      "Mahmood Sharif"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.38785",
+    "abstract": "We introduce PAJ (Pruning Awakens the Jailbreak), a training-free, pruning-activated jailbreak: a supply-chain attack that embeds a dormant vulnerability into an open-weight large language model (LLM) via only closed-form weight edits, without fine-tuning. The released model keeps the attack success rate (ASR) low on…",
+    "detected": "2026-12-24",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.38583": {
+    "id": "arxiv:2612.38583",
+    "title": "Reversal Blocking: Which Steps Must Stay in a Transformer's Chain of Thought?",
+    "authors": [
+      "Boxuan Jiang",
+      "Lingyu Li",
+      "Yingyuan Pu",
+      "Yang Yao",
+      "Yan Teng",
+      "Xia Hu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.38583",
+    "abstract": "When must a language model write down an intermediate result to continue reasoning? We identify Reversal Blocking, a widespread asymmetry in reasoning without chain-of-thought (CoT).",
+    "detected": "2026-12-24",
+    "topics": []
+  },
+  "arxiv:2612.38225": {
+    "id": "arxiv:2612.38225",
+    "title": "Capabilities of Gemini 4 in Medicine",
+    "authors": [
+      "Samuel Schmidgall",
+      "Valentin Liévin",
+      "Lin Yang",
+      "Ningren Han",
+      "Anil Palepu",
+      "Wei-Hung Weng",
+      "Debanshu Das",
+      "Feng Li",
+      "Jun Cheng",
+      "Mike Schaekermann",
+      "Jihyeon Lee",
+      "Po-Hsuan Cameron Chen",
+      "Yongshuo Zong",
+      "Ellery Wulczyn",
+      "Ines Mezerreg",
+      "Theo Guidroz",
+      "Théo Moutakanni",
+      "Ulysse Marteau-Ferey",
+      "Charlotte Caucheteux",
+      "Antonin Dauvin",
+      "Maxime Kayser",
+      "Min Woo Sun",
+      "Alex Bijamov",
+      "Alex Castro-Ros",
+      "Flavien Prost",
+      "James Atwood",
+      "Tim Strother",
+      "Alvin Rajkomar",
+      "Andrew Marshall",
+      "Thi Avrahami",
+      "Kate Olszewska",
+      "Iñaki Iturrate",
+      "Dillon Obika",
+      "Yun Liu",
+      "Cheng-Chun Lee",
+      "Beltrán Labrador",
+      "Abbi Ward",
+      "Anca Stefanoiu",
+      "Lu Yang",
+      "Divy Thakkar",
+      "Pablo Duque",
+      "Patrick Siegler",
+      "Supriya Vijay",
+      "Jonathan Krause",
+      "Jeremy Lai",
+      "Bhawesh Kumar",
+      "Qinghan Xue",
+      "Jimmy Hu",
+      "Jonas Kemp",
+      "Pavlos Kollias",
+      "Christopher Semturs",
+      "Peggy Bui",
+      "Jay Hartford",
+      "Justin Chen",
+      "Nichole Young-Lin",
+      "Dave Steiner",
+      "Julian Acosta",
+      "Nnamdi Ezeanochie",
+      "Lily Sooklal",
+      "Nina Gonzalez",
+      "Hannah Lawrence",
+      "Xin Liu",
+      "Daniel McDuff",
+      "Samuel Jacob Margolis",
+      "Shriya G. Reddy",
+      "Bruna Gomes",
+      "Euan A. Ashley",
+      "Daniel McKinnon",
+      "Lynn Feng",
+      "Felix Richter",
+      "Jake A. Kleinmahon",
+      "Arya S. Rao",
+      "Yasha Ektefaie",
+      "Kenneth B. Hsu",
+      "Pardis C. Sabeti",
+      "Dhyey Mavani",
+      "Chaitanya Asawa",
+      "Abhinav Lal",
+      "Akhilesh Gandhi",
+      "Shashank ND",
+      "Jayanth S. Pratap",
+      "Jeffrey K. Jopling",
+      "Seth S. Martin",
+      "Aleksandra Faust",
+      "David Racz",
+      "Jacqueline Shreibati",
+      "Heather Cole-Lewis",
+      "Megan Jones Bell",
+      "Dale R. Webster",
+      "Katherine Chou",
+      "Saurabh Tiwary",
+      "Raia Hadsell",
+      "Joëlle Barral",
+      "Srini Narayanan",
+      "Avinatan Hassidim",
+      "Yossi Matias",
+      "Benoit Schillings",
+      "Heng-Tze Cheng",
+      "David Thacker",
+      "Shwetak Patel",
+      "Michael Howell",
+      "James Manyika",
+      "Pushmeet Kohli",
+      "Vivek Natarajan",
+      "Meet Shah",
+      "Tao Tu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.38225",
+    "abstract": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and…",
+    "detected": "2026-12-24",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.37840": {
+    "id": "arxiv:2612.37840",
+    "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+    "authors": [
+      "Kemal Akman",
+      "Vanessa Schwarz"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.37840",
+    "abstract": "Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating…",
+    "detected": "2026-12-24",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.37759": {
+    "id": "arxiv:2612.37759",
+    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+    "authors": [
+      "Xue Piao",
+      "Xuying Li",
+      "Huizhen Shu",
+      "Wenjie Sun"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.37759",
+    "abstract": "KV-cache compression has recently been repurposed as a training-free, input-level jailbreak defense, on the assumption that attention-importance rankings (RobustKV) and key-space geometry (AnchorKV) can contribute to a safety decision. We show that safety and KV compression do not couple on the models we test.",
+    "detected": "2026-12-24",
+    "topics": [
+      "security"
+    ]
+  },
   "arxiv:2612.37651": {
     "id": "arxiv:2612.37651",
     "title": "PurpAgent: Integrating Security Reasoning into Coding Agents",
