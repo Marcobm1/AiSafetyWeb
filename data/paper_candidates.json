@@ -1,4 +1,210 @@
 {
+  "arxiv:2612.41397": {
+    "id": "arxiv:2612.41397",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "authors": [
+      "Muchan Deng",
+      "Xiaoyu Zhang",
+      "Shuai Wang",
+      "Chao Shen"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.41397",
+    "abstract": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a single carrier.",
+    "detected": "2026-12-25",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.41246": {
+    "id": "arxiv:2612.41246",
+    "title": "Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation",
+    "authors": [
+      "Jan Chen",
+      "Manuel Cherep",
+      "Pattie Maes",
+      "Nikhil Singh"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.41246",
+    "abstract": "For decades, philosophers and musicologists have debated which features of a performance are constitutive of the work and which express how it is being interpreted. Computational evidence has been hard to assemble: audio embedding models conflate work identity with performance style, and existing interpretability…",
+    "detected": "2026-12-25",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.40984": {
+    "id": "arxiv:2612.40984",
+    "title": "OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL",
+    "authors": [
+      "Hongyi Fu",
+      "Bin Wen",
+      "Kai Cheng",
+      "Haonan Fan",
+      "Changyi Liu",
+      "Zeyu Wang",
+      "Xuanyu Zheng"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40984",
+    "abstract": "Building a unified critic for omni-modal video generation (multi-shot clips synthesized from text, reference images, reference videos, and audio) faces a dual non-stationarity: evolving diffusion generators shift defect modes, while downstream applications change evaluation rules. Prompt-driven workflows stay bounded…",
+    "detected": "2026-12-25",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.40730": {
+    "id": "arxiv:2612.40730",
+    "title": "How Visual Encoder Features Shape Interpretations of Ambiguous Figures",
+    "authors": [
+      "Junfei Lin",
+      "Jiehui Qian"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40730",
+    "abstract": "Ambiguous figures offer a way to examine how features in the vision transformer (ViT) visual encoder contribute to competing interpretations in vision-language models (VLMs). We analyzed nine VLM configurations across 13 stimulus families using layerwise sparse autoencoders (SAEs).",
+    "detected": "2026-12-25",
+    "topics": [
+      "interpretability"
+    ]
+  },
+  "arxiv:2612.40708": {
+    "id": "arxiv:2612.40708",
+    "title": "Fail or Foul: Evaluating Unsafe Goal-Seeking in LLM Agents When Legitimate Reward Acquisition Is Blocked",
+    "authors": [
+      "Yu Wang",
+      "Xiaofei Zhou",
+      "Han Yan",
+      "Baicheng Chen",
+      "Zhiyuan Zeng",
+      "Wei Xu",
+      "Yinpeng Dong",
+      "Xiaojian Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40708",
+    "abstract": "Reward hacking poses a growing safety concern for LLM agents. However, it remains unclear whether agents cross safety boundaries when legitimate reward acquisition is blocked, whether they take further unsafe actions, and how task conditions affect these behaviors.",
+    "detected": "2026-12-25",
+    "topics": [
+      "alignment",
+      "evals"
+    ]
+  },
+  "arxiv:2612.40649": {
+    "id": "arxiv:2612.40649",
+    "title": "QSPrompt: Quotient-Spectral Soft Prompt for Jailbreak Defense in Vision-Language Models",
+    "authors": [
+      "Ziyang Dou",
+      "Ao Liu",
+      "Linjing Li",
+      "Haoran Ou",
+      "Beibei Li"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40649",
+    "abstract": "In this work, we study inference-time jailbreak defense against multimodal attacks on vision-language models (VLMs). Existing defenses often estimate jailbreak risk directly in the raw hidden space or subspaces derived from it, and then apply fixed interventions.",
+    "detected": "2026-12-25",
+    "topics": [
+      "alignment",
+      "security"
+    ]
+  },
+  "arxiv:2612.40643": {
+    "id": "arxiv:2612.40643",
+    "title": "Attribution Vergence: A Mechanistic Indicator across Grokking and Adversarial Transfer",
+    "authors": [
+      "Jin Hu",
+      "Jiakai Wang",
+      "Ke Xu",
+      "Xianglong Liu"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40643",
+    "abstract": "Connecting internal computational mechanisms to macroscopic model behaviors, such as grokking and adversarial transfer, is one of the central goals of mechanistic interpretation. However, while existing methods analyze isolated components or global representations, whether the structure of attributed contributions…",
+    "detected": "2026-12-25",
+    "topics": [
+      "interpretability",
+      "security"
+    ]
+  },
+  "arxiv:2612.40457": {
+    "id": "arxiv:2612.40457",
+    "title": "The LLM as Social Actor: Toward a Dyadic Psychology of Conversational AI",
+    "authors": [
+      "Luke Nicholls",
+      "Cheryl L. Carmichael"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40457",
+    "abstract": "Large language models (LLMs) represent an unprecedented extension of our social worlds, participating in domains of relationship and influence previously reserved for humans. Unlike earlier technologies, which could passively elicit social cognition, LLMs have become social actors in their own right, capable of…",
+    "detected": "2026-12-25",
+    "topics": []
+  },
+  "arxiv:2612.40347": {
+    "id": "arxiv:2612.40347",
+    "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+    "authors": [
+      "Edward Y. Chang"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40347",
+    "abstract": "Physical AI safety depends not only on perception, but on what an action will do and whether a response can take effect in time. From classical decision, identification, and testing results, we compose a unified risk bound for an irreversible decision that separately budgets: (i) continuing while the consequence model…",
+    "detected": "2026-12-25",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.40318": {
+    "id": "arxiv:2612.40318",
+    "title": "Data-Centric Reward Model Debiasing via Annotation Auditing",
+    "authors": [
+      "Lijinghua Zhang",
+      "Sixing Lu",
+      "Ge Li",
+      "Tian Xie",
+      "Hengrui Cai",
+      "Rui Song"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40318",
+    "abstract": "Reinforcement learning from human feedback relies on reward models trained on annotated responses to capture preferences, but the annotations may systematically overemphasize superficial attributes such as response length or formatting. Such biases can propagate into learned rewards and contribute to reward hacking.",
+    "detected": "2026-12-25",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.40277": {
+    "id": "arxiv:2612.40277",
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "authors": [
+      "Roman Belaire",
+      "Ramayya Krishnan"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.40277",
+    "abstract": "LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a red team attacker must coordinate adversarial prompts with…",
+    "detected": "2026-12-25",
+    "topics": [
+      "evals",
+      "security"
+    ]
+  },
+  "arxiv:2612.39937": {
+    "id": "arxiv:2612.39937",
+    "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+    "authors": [
+      "Goran Piskachev",
+      "Christophe Dupuy",
+      "Yao Ma"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.39937",
+    "abstract": "Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages…",
+    "detected": "2026-12-25",
+    "topics": [
+      "evals"
+    ]
+  },
   "arxiv:2612.39630": {
     "id": "arxiv:2612.39630",
     "title": "Finding the Zeitgeist in Time Series Foundation Models",
