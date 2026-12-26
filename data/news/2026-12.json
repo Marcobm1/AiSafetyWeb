@@ -1,5 +1,39 @@
 [
   {
+    "id": "9b5de282f553d1b6",
+    "url": "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
+    "title": "Better verification tech is not the current bottleneck",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-25T14:28:56Z",
+    "fetched_at": "2026-12-26T12:12:53Z",
+    "excerpt": "\"[The] US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it. I think the chances of that happening are very low, particularly the chances of keeping it in place for an extended period of time, but we should try.” – Dario Amodei I…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Charbel-Raphaël"
+    ],
+    "summary": null
+  },
+  {
+    "id": "30bebbc7a84e8e50",
+    "url": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report",
+    "title": "METR at Anthropic: The Control Report",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-25T12:57:27Z",
+    "fetched_at": "2026-12-26T12:12:53Z",
+    "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11. They came back with two reports.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
     "id": "ef82d5fd591d184e",
     "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
     "title": "AI #200: Inside the OODA Loop",
