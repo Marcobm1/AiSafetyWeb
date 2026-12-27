@@ -1,5 +1,40 @@
 [
   {
+    "id": "431658f96c606206",
+    "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report",
+    "title": "METR at Anthropic: The Misalignment Report",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-26T17:49:11Z",
+    "fetched_at": "2026-12-27T12:27:08Z",
+    "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11. They came back with two reports.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3a3a2e423fbe7ffe",
+    "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+    "title": "O(my god)",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-26T15:09:45Z",
+    "fetched_at": "2026-12-27T12:27:08Z",
+    "excerpt": "Progress in math continues at a crazy pace . Just last week OpenAI announced a proof of the Birch and Swinnerton-Dyer conjecture, the third Millennium Prize problem to fall this year, to very little fanfare.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "djbinder"
+    ],
+    "summary": null
+  },
+  {
     "id": "9b5de282f553d1b6",
     "url": "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
     "title": "Better verification tech is not the current bottleneck",
