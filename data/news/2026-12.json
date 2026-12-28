@@ -1,5 +1,22 @@
 [
   {
+    "id": "742800685a93734f",
+    "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+    "title": "A task AGI RSI plan",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-27T12:57:23Z",
+    "fetched_at": "2026-12-28T15:16:28Z",
+    "excerpt": "1. Introduction In this essay, I describe what I currently consider to be the best known practical-ish plan for technical AI alignment.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Kaarel"
+    ],
+    "summary": null
+  },
+  {
     "id": "431658f96c606206",
     "url": "https://thezvi.wordpress.com/2026/12/26/metr-at-anthropic-the-misalignment-report",
     "title": "METR at Anthropic: The Misalignment Report",

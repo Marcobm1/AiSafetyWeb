@@ -1,7 +1,7 @@
 {
-  "last_run": "2026-12-27T12:27:08Z",
-  "duration_seconds": 7.8,
-  "new_entries": 2,
+  "last_run": "2026-12-28T15:16:28Z",
+  "duration_seconds": 11.0,
+  "new_entries": 1,
   "sources": [
     {
       "id": "alignment-forum",
@@ -18,7 +18,7 @@
       "status": "ok",
       "items_in_feed": 10,
       "kept": 6,
-      "new": 1,
+      "new": 0,
       "error": null
     },
     {
@@ -26,7 +26,7 @@
       "name": "LessWrong",
       "status": "ok",
       "items_in_feed": 10,
-      "kept": 4,
+      "kept": 3,
       "new": 1,
       "error": null
     },
@@ -107,7 +107,7 @@
       "name": "OpenAI News",
       "status": "ok",
       "items_in_feed": 1492,
-      "kept": 9,
+      "kept": 8,
       "new": 0,
       "error": null
     },
@@ -133,7 +133,7 @@
   "candidates": {
     "added": 0,
     "removed_promoted": 0,
-    "pruned": 23,
-    "total": 541
+    "pruned": 6,
+    "total": 535
   }
 }
