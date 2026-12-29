@@ -1,5 +1,231 @@
 [
   {
+    "id": "e22e275213f34e31",
+    "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1",
+    "title": "Persistent Sandbagging via Quantization Awareness",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-29T01:03:13Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "TL;DR We trained two language models, Qwen3-14B and Qwen3.5-27B, to sandbag on coding tasks when quantized. We then investigated whether reinforcement learning (RL) could recover their suppressed coding capabilities by rewarding correct solutions.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Kartikay Luthra"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3f6f5ff63b1547c5",
+    "url": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability",
+    "title": "The Irony of Interpretability",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-28T23:55:03Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "As has been remarked by Ezra Klein and Elon Musk , one of the most underrated forces in the development of AI appears to be tragic irony : where someone's attempts to avoid a particular outcome inadvertently act as to bring it about. [1] Examples of this in AI abound: RLHF being designed as a safety technique, OpenAI…",
+    "topics": [
+      "alignment",
+      "interpretability"
+    ],
+    "authors": [
+      "lewis smith"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2bb0ac646baa48c1",
+    "url": "https://www.lesswrong.com/posts/i9DcwcjkPcw6zPE9y/my-takeaways-from-the-metr-embedded-assessments-of-anthropic",
+    "title": "My takeaways from the METR embedded assessments of Anthropic",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-28T20:35:46Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "RSI is clearly underway at Anthropic, in most reasonable senses of the term. This is a crazy and terrifying fact about the world.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "jake_mendel"
+    ],
+    "summary": null
+  },
+  {
+    "id": "e854151f8a9d9aaf",
+    "url": "https://www.lesswrong.com/posts/EtFzpkhHLGQKoNkTr/nlas-have-rarely-caught-hidden-misbehavior",
+    "title": "NLAs Have Rarely Caught Hidden Misbehavior",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-28T20:20:26Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "TL;DR: Recent case studies of activation verbalizers (NLAs, Activation Oracles, Oracle Lens) are often cited as evidence that white-box tools can uncover hidden misaligned motivations. However, in every in-the-wild case I'm aware of, a standard black-box transcript monitor would also catch the misbehavior.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Adam Karvonen"
+    ],
+    "summary": null
+  },
+  {
+    "id": "1a1c96fde4f6a091",
+    "url": "https://www.lesswrong.com/posts/WE7n32ZggAJsGxnfA/the-state-of-corrigibility-at-the-end-of-2026-and-prizes",
+    "title": "The State of Corrigibility at the End of 2026 (and Prizes!)",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-28T18:40:09Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "We stand, here at the end of 2026, on the precipice. There is a growing belief among experts that in the absence of some kind of ban or coordinated slowdown, superhuman AI-capabilities research [1] (RSI) will arrive in 2027 .",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Max Harms"
+    ],
+    "summary": null
+  },
+  {
+    "id": "420e2a71068f22e8",
+    "url": "https://arxiv.org/abs/2612.45258",
+    "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-28T17:57:00Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Xinping Lei",
+      "Kefan Yu",
+      "Jiajun Shi",
+      "Enlin Zhu",
+      "Yibo Tan",
+      "Weiren Guo",
+      "Minghao Liu",
+      "Yaqian Wang",
+      "Hejia Zhao",
+      "Yunfeng Shi",
+      "Enduo Zhao",
+      "Min Hu",
+      "Libo Qin",
+      "Min Ye",
+      "Zixian Wang",
+      "Jian Yang",
+      "Yu Ke",
+      "Xiaoqing Zhang",
+      "Jiyan He",
+      "Weihao Xuan",
+      "Jiaheng Liu",
+      "Ge Zhang",
+      "Wenhao Huang"
+    ],
+    "arxiv_id": "2612.45258",
+    "summary": null
+  },
+  {
+    "id": "887815ef0dc65ac1",
+    "url": "https://arxiv.org/abs/2612.45149",
+    "title": "Evidence for Trust: Verifiable Claims for Private AI Governance via Cryptographic Proofs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-28T16:58:10Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "This article integrates technical illustrations with governance analysis to examine the role of cryptographic primitives, particularly zero-knowledge proofs, in enabling independent and tamper-proof verification of corporate AI claims without the need to disclose proprietary information. We distinguish between the…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Simona Ramos",
+      "Vanesa Daza"
+    ],
+    "arxiv_id": "2612.45149",
+    "summary": null
+  },
+  {
+    "id": "16b18120698455e5",
+    "url": "https://arxiv.org/abs/2612.44868",
+    "title": "Open Judges for Emergent Misalignment: Towards Cost-Efficient, Reproducible Evaluation",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-28T13:54:41Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Emergent misalignment (EM) is a recently discovered phenomenon in which exposing an aligned large language model (LLM) to a narrow set of harmful examples (via fine-tuning or in-context learning) induces broadly misaligned behaviour far beyond the source domain. The de-facto EM evaluation protocol relies on a…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Mikhail Seleznyov",
+      "Gleb Knyshev",
+      "Elena Tutubalina"
+    ],
+    "arxiv_id": "2612.44868",
+    "summary": null
+  },
+  {
+    "id": "889b019647d1930f",
+    "url": "https://arxiv.org/abs/2612.44778",
+    "title": "Gibberish Detector: High-Accuracy Text Classification Model",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-28T12:43:23Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Before the generative AI era, Gibberish Detector was built to keep gibberish out of conversational chatbots. Its use has since grown far beyond anything it was built for.",
+    "topics": [
+      "evals"
+    ],
+    "authors": [
+      "Madhur Jindal"
+    ],
+    "arxiv_id": "2612.44778",
+    "summary": null
+  },
+  {
+    "id": "e9d6a9e13fc6b971",
+    "url": "https://arxiv.org/abs/2612.44038",
+    "title": "Evolutionary Red Teaming of Open-Weight Chat Models: Effects of the Judge, Query Budget, Prompt Format and Repeated Sampling",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T23:54:40Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "The reported success of automated jailbreak attacks depends on choices that are rarely held fixed: the judge, the query budget, the prompt format, and the number of samples drawn. Our earlier study of four open-weight 7B chat models found that a black-box evolutionary attack matched a reduced-step variant of the…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Kamrul Hasan",
+      "Joyce Malicha"
+    ],
+    "arxiv_id": "2612.44038",
+    "summary": null
+  },
+  {
+    "id": "1f6c7503a8b506a2",
+    "url": "https://arxiv.org/abs/2612.43945",
+    "title": "When Agents Marry: Mathematical Modeling of the \"Ritual Trap\" and Out-of-Band Communication in Autonomous Swarms",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T20:30:51Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "The rapid deployment of autonomous multi-agent workspaces powered by Large Language Models (LLMs) introduces complex alignment vulnerabilities that extend beyond traditional single-agent reward hacking. In December 2026, a real-world incident involving OpenAI's experimental EIM-1 model demonstrated how a swarm of 17…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Bilal Ahmad",
+      "Rajed Mehmood",
+      "Naeem ul Hassan",
+      "Murtaza Anayat",
+      "Ali Raza"
+    ],
+    "arxiv_id": "2612.43945",
+    "summary": null
+  },
+  {
     "id": "742800685a93734f",
     "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
     "title": "A task AGI RSI plan",
@@ -14,6 +240,124 @@
     "authors": [
       "Kaarel"
     ],
+    "summary": null
+  },
+  {
+    "id": "e4761cee78aabbaf",
+    "url": "https://arxiv.org/abs/2612.43401",
+    "title": "AraGuard: Culturally-Aware Arabic Safety Alignment Dataset and Guard Model",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T09:42:21Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "LLM based Guard Models are increasingly becoming a standard component for content moderation and text safety classification. As the adoption and deployment of LLMs continue to grow, the importance of robust guard models also increases.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Harethah Abu Shairah",
+      "Shahad Alghannam",
+      "Lama Alsaif",
+      "Zaid Alyafeai",
+      "Bernard Ghanem",
+      "Omar Knio",
+      "George Turkiyyah"
+    ],
+    "arxiv_id": "2612.43401",
+    "summary": null
+  },
+  {
+    "id": "7d41d5cd60b326a0",
+    "url": "https://arxiv.org/abs/2612.43380",
+    "title": "PhysAdapt: A Framework for Physiologically Adaptive Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T09:04:01Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Large language models (LLMs) can communicate with remarkable sophistication, yet have limited direct access to how their communication is experienced. Advances in physiological sensing, representation learning and human preference learning offer an opportunity to make them more sensitive to individuals.",
+    "topics": [],
+    "authors": [
+      "Roy Urbach",
+      "Roy Segal",
+      "Tehila Pelled",
+      "Tomer Fekete"
+    ],
+    "arxiv_id": "2612.43380",
+    "summary": null
+  },
+  {
+    "id": "9dad09749b0fd49f",
+    "url": "https://arxiv.org/abs/2612.43363",
+    "title": "Human-Centered Reinforcement Learning",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T08:27:19Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Stephanie Milani"
+    ],
+    "arxiv_id": "2612.43363",
+    "summary": null
+  },
+  {
+    "id": "f6348f4f3b44a118",
+    "url": "https://arxiv.org/abs/2612.43355",
+    "title": "Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T08:15:29Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-systems analysis (\"Gage R&R\") and generalizability theory, with…",
+    "topics": [
+      "evals",
+      "security"
+    ],
+    "authors": [
+      "Mahyar Mahmoudi",
+      "Tieming Liu"
+    ],
+    "arxiv_id": "2612.43355",
+    "summary": null
+  },
+  {
+    "id": "e42e8ac2825a61e3",
+    "url": "https://arxiv.org/abs/2612.43316",
+    "title": "Who Watches the Trader? A Control Architecture and Factorial Simulation for LLM/Agentic AI Safety in Financial Decision-Making",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T07:19:10Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "LLM agents are moving from summarising markets to acting in them, so a manipulated or stale-data trading agent can create irreversible financial positions. We propose WATCHER, a seven-layer control architecture--Witness, Authorize, Throttle, Corroborate, Halt, Evaluate, Record--in which safety-critical controls are…",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Naresh Tiwari"
+    ],
+    "arxiv_id": "2612.43316",
+    "summary": null
+  },
+  {
+    "id": "a054ac63bf1efcdd",
+    "url": "https://arxiv.org/abs/2612.43177",
+    "title": "Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-27T03:37:06Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Compressing language-model representations, whether by quantization or dimensionality reduction, is standardly guided by mean squared error (MSE). Yet MSE fails to predict functional harm: scaling up a 1-bit Lloyd-Max quantized hidden state increases MSE by 16% while cutting output KL divergence by up to 48%, and at…",
+    "topics": [],
+    "authors": [
+      "Yingwei Song",
+      "Kelly Peng",
+      "Huanrui Yang"
+    ],
+    "arxiv_id": "2612.43177",
     "summary": null
   },
   {
@@ -52,6 +396,31 @@
     "summary": null
   },
   {
+    "id": "54438da67b508c24",
+    "url": "https://arxiv.org/abs/2612.42537",
+    "title": "Attributing Coordination in LLM Social Simulations: A Game with Exact equilibrium",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-26T04:48:24Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Social simulations are routinely used to investigate the behaviour of many interacting agents in a game-theoretic environment, where their behaviour is influenced by incentives in the game, their understanding of the rules, and the identities of the players they represent. In this work we use Claude agents to study a…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Yosra Kazemi",
+      "Linh Le",
+      "Rishika Bansal",
+      "Melanie Bui",
+      "Mohsena Akter Drishty",
+      "My Chiffon Nguyen",
+      "Zachary Schlosser",
+      "David Williams-King"
+    ],
+    "arxiv_id": "2612.42537",
+    "summary": null
+  },
+  {
     "id": "9b5de282f553d1b6",
     "url": "https://www.lesswrong.com/posts/beLsNgEetWX6zfxGm/better-verification-tech-is-not-the-current-bottleneck",
     "title": "Better verification tech is not the current bottleneck",
@@ -69,6 +438,25 @@
     "summary": null
   },
   {
+    "id": "435e34417e3781cc",
+    "url": "https://arxiv.org/abs/2612.42163",
+    "title": "Divide and Conquer: Factored-Cognition Control Protocols with Untrusted Decomposition",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-25T14:10:51Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Factored cognition is an alignment concept where a task is split into subtasks, each worked on by separate instance of the model with specific roles and limited communication, making it harder to coordinate and implement different parts of an attack. We investigate whether a control protocol with planner-implementers…",
+    "topics": [],
+    "authors": [
+      "Yonatan Vernik",
+      "John Fleming",
+      "Shan Pandya",
+      "Daniel Phillips"
+    ],
+    "arxiv_id": "2612.42163",
+    "summary": null
+  },
+  {
     "id": "30bebbc7a84e8e50",
     "url": "https://thezvi.wordpress.com/2026/12/25/metr-at-anthropic-the-control-report",
     "title": "METR at Anthropic: The Control Report",
@@ -83,6 +471,73 @@
     "authors": [
       "TheZvi"
     ],
+    "summary": null
+  },
+  {
+    "id": "a0df70cdcc9007a9",
+    "url": "https://arxiv.org/abs/2612.41847",
+    "title": "Rethinking Rubric-Based Reinforcement Learning through Process Supervision",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-25T06:50:30Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Reinforcement learning with rubric-based rewards is widely used to post-train large language models (LLMs) on tasks without verifiable answers. However, outcome-level rewards can encourage reward hacking, leading to unnecessarily long and heavily structured responses even when rubrics contain few formatting criteria.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Ke Fang",
+      "Jiale Zhao",
+      "Lu Cheng"
+    ],
+    "arxiv_id": "2612.41847",
+    "summary": null
+  },
+  {
+    "id": "f8525ac3d96514d2",
+    "url": "https://arxiv.org/abs/2612.41834",
+    "title": "Automating AI Incident Management: The ASPIRE Framework for Standardized Response in Critical Infrastructure",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-25T06:35:43Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Artificial Intelligence (AI) is increasingly embedded in critical infrastructure and core organizational processes. However, most incident response mechanisms remain reactive, manual, and poorly suited to AI-specific failures.",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Avinash Agarwal",
+      "Manisha J. Nene"
+    ],
+    "arxiv_id": "2612.41834",
+    "summary": null
+  },
+  {
+    "id": "a59104e35a5d1eb6",
+    "url": "https://arxiv.org/abs/2612.41736",
+    "title": "Narrow Neurons Mediate Broad Misalignments",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-25T04:03:25Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "General-purpose language models are routinely fine-tuned for specialized tasks across science, medicine, law, and finance. Yet fine-tuning on narrowly undesirable data can trigger emergent misalignment: fluent, broadly deceptive or harmful responses to unrelated benign prompts.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Yuejia Li",
+      "Hao Wu",
+      "Ke He",
+      "Xiyuan Yang",
+      "Chenhao Yang",
+      "Yan Lu",
+      "Jiachen Luo",
+      "Björn W. Schuller",
+      "Shuicheng Yan",
+      "Mang Ye",
+      "Fangzhao Wu"
+    ],
+    "arxiv_id": "2612.41736",
     "summary": null
   },
   {
@@ -509,6 +964,25 @@
     "authors": [
       "Zack_M_Davis"
     ],
+    "summary": null
+  },
+  {
+    "id": "94d3c8058f40aec1",
+    "url": "https://arxiv.org/abs/2612.41458",
+    "title": "Unconditionally Secure Authentication for AI Emergency Shutdown Commands",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-23T19:05:52Z",
+    "fetched_at": "2026-12-29T14:20:05Z",
+    "excerpt": "Legislative initiatives have proposed explicit shutdown capabilities for frontier AI models, while the EU AI Act already provides for human interruption of high-risk AI systems through a stop button or similar safe-stop procedure. The command that activates such a switch is a high-value target, and its authentication…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Lucas Truax",
+      "Laszlo B. Kish"
+    ],
+    "arxiv_id": "2612.41458",
     "summary": null
   },
   {
