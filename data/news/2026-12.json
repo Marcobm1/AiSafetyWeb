@@ -1,5 +1,167 @@
 [
   {
+    "id": "87c2f89487269e21",
+    "url": "https://www.lesswrong.com/posts/kb9np9y8WfB9y6oQM/two-reviews-of-historical-policy-writing",
+    "title": "Two Reviews of Historical Policy Writing",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-30T11:55:53Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "I have a sense that great technical and policy reports exist, and are better than the status quo for AI policy and technical reports, so I am reading some to get a better sense of what's possible. Here are two I read today and how they fared.",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Ben Pace"
+    ],
+    "summary": null
+  },
+  {
+    "id": "04254711fd284d14",
+    "url": "https://www.lesswrong.com/posts/CWTf8vz8HFHv2DHGY/could-chinese-ip-theft-destroy-the-us-ai-lead",
+    "title": "Could Chinese IP theft destroy the US AI lead?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-30T02:22:45Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones. An obvious and widely-discussed flaw in this argument is that China can simply steal US AI model weights, which are currently poorly secured .",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Buck"
+    ],
+    "summary": null
+  },
+  {
+    "id": "2dc427c94fb45b0c",
+    "url": "https://www.lesswrong.com/posts/LNkg7BtuwLkhbJqwi/the-seven-deadly-sins-of-ai-policy",
+    "title": "The Seven Deadly Sins of AI Policy",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-30T01:00:15Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "\"I have greatly sinned... in what I have done and in what I have failed to do.\" (Confiteor) I recently spent half a day at a workshop on verification. It was a nice technical chat!",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Charbel-Raphaël"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3ed49cd4396f6c0d",
+    "url": "https://arxiv.org/abs/2612.47121",
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-29T18:27:29Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Akshit Srivastava",
+      "Pin-Yu Chen"
+    ],
+    "arxiv_id": "2612.47121",
+    "summary": null
+  },
+  {
+    "id": "e14919631fa23179",
+    "url": "https://arxiv.org/abs/2612.47083",
+    "title": "Rethinking Evaluation Awareness in LLMs: What are we Measuring?",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-29T18:08:07Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "Large language models can often recognise when they are being evaluated and deceptively `hide' their capabilities, undermining human oversight. Recent work monitors and steers this evaluation awareness (EA) with standard interpretability tools.",
+    "topics": [
+      "interpretability",
+      "evals"
+    ],
+    "authors": [
+      "Darpan Aswal"
+    ],
+    "arxiv_id": "2612.47083",
+    "summary": null
+  },
+  {
+    "id": "3e6c9d802162d153",
+    "url": "https://arxiv.org/abs/2612.46833",
+    "title": "Political Cycles in AI Safety Research",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-29T15:48:13Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "Artificial intelligence (AI) safety is a global public good, and developers may fail to internalize negative AI safety externalities on third parties, leading to inefficiently low levels of AI safety research. This implies a role for state intervention; yet public support exposes AI safety research to political cycles.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Philine Widmer",
+      "Oliver Vanden Eynde",
+      "Dominic Rohner"
+    ],
+    "arxiv_id": "2612.46833",
+    "summary": null
+  },
+  {
+    "id": "f497cc00826590b7",
+    "url": "https://www.lesswrong.com/posts/u8YmcHX9KkRhjSrJc/the-optimal-amount-of-ai-intelligence",
+    "title": "The Optimal Amount of AI Intelligence",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-29T14:56:28Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "In this article I want to ask and answer the question: what is the optimal amount or level of AI intelligence for humans to build , considering both the risks and the benefits, and leaving open the option of continuing to maximal superintelligence, or of stopping at some intermediate point? There has been considerable…",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Roko"
+    ],
+    "summary": null
+  },
+  {
+    "id": "3adee8f10e6dd3e7",
+    "url": "https://newsletter.safe.ai/p/aisn-89-how-ai-changed-in-2026",
+    "title": "AISN #89: How AI Changed in 2026",
+    "source": "AI Safety Newsletter (CAIS)",
+    "source_id": "ai-safety-newsletter",
+    "published": "2026-12-29T14:31:27Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "This year, industries felt the first major real-world impacts of AI, frictions emerged between AI companies and the government, and AI became a mainstream public concern.",
+    "topics": [],
+    "authors": [
+      "Laura Hiscott"
+    ],
+    "summary": null
+  },
+  {
+    "id": "a28fea0cbda7a1fb",
+    "url": "https://arxiv.org/abs/2612.46180",
+    "title": "From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-29T08:22:04Z",
+    "fetched_at": "2026-12-30T13:29:01Z",
+    "excerpt": "Why can language models without chain of thought (CoT) solve difficult arithmetic in isolation yet stall when composing it serially? Prior work attributed this reversal blocking to exact arithmetic circuits concentrating near output layers.",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Boxuan Jiang",
+      "Lingyu Li",
+      "Yan Teng",
+      "Xia Hu"
+    ],
+    "arxiv_id": "2612.46180",
+    "summary": null
+  },
+  {
     "id": "e22e275213f34e31",
     "url": "https://www.lesswrong.com/posts/Lgk6szsaNsERsPsGe/persistent-sandbagging-via-quantization-awareness-1",
     "title": "Persistent Sandbagging via Quantization Awareness",
