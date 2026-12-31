@@ -1,5 +1,158 @@
 [
   {
+    "id": "cce80e6489674d9c",
+    "url": "https://www.lesswrong.com/posts/9RyxFq2sAGb32C6oF/diligence-a-target-for-superintelligence",
+    "title": "Diligence: a target for superintelligence",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-31T00:22:43Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Introduction I think we should aim for diligence , not alignment or corrigibility. When a diligent mind is given a task, it focuses its cognition on doing that task in a straightforward way, much like a human in a “ flow state ”.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Cleo Nardo"
+    ],
+    "summary": null
+  },
+  {
+    "id": "51e695ebbf9c7140",
+    "url": "https://thezvi.wordpress.com/2026/12/30/anthropic-and-alignment",
+    "title": "Anthropic and Alignment",
+    "source": "Don't Worry About the Vase",
+    "source_id": "zvi",
+    "published": "2026-12-30T16:41:18Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals. This became part of the backlog that I’ve now finally getting the opportunity to fix.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "TheZvi"
+    ],
+    "summary": null
+  },
+  {
+    "id": "6526e1f14012bb35",
+    "url": "https://arxiv.org/abs/2612.48776",
+    "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T16:23:25Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Cheng-You Ho"
+    ],
+    "arxiv_id": "2612.48776",
+    "summary": null
+  },
+  {
+    "id": "0c7e72a91d48e35b",
+    "url": "https://arxiv.org/abs/2612.48724",
+    "title": "AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T16:02:44Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload…",
+    "topics": [
+      "governance"
+    ],
+    "authors": [
+      "Ziji Chen",
+      "Ondrej Bajgar",
+      "Timothy Fist",
+      "Maike Osborne",
+      "Noa Zilberman"
+    ],
+    "arxiv_id": "2612.48724",
+    "summary": null
+  },
+  {
+    "id": "8750742e98b4bdd8",
+    "url": "https://arxiv.org/abs/2612.48528",
+    "title": "What Goes Unsaid Before RL Remains Unsaid After RL: Verbalization Priors Drive Chain-of-Thought Omissions",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T14:26:05Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Chains of thought (CoTs) are widely used to monitor language models for undesirable behavior, yet they can omit critical behaviors the model executes latently. So far, such omissions have only been shown in settings detached from realistic deployment, with contrived rewards, simplistic tasks, or explicit instructions…",
+    "topics": [],
+    "authors": [
+      "Yoav Gur-Arieh",
+      "Ana Marasović",
+      "Aaron Mueller",
+      "Mor Geva"
+    ],
+    "arxiv_id": "2612.48528",
+    "summary": null
+  },
+  {
+    "id": "3701436c6dd93c44",
+    "url": "https://www.lesswrong.com/posts/eEdjNDqbtFcGWSvvD/shorter-timelines-don-t-justify-myopic-planning-1",
+    "title": "Shorter timelines don’t justify myopic planning",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2026-12-30T14:15:03Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "I’ll start with a brief story about a conversation I had with a grantmaker about funding work on AI alignment. They said that the project sounded interesting, but it was likely to take a year or more to bear fruit, and timelines are short so they want to focus on things that can help deal with that.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Davidmanheim"
+    ],
+    "summary": null
+  },
+  {
+    "id": "ef169339f885f064",
+    "url": "https://arxiv.org/abs/2612.48416",
+    "title": "Contrastive Strategy Geometry,Soft-Prompt Conditioning, and Fail-Closed Routing for Multilingual Jailbreak Defense",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T13:13:58Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Persuasive jailbreaks in Indic languages exploit cross-lingual alignment gaps using social engineering frames. For LingualSafety 1.0 (ICON 2026) under the Qwen/Qwen3-8B backbone constraint across English, Hindi, Bengali, Marathi, and Punjabi, we present SafetyFusion, a three-part defense architecture: (i) a…",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Arka Dutta",
+      "Sivaji Bandyopadhyay"
+    ],
+    "arxiv_id": "2612.48416",
+    "summary": null
+  },
+  {
+    "id": "6e00a91d4e80bc50",
+    "url": "https://arxiv.org/abs/2612.48374",
+    "title": "PrivSpec: Interpretable Privacy Auditing of Text Obfuscation via Sparse Autoencoders",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T12:43:19Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "As large language models (LLMs) advance in contextual reasoning, publicly released unstructured texts containing sensitive information, such as clinical notes, industrial logs, and social media posts, face growing inference-time privacy risks, demanding reliable measurement of text obfuscation efficacy and residual…",
+    "topics": [
+      "interpretability"
+    ],
+    "authors": [
+      "Zixuan Zhang",
+      "Jinxin Zuo",
+      "Jinxiang Pang",
+      "Yueming Lu",
+      "Fenghua Li"
+    ],
+    "arxiv_id": "2612.48374",
+    "summary": null
+  },
+  {
     "id": "87c2f89487269e21",
     "url": "https://www.lesswrong.com/posts/kb9np9y8WfB9y6oQM/two-reviews-of-historical-policy-writing",
     "title": "Two Reviews of Historical Policy Writing",
@@ -14,6 +167,72 @@
     "authors": [
       "Ben Pace"
     ],
+    "summary": null
+  },
+  {
+    "id": "53928bfc6f8e4ce4",
+    "url": "https://arxiv.org/abs/2612.48235",
+    "title": "The Broken-Window Effect: Post-Failure Safety Degradation in Language Models",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T11:10:27Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "AI safety research on large language models (LLMs) has largely focused on eliciting, characterizing, and preventing initial safety failures. Safety after a completed unsafe response remains less studied.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Xiaolin Li",
+      "Jianzhe Lin",
+      "Fei Wang",
+      "Anup Shakya",
+      "Linh Dinh",
+      "Kai Yu",
+      "Yu Liu",
+      "Fei Wang",
+      "Rajesh Golani"
+    ],
+    "arxiv_id": "2612.48235",
+    "summary": null
+  },
+  {
+    "id": "4b3c7c13193addc8",
+    "url": "https://arxiv.org/abs/2612.47859",
+    "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T06:27:13Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "One of the most promising defenses against misaligned AI systems is to detect when they misbehave by monitoring their reasoning. Evaluating the robustness of reasoning monitors requires eliciting AI models to perform covert, misaligned actions that can be used to stress-test monitors.",
+    "topics": [
+      "alignment",
+      "evals"
+    ],
+    "authors": [
+      "Matan Shtepel",
+      "Andrew Ilyas"
+    ],
+    "arxiv_id": "2612.47859",
+    "summary": null
+  },
+  {
+    "id": "80346f35cc9a72bc",
+    "url": "https://arxiv.org/abs/2612.47668",
+    "title": "ChoiceBreak: Jailbreaking Decision Models into Writing Harmful Content",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-30T03:31:33Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "Decision models are a new type of large language models that choose among given options instead of generating free-form text. Several vendors now offer decision models, because they are faster and cheaper than chat models.",
+    "topics": [
+      "security"
+    ],
+    "authors": [
+      "Woohyuk Choi",
+      "Myungbin Hwang",
+      "Byoungyoung Lee"
+    ],
+    "arxiv_id": "2612.47668",
     "summary": null
   },
   {
@@ -48,6 +267,25 @@
     "authors": [
       "Charbel-Raphaël"
     ],
+    "summary": null
+  },
+  {
+    "id": "9dbaafe96da447ae",
+    "url": "https://arxiv.org/abs/2612.47464",
+    "title": "User Message Fine-tuning: Implanting Beliefs, Preferences, and Propensities in LLMs by Training on User Messages",
+    "source": "arXiv",
+    "source_id": "arxiv",
+    "published": "2026-12-29T23:15:55Z",
+    "fetched_at": "2026-12-31T13:44:14Z",
+    "excerpt": "The user turn is an important but understudied lever for shaping the traits of an LLM. We introduce User Message Fine-tuning (UMF), a family of fine-tuning methods that train a model on synthetic user messages.",
+    "topics": [],
+    "authors": [
+      "Daniel Wu",
+      "Aansh Samyani",
+      "Arun Jose",
+      "Maxime Riché"
+    ],
+    "arxiv_id": "2612.47464",
     "summary": null
   },
   {
