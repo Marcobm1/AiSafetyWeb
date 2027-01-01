@@ -1,4 +1,140 @@
 {
+  "arxiv:2612.51184": {
+    "id": "arxiv:2612.51184",
+    "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+    "authors": [
+      "Samarth Raina",
+      "Vidhi Bhutani",
+      "Raj Milind Taware",
+      "Kartik Garg",
+      "Amit Dhanda",
+      "Vinija Jain",
+      "Aman Chadha",
+      "Amitava Das"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.51184",
+    "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects.",
+    "detected": "2027-01-01",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.51058": {
+    "id": "arxiv:2612.51058",
+    "title": "Fighting Goodhart's Law: Measuring Generalization Surprise in AI",
+    "authors": [
+      "Lexin Zhou",
+      "Michel Liao",
+      "Ruiyu Wang",
+      "Kaiqu Liang",
+      "Boyi Wei",
+      "Zeyu Shen",
+      "Wenhao Chai",
+      "James Zhang",
+      "Luxi He",
+      "Hayoung Jung",
+      "Siji Chen",
+      "Bo Peng",
+      "Narutatsu Ri",
+      "Chenyue Li",
+      "Kylie Zhang",
+      "Zirui Cheng",
+      "Joie Zhang",
+      "Zhuofu Chen",
+      "Zhifei Li",
+      "Jiashi Yin",
+      "Ethan Kim",
+      "Chengyue Zhang",
+      "Kincaid MacDonald",
+      "Nimra Nadeem",
+      "Patty Liu",
+      "Naicheng He",
+      "Sunny Yu",
+      "Kei Yasoda",
+      "Kai Yamagami",
+      "Blossom Metevier",
+      "Chung Peng Lee",
+      "Dominik Stammbach",
+      "Thomas L. Griffiths",
+      "Peter Henderson"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.51058",
+    "abstract": "AI evaluation shapes users', researchers', and policymakers' expectations of AI systems, yet the evaluation literature often overlooks evaluating AI systems' difficult-to-predict generalization. To address this, we introduce generalization surprise, a metric approximating how surprised people would be by an AI…",
+    "detected": "2027-01-01",
+    "topics": [
+      "evals"
+    ]
+  },
+  "arxiv:2612.49975": {
+    "id": "arxiv:2612.49975",
+    "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+    "authors": [
+      "Sumer S. Vaid"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.49975",
+    "abstract": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents.",
+    "detected": "2027-01-01",
+    "topics": [
+      "alignment"
+    ]
+  },
+  "arxiv:2612.49577": {
+    "id": "arxiv:2612.49577",
+    "title": "Activation Probe-Guided Soft-Tokens for CBRNE Safety and Scientific Utility",
+    "authors": [
+      "Shaona Ghosh",
+      "Jatin Nainani",
+      "Neehar Kondapaneni",
+      "Michael Pearce",
+      "Siddharth Boppana",
+      "Archa Jain",
+      "Kunal Rambhia",
+      "Barnaby Simkin",
+      "Iain Cunningham"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.49577",
+    "abstract": "Safeguards against chemical, biological, radiological, nuclear, and explosives (CBRNE) misuse must block harmful assistance while preserving legitimate scientific work. We build and evaluate a system for user request monitoring and safe response steering on frozen Nemotron 3.5 Super VL at inference time.",
+    "detected": "2027-01-01",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.49454": {
+    "id": "arxiv:2612.49454",
+    "title": "Failed Jailbreaks Can Still Break Your LLM",
+    "authors": [
+      "Chengzhi Martin Hu",
+      "Yan Scholten",
+      "Stephan Günnemann",
+      "Leo Schwinn"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.49454",
+    "abstract": "Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored.",
+    "detected": "2027-01-01",
+    "topics": [
+      "security"
+    ]
+  },
+  "arxiv:2612.49418": {
+    "id": "arxiv:2612.49418",
+    "title": "The Inspection Test: Can a Hidden Breach of an AI Training Limit Be Caught? A Pre-registered Pilot",
+    "authors": [
+      "Oladimeji Gabriel Anthonio"
+    ],
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2612.49418",
+    "abstract": "Proposals to pause, cap or license frontier AI training assume that a developer who secretly trains past an agreed limit can be detected. We found no published measurement of how often that happens when the developer actively hides the breach.",
+    "detected": "2027-01-01",
+    "topics": [
+      "governance",
+      "security"
+    ]
+  },
   "arxiv:2612.48776": {
     "id": "arxiv:2612.48776",
     "title": "Scaling Laws for Evaluation Ambiguity in AI Control",

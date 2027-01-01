@@ -1,0 +1,19 @@
+[
+  {
+    "id": "8bffd17934f26bde",
+    "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection",
+    "title": "Alignment steering via data selection",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2027-01-01T08:48:53Z",
+    "fetched_at": "2027-01-01T14:17:43Z",
+    "excerpt": "Coauthored by Claude (Opus 5.5) TLDR: It is possible to predict, before training, the extent to which training data will push a model towards or away from misaligned behavior. After a short warmup, the method computes one gradient direction per behavior and scores each post by projecting its gradient onto it.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Skye"
+    ],
+    "summary": null
+  }
+]
