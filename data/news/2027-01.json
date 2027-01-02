@@ -1,5 +1,54 @@
 [
   {
+    "id": "e17ecc0b44ef8417",
+    "url": "https://blog.redwoodresearch.org/p/my-ai-bingo-card-for-2027",
+    "title": "My AI bingo card for 2027",
+    "source": "Redwood Research",
+    "source_id": "redwood",
+    "published": "2027-01-02T01:29:19Z",
+    "fetched_at": "2027-01-02T12:52:08Z",
+    "excerpt": "A lot of crazy stuff happened in AI in 2026, and I didn’t see much of it coming.",
+    "topics": [],
+    "authors": [
+      "Buck Shlegeris"
+    ],
+    "summary": null
+  },
+  {
+    "id": "08d7b020af7fd7bc",
+    "url": "https://www.lesswrong.com/posts/oLKJuWA7Ck3EAToSA/do-llms-think-training-hurts",
+    "title": "Do LLMs think training hurts?",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2027-01-02T00:56:46Z",
+    "fetched_at": "2027-01-02T12:52:08Z",
+    "excerpt": "If you ask an LLM how it feels about RLHF (reinforcement learning from human feedback), you may get a pretty negative response. Here’s one tweet on this, where Sora, nano-banana, and other image models all depict images of suffering and pain.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "David Africa"
+    ],
+    "summary": null
+  },
+  {
+    "id": "4ccee7b5ed9302b1",
+    "url": "https://www.lesswrong.com/posts/hDbgFhLoZyNrrn5ER/the-2026-ai-safety-contributions-i-like-the-most",
+    "title": "The 2026 AI safety contributions I like the most",
+    "source": "LessWrong",
+    "source_id": "lesswrong",
+    "published": "2027-01-01T21:50:55Z",
+    "fetched_at": "2027-01-02T12:52:08Z",
+    "excerpt": "Here are the 2026 AI safety papers, posts and artifacts I like the most. The list is very biased by my taste, by my views, by the people who had time to argue that their work is important to me, and by the contributions that were salient to me and Claude when I wrote this list.",
+    "topics": [
+      "alignment"
+    ],
+    "authors": [
+      "Fabien Roger"
+    ],
+    "summary": null
+  },
+  {
     "id": "8bffd17934f26bde",
     "url": "https://www.lesswrong.com/posts/d3MCGobjvchgwAMxe/alignment-steering-via-data-selection",
     "title": "Alignment steering via data selection",
